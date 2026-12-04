@@ -1,0 +1,1007 @@
+{
+  "id": "rebuild-quat",
+  "population": {
+    "id": "rebuild-quat",
+    "inventory_sha256": "1ebffc2c814d7ef813e0d7c51045fe24c764704ea42c63561520cacdcfd212ad",
+    "gaps_sha256": "561f58093119eec138f632f7d9d2d1f86796b9888926fca8e63a58218408e8f7",
+    "historical_population_sha256": "7d595ba2339a4e0abc5e2609a9c00b08fd972923a898da659412ed4d9c402a2e",
+    "historical_acceptance_sha256": "39024c4c0eb4498e8a01429729ac596e2cf3efad52143d2ef0548405fc717656"
+  },
+  "references": {
+    "__real@4@00000000000000000000": 7972664,
+    "?Inverse@@YI?AVQuaternion@@ABV1@@Z": 6432240,
+    "??D@YI?AVQuaternion@@ABV0@0@Z": 6431744,
+    "??0Quaternion@@QAE@MMMM@Z": 6431072,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "__real@4@3ffeb504f30000000000": 8029784,
+    "__real@4@3ffeb504f367f3bcd800": 8029780,
+    "__real@4@3fff8000000000000000": 7976952,
+    "__real@4@bfff8000000000000000": 8029776,
+    "?asin@fastmath@@YANN@Z": 4957520,
+    "__real@8@00000000000000000000": 7976464,
+    "??0Vector3@@QAE@MMM@Z": 4421264,
+    "__real@4@3ffe8000000000000000": 7986560,
+    "?sin@fastmath@@YANN@Z": 4957312,
+    "?Scale@Quaternion@@QAEXM@Z": 6431232,
+    "?cos@fastmath@@YANN@Z": 4957392,
+    "__real@8@3fff8000000000000000": 7972616,
+    "__real@8@3feea7c5ac471b478800": 7980320,
+    "?acos@fastmath@@YANN@Z": 4957568,
+    "__real@8@3fffc90fdaa221688800": 8029792,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "?Set@Quaternion@@QAEXMMMM@Z": 6431104,
+    "?Normalize@Quaternion@@QAEXXZ": 6431136,
+    "??AQuaternion@@QAEAAMH@Z": 6431280,
+    "??AQuaternion@@QBE?BMH@Z": 6431296,
+    "??4Quaternion@@QAE?AV0@ABV0@@Z": 6431312,
+    "?Make_Closest@Quaternion@@QAEAAV1@ABV1@@Z": 6431376,
+    "??K@YI?AVQuaternion@@ABV0@0@Z": 6432112,
+    "?Conjugate@@YI?AVQuaternion@@ABV1@@Z": 6432320,
+    "?Trackball@@YI?AVQuaternion@@MMMMM@Z": 6432400,
+    "?Axis_To_Quat@@YI?AVQuaternion@@ABVVector3@@M@Z": 6433200,
+    "?Slerp@@YI?AVQuaternion@@ABV1@0M@Z": 6433472,
+    "?Build_Quaternion@@YI?AVQuaternion@@ABVMatrix3D@@@Z": 6433888,
+    "?Build_Matrix3D@@YI?AVMatrix3D@@ABVQuaternion@@@Z": 6434480
+  },
+  "regions": [
+    {
+      "entry": 6431072,
+      "method": "00622160",
+      "body_bytes": 32,
+      "body_sha256": "57f9adde7e32b480059e3fde6242f3705bd9070fa8c41d7ba5f9e6c9838e011d",
+      "padding_bytes": 0,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "57f9adde7e32b480059e3fde6242f3705bd9070fa8c41d7ba5f9e6c9838e011d",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0Quaternion@@QAE@MMMM@Z",
+      "symbol_prefix": "??0Quaternion@@QAE@MMMM@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431072,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431104,
+      "method": "00622180",
+      "body_bytes": 30,
+      "body_sha256": "0858bd9226253aa09ab4e03afeba4616b12233273ae23139391399e9bf924512",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "24a599c259f2190da68f1713bdbf3ae840f8c443cc9257d3f08c153d9807ef2c",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set@Quaternion@@QAEXMMMM@Z",
+      "symbol_prefix": "?Set@Quaternion@@QAEXMMMM@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431104,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431136,
+      "method": "006221a0",
+      "body_bytes": 89,
+      "body_sha256": "831aca599f12e2679928c873f989bb424c39af15cf3552ab928d9176e37403bf",
+      "padding_bytes": 7,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "c8869bc3b8a5a488914094fa2b61ee332bb40ba7b8fa6ae6e3361a04c7a6d843",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Normalize@Quaternion@@QAEXXZ",
+      "symbol_prefix": "?Normalize@Quaternion@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 43,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431136,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431232,
+      "method": "00622200",
+      "body_bytes": 41,
+      "body_sha256": "0cb9b89873f4f0036141bcb4478a2bd70d2cd22266667ea3555afa691ba9a59d",
+      "padding_bytes": 7,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "5801b4fcec30d50724031e2c14839d525bfb742d3416307fa05abeca88819e28",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Scale@Quaternion@@QAEXM@Z",
+      "symbol_prefix": "?Scale@Quaternion@@QAEXM@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431232,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431280,
+      "method": "00622230",
+      "body_bytes": 10,
+      "body_sha256": "5d003c0ea62389be7bf7303b1dd1fe941b958887269927c5b14803ae78132f89",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "96ee7f621a8155bb8ff9fe0dc74c72e82e15c1411737187787e891a43f61fa98",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??AQuaternion@@QAEAAMH@Z",
+      "symbol_prefix": "??AQuaternion@@QAEAAMH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431280,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431296,
+      "method": "00622240",
+      "body_bytes": 10,
+      "body_sha256": "f96a54f9f2eb618806bc53c7553032b790e56ee74a900a112f3802e8b8374ced",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "0353668c0e8237f2588e5ece3e4f0635dae972257be2bf5a1eddbb6e5614362b",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??AQuaternion@@QBE?BMH@Z",
+      "symbol_prefix": "??AQuaternion@@QBE?BMH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431312,
+      "method": "00622250",
+      "body_bytes": 59,
+      "body_sha256": "4fa5f394a7bbe8bd68db56529130e483031d724752ad5f44e53e8418e3683cbb",
+      "padding_bytes": 5,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "5c8f9de8401294598c80efe0ea6a2d09bc9535382e5ff2e8415c4e0f1e24354a",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??4Quaternion@@QAE?AV0@ABV0@@Z",
+      "symbol_prefix": "??4Quaternion@@QAE?AV0@ABV0@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431312,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6431376,
+      "method": "00622290",
+      "body_bytes": 358,
+      "body_sha256": "f2f29adf80282ce043cc5493e92b5aa05610efeaf58701c3bb72f734898ad797",
+      "padding_bytes": 10,
+      "full_extent_bytes": 368,
+      "full_extent_sha256": "8e3016634ba739e37cff3fd024e642c01cd89501b783141c24b5dd241c2fe011",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Image-derived bound (manifests/image_bounds.csv, image_bounds.py; start end of bound exact row 00622250, end bound row)",
+      "padding_provenance": null,
+      "bound": "image-derived",
+      "symbol": "?Make_Closest@Quaternion@@QAEAAV1@ABV1@@Z",
+      "symbol_prefix": "?Make_Closest@Quaternion@@QAEAAV1@ABV1@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 47,
+          "kind": 20,
+          "symbol": "?Inverse@@YI?AVQuaternion@@ABV1@@Z",
+          "target": 6432240,
+          "addend": 0,
+          "resolved": 813
+        },
+        {
+          "offset": 61,
+          "kind": 20,
+          "symbol": "??D@YI?AVQuaternion@@ABV0@0@Z",
+          "target": 6431744,
+          "addend": 0,
+          "resolved": 303
+        },
+        {
+          "offset": 132,
+          "kind": 20,
+          "symbol": "??0Quaternion@@QAE@MMMM@Z",
+          "target": 6431072,
+          "addend": 0,
+          "resolved": 4294966856
+        },
+        {
+          "offset": 170,
+          "kind": 20,
+          "symbol": "?Inverse@@YI?AVQuaternion@@ABV1@@Z",
+          "target": 6432240,
+          "addend": 0,
+          "resolved": 690
+        },
+        {
+          "offset": 184,
+          "kind": 20,
+          "symbol": "??D@YI?AVQuaternion@@ABV0@0@Z",
+          "target": 6431744,
+          "addend": 0,
+          "resolved": 180
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431376,
+      "source_quality_family": "rebuild",
+      "bound_population": "image-bounds"
+    },
+    {
+      "entry": 6431744,
+      "method": "00622400",
+      "body_bytes": 367,
+      "body_sha256": "a727ba1cf470f3c31a46b270f65b100713389e9c0d0e9de1bda40e8fb6b5252a",
+      "padding_bytes": 1,
+      "full_extent_bytes": 368,
+      "full_extent_sha256": "4d5967b586122e477fa4f59404ad791ecc434fac628e536e2921dd886adb5394",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??D@YI?AVQuaternion@@ABV0@0@Z",
+      "symbol_prefix": "??D@YI?AVQuaternion@@ABV0@0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 277,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6431744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6432112,
+      "method": "00622570",
+      "body_bytes": 122,
+      "body_sha256": "a1b491cd01011d81b6e1fa49215624a897d092a48b38d562be3b43a71b130a6a",
+      "padding_bytes": 6,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "d9adf2282d38d97276bf1dc16b98b60bb32b141a071f7ef73ac26c3b07427555",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??K@YI?AVQuaternion@@ABV0@0@Z",
+      "symbol_prefix": "??K@YI?AVQuaternion@@ABV0@0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "??D@YI?AVQuaternion@@ABV0@0@Z",
+          "target": 6431744,
+          "addend": 0,
+          "resolved": 4294966839
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6432112,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6432240,
+      "method": "006225f0",
+      "body_bytes": 69,
+      "body_sha256": "9224beb645ebd3a6c4965045f6cd8654e825804e664d0a8001e0c4a3393d8140",
+      "padding_bytes": 11,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "31060cca56822f2a0cfb069420934b59b17c2dd2db9bdd2e1922023232cfb286",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Inverse@@YI?AVQuaternion@@ABV1@@Z",
+      "symbol_prefix": "?Inverse@@YI?AVQuaternion@@ABV1@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6432240,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6432320,
+      "method": "00622640",
+      "body_bytes": 69,
+      "body_sha256": "9224beb645ebd3a6c4965045f6cd8654e825804e664d0a8001e0c4a3393d8140",
+      "padding_bytes": 11,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "31060cca56822f2a0cfb069420934b59b17c2dd2db9bdd2e1922023232cfb286",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Conjugate@@YI?AVQuaternion@@ABV1@@Z",
+      "symbol_prefix": "?Conjugate@@YI?AVQuaternion@@ABV1@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6432320,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6432400,
+      "method": "00622690",
+      "body_bytes": 785,
+      "body_sha256": "ac7cc84c3cc62931802225885284755368435719be578d0df803524fcbdd9c5b",
+      "padding_bytes": 15,
+      "full_extent_bytes": 800,
+      "full_extent_sha256": "2d75fc0844ab276ea86aa8f2337cd5c917fd8ef2566a67fc30dc0a164dcafac8",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Trackball@@YI?AVQuaternion@@MMMMM@Z",
+      "symbol_prefix": "?Trackball@@YI?AVQuaternion@@MMMMM@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 131,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491961
+        },
+        {
+          "offset": 140,
+          "kind": 6,
+          "symbol": "__real@4@3ffeb504f30000000000",
+          "target": 8029784,
+          "addend": 0,
+          "resolved": 8029784
+        },
+        {
+          "offset": 183,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491909
+        },
+        {
+          "offset": 198,
+          "kind": 6,
+          "symbol": "__real@4@3ffeb504f367f3bcd800",
+          "target": 8029780,
+          "addend": 0,
+          "resolved": 8029780
+        },
+        {
+          "offset": 237,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491855
+        },
+        {
+          "offset": 276,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491816
+        },
+        {
+          "offset": 287,
+          "kind": 6,
+          "symbol": "__real@4@3ffeb504f367f3bcd800",
+          "target": 8029780,
+          "addend": 0,
+          "resolved": 8029780
+        },
+        {
+          "offset": 426,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491666
+        },
+        {
+          "offset": 442,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 457,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 465,
+          "kind": 6,
+          "symbol": "__real@4@bfff8000000000000000",
+          "target": 8029776,
+          "addend": 0,
+          "resolved": 8029776
+        },
+        {
+          "offset": 480,
+          "kind": 6,
+          "symbol": "__real@4@bfff8000000000000000",
+          "target": 8029776,
+          "addend": 0,
+          "resolved": 8029776
+        },
+        {
+          "offset": 491,
+          "kind": 20,
+          "symbol": "?asin@fastmath@@YANN@Z",
+          "target": 4957520,
+          "addend": 0,
+          "resolved": 4293491921
+        },
+        {
+          "offset": 565,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491527
+        },
+        {
+          "offset": 571,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 618,
+          "kind": 20,
+          "symbol": "??0Vector3@@QAE@MMM@Z",
+          "target": 4421264,
+          "addend": 0,
+          "resolved": 4292955538
+        },
+        {
+          "offset": 668,
+          "kind": 6,
+          "symbol": "__real@4@3ffe8000000000000000",
+          "target": 7986560,
+          "addend": 0,
+          "resolved": 7986560
+        },
+        {
+          "offset": 711,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293491493
+        },
+        {
+          "offset": 727,
+          "kind": 20,
+          "symbol": "?Scale@Quaternion@@QAEXM@Z",
+          "target": 6431232,
+          "addend": 0,
+          "resolved": 4294965397
+        },
+        {
+          "offset": 734,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4293491550
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6432400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6433200,
+      "method": "006229b0",
+      "body_bytes": 266,
+      "body_sha256": "deaea5fc172ddf0026d17169f3a233f713b3fad869939db32bb6fd20a2ea7bb4",
+      "padding_bytes": 6,
+      "full_extent_bytes": 272,
+      "full_extent_sha256": "36b05ce470c01a9b8c0b421afa02bc212eba5cb846b6a2e60e2561f22cf5c3fd",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Axis_To_Quat@@YI?AVQuaternion@@ABVVector3@@M@Z",
+      "symbol_prefix": "?Axis_To_Quat@@YI?AVQuaternion@@ABVVector3@@M@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 64,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293491228
+        },
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 158,
+          "kind": 6,
+          "symbol": "__real@4@3ffe8000000000000000",
+          "target": 7986560,
+          "addend": 0,
+          "resolved": 7986560
+        },
+        {
+          "offset": 177,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293491227
+        },
+        {
+          "offset": 216,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4293491268
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6433200,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6433472,
+      "method": "00622ac0",
+      "body_bytes": 409,
+      "body_sha256": "47bacdcc78f916286a04b4236d45a8683a470e3df65922ddb724ff0e1e00fc62",
+      "padding_bytes": 7,
+      "full_extent_bytes": 416,
+      "full_extent_sha256": "a4e8145091e7dbbca164182e534a38fef1260bee6925c0dfa2cd9fce0ee0f203",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Slerp@@YI?AVQuaternion@@ABV1@0M@Z",
+      "symbol_prefix": "?Slerp@@YI?AVQuaternion@@ABV1@0M@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "__real@8@3feea7c5ac471b478800",
+          "target": 7980320,
+          "addend": 0,
+          "resolved": 7980320
+        },
+        {
+          "offset": 108,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 118,
+          "kind": 6,
+          "symbol": "__real@8@3feea7c5ac471b478800",
+          "target": 7980320,
+          "addend": 0,
+          "resolved": 7980320
+        },
+        {
+          "offset": 140,
+          "kind": 20,
+          "symbol": "?acos@fastmath@@YANN@Z",
+          "target": 4957568,
+          "addend": 0,
+          "resolved": 4293491248
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293490973
+        },
+        {
+          "offset": 169,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 187,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293490945
+        },
+        {
+          "offset": 210,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293490922
+        },
+        {
+          "offset": 225,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 281,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 293,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa221688800",
+          "target": 8029792,
+          "addend": 0,
+          "resolved": 8029792
+        },
+        {
+          "offset": 301,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293490831
+        },
+        {
+          "offset": 314,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa221688800",
+          "target": 8029792,
+          "addend": 0,
+          "resolved": 8029792
+        },
+        {
+          "offset": 322,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4293490810
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6433472,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6433888,
+      "method": "00622c60",
+      "body_bytes": 581,
+      "body_sha256": "e32f6894c59b451bf354d0b4fb7d4b06f782afe06344536368db94ffeb38f692",
+      "padding_bytes": 11,
+      "full_extent_bytes": 592,
+      "full_extent_sha256": "f471a10225987a0202a77ad348661846bb80c3653ec37e59a982de7b645b62cd",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Build_Quaternion@@YI?AVQuaternion@@ABVMatrix3D@@@Z",
+      "symbol_prefix": "?Build_Quaternion@@YI?AVQuaternion@@ABVMatrix3D@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 215,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 228,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 239,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293490365
+        },
+        {
+          "offset": 247,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 260,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 419,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 431,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4293490173
+        },
+        {
+          "offset": 439,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 455,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6433888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6434480,
+      "method": "00622eb0",
+      "body_bytes": 245,
+      "body_sha256": "c45bab73ff17ab1909be591622fcbf8c27f1f66762ea30f19e883e4b683b7883",
+      "padding_bytes": 11,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "b530fd82bd3c6d2ccf6fc715b322e509275e66607f522c79ea696552035d3dab",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Build_Matrix3D@@YI?AVMatrix3D@@ABVQuaternion@@@Z",
+      "symbol_prefix": "?Build_Matrix3D@@YI?AVMatrix3D@@ABVQuaternion@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 37,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 127,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 229,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        }
+      ],
+      "source_sha256": "2f1f9df13ad91cac0fcd95dce0de9c7bab2a751e0ce34afb2fc4782ebc869352",
+      "source": "src/quat.cpp",
+      "population": "rebuild-quat",
+      "source_order": 6434480,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

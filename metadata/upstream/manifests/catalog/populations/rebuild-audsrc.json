@@ -1,0 +1,517 @@
+{
+  "id": "rebuild-audsrc",
+  "population": {
+    "id": "rebuild-audsrc",
+    "inventory_sha256": "49d1b94a6af7100dc3b6172988bde49feb61079e5601883779908eef48ef1ada",
+    "gaps_sha256": "6fb700a607b66ded0937cc9ccc5f85b8f1c4c0841370f4a4e136db6a780847ee",
+    "historical_population_sha256": "7c47420a953ca8d3e0daed57b3355ae97ee180ed8d1e260cd58ac382c2cd844a",
+    "historical_acceptance_sha256": "4ac58e2d16dca904d6551802f8aa4208f67ff5d73a31fa98aa56efdc9cb63149"
+  },
+  "references": {
+    "??2@YAPAXI@Z": 7872535,
+    "?ListInit@@YIXPAUListNode@@@Z": 4223472,
+    "??3@YAXPAX@Z": 7871803,
+    "?ListNodeInsert@@YIXPAUListNode@@0@Z": 4223824,
+    "?ListNodeNext@@YIPAUListNode@@PAU1@@Z": 4223904,
+    "__allmul": 7872704,
+    "__aulldiv": 7873920,
+    "?ListNodeInit@@YIXPAUListNode@@@Z": 4223488,
+    "_malloc": 7874096,
+    "_free": 7874024,
+    "?AudioCreateSample@@YIPAUAudioSample@@I@Z": 4227968,
+    "?AudioSampleDestroy@@YIXPAUAudioSample@@@Z": 4228064,
+    "?AudioSampleInit@@YIXPAUAudioSample@@@Z": 4228096,
+    "?AudioSampleAddFrame@@YIXPAUAudioSample@@PAUAudioFrame@@@Z": 4228128,
+    "?AudioSampleFirstFrame@@YIPAUAudioFrame@@PAUAudioSample@@@Z": 4228160,
+    "?AudioSampleDeinit@@YIXPAUAudioSample@@@Z": 4228176,
+    "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z": 4228192,
+    "?AudioFormatTime@@YI_KPAUAudioFormat@@H@Z": 4228224,
+    "?AudioFormatInit@@YIXPAUAudioFormat@@@Z": 4228288,
+    "?AudioFormatUpdate@@YIXPAUAudioFormat@@@Z": 4228304,
+    "?AudioFrameInit@@YIXPAUAudioFrame@@PAXH@Z": 4228352,
+    "?AudioFrameDeinit@@YIXPAUAudioFrame@@@Z": 4228384,
+    "?AudioFormatReadWaveFile@@YIHPAVFileClass@@PAUAudioFormat@@PAH@Z": 4228400
+  },
+  "regions": [
+    {
+      "entry": 4227968,
+      "method": "00408380",
+      "body_bytes": 92,
+      "body_sha256": "6011e00e349fc7d968fdd391597964ae7a0d370b4dbc3229c01dbc29b1039c4b",
+      "padding_bytes": 4,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "8d0ecd826295a6431b576df183d9d5b729c18237e5b2026e2b551b2194330e0c",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioCreateSample@@YIPAUAudioSample@@I@Z",
+      "symbol_prefix": "?AudioCreateSample@@YIPAUAudioSample@@I@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3644555
+        },
+        {
+          "offset": 45,
+          "kind": 20,
+          "symbol": "?ListInit@@YIXPAUListNode@@@Z",
+          "target": 4223472,
+          "addend": 0,
+          "resolved": 4294962751
+        },
+        {
+          "offset": 54,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3644509
+        },
+        {
+          "offset": 73,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3643758
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4227968,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228064,
+      "method": "004083e0",
+      "body_bytes": 29,
+      "body_sha256": "b1968e8facc1371c6f9c28d446fea2fd5eb288c8fe8cf4b54c38e554cfad98c7",
+      "padding_bytes": 3,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "43fb47d7eec5f1bb56f5cd3ffb811888660d267e3456ade6f8cc9912eecd7fb5",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioSampleDestroy@@YIXPAUAudioSample@@@Z",
+      "symbol_prefix": "?AudioSampleDestroy@@YIXPAUAudioSample@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3643724
+        },
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3643715
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228064,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228096,
+      "method": "00408400",
+      "body_bytes": 21,
+      "body_sha256": "cc68378f5331c2a15adef8a14dd438ac5aec3ab99ca18faccca1ab7005ef56c7",
+      "padding_bytes": 11,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "5da026711e835879a1c5b7e5214674acd9be079ecbd2d2664e6157a4244a564a",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioSampleInit@@YIXPAUAudioSample@@@Z",
+      "symbol_prefix": "?AudioSampleInit@@YIXPAUAudioSample@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "?ListInit@@YIXPAUListNode@@@Z",
+          "target": 4223472,
+          "addend": 0,
+          "resolved": 4294962651
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228096,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228128,
+      "method": "00408420",
+      "body_bytes": 31,
+      "body_sha256": "2d9855081cf338f69319eaaa5d7d317d4decd3771e74c34ea6d7b4eef46a04b1",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "b85d6f2be025cc2ed5c252269b91658565f70fb8967189b805817e733c42fdef",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioSampleAddFrame@@YIXPAUAudioSample@@PAUAudioFrame@@@Z",
+      "symbol_prefix": "?AudioSampleAddFrame@@YIXPAUAudioSample@@PAUAudioFrame@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 20,
+          "symbol": "?ListNodeInsert@@YIXPAUListNode@@0@Z",
+          "target": 4223824,
+          "addend": 0,
+          "resolved": 4294962978
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228128,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228160,
+      "method": "00408440",
+      "body_bytes": 8,
+      "body_sha256": "49580bdad30efd81f0d191333984afe26a1ea977a08e2282ca83a77aa363149c",
+      "padding_bytes": 8,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "253c058fc766b1416bd4ea4d916efa8f536f69ad6b57aabae8973003ad8b1922",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioSampleFirstFrame@@YIPAUAudioFrame@@PAUAudioSample@@@Z",
+      "symbol_prefix": "?AudioSampleFirstFrame@@YIPAUAudioFrame@@PAUAudioSample@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "?ListNodeNext@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223904,
+          "addend": 0,
+          "resolved": 4294963032
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228160,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228176,
+      "method": "00408450",
+      "body_bytes": 1,
+      "body_sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+      "padding_bytes": 15,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "499f1f307c1cb989f968a6b7fcaec591e1828877223d0b0e7e8e8b76cde8c9ca",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioSampleDeinit@@YIXPAUAudioSample@@@Z",
+      "symbol_prefix": "?AudioSampleDeinit@@YIXPAUAudioSample@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228176,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-4352"
+    },
+    {
+      "entry": 4228192,
+      "method": "00408460",
+      "body_bytes": 30,
+      "body_sha256": "4f3a9101144fa30b2446d8804ff1dfc716cb6c5f20721eacec6fa60896acc7c3",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "6b7f5d6cb6c1e1d8c270a5477f36066ea495b2d34910818138aa064497fc107e",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+      "symbol_prefix": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228192,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228224,
+      "method": "00408480",
+      "body_bytes": 51,
+      "body_sha256": "c60db31c80d8e4a598b5dba679c255adb258ed3d7b34b22d17f7d13b5a4d472d",
+      "padding_bytes": 13,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "eeb072c92557141686526cf5e4fd0825769d49ba06ee425db96df9d994841b02",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFormatTime@@YI_KPAUAudioFormat@@H@Z",
+      "symbol_prefix": "?AudioFormatTime@@YI_KPAUAudioFormat@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 22,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3644454
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "__aulldiv",
+          "target": 7873920,
+          "addend": 0,
+          "resolved": 3645654
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228224,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228288,
+      "method": "004084c0",
+      "body_bytes": 14,
+      "body_sha256": "84d599164894f12f15cc9c7ecb48ef12e86e4a6784439f429bc5d1e74e9453d6",
+      "padding_bytes": 2,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "0fbec44d1b7c301394dca141323b7180e292447ec1d04a04aca24fe14d0e1f52",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFormatInit@@YIXPAUAudioFormat@@@Z",
+      "symbol_prefix": "?AudioFormatInit@@YIXPAUAudioFormat@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228288,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228304,
+      "method": "004084d0",
+      "body_bytes": 34,
+      "body_sha256": "183962b8d490cde1dd92cefbfacdf6eaa02c495d00ad45177c25bc4f724a43d6",
+      "padding_bytes": 14,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "5e90f433b921280b787edbff18fff596982c5fb148907ac037d28dff5ec488e8",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFormatUpdate@@YIXPAUAudioFormat@@@Z",
+      "symbol_prefix": "?AudioFormatUpdate@@YIXPAUAudioFormat@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228304,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228352,
+      "method": "00408500",
+      "body_bytes": 29,
+      "body_sha256": "7518fd1ac9459f2f67087f97a7bc2216dfbcecb2b57c50fc077f45ebb99df6da",
+      "padding_bytes": 3,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "65a26635f016a068c33a154102ab9ed651e6236e260d910011d675fe69e1830d",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFrameInit@@YIXPAUAudioFrame@@PAXH@Z",
+      "symbol_prefix": "?AudioFrameInit@@YIXPAUAudioFrame@@PAXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4294962414
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228352,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228384,
+      "method": "00408520",
+      "body_bytes": 8,
+      "body_sha256": "06e06b9002f70c15a151d9dd60ed0d8fe00151ecf1b3a3672fc55d28a4f04225",
+      "padding_bytes": 8,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "430ff98a866fa951f5eb576c94c88cdd669efa2a522355709b1d0b62a73318a0",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFrameDeinit@@YIXPAUAudioFrame@@@Z",
+      "symbol_prefix": "?AudioFrameDeinit@@YIXPAUAudioFrame@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228384,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228400,
+      "method": "00408530",
+      "body_bytes": 468,
+      "body_sha256": "de80ec1be4b968870fd182553eaf308a7da6363e0d33a374fa158e1cd155bf60",
+      "padding_bytes": 12,
+      "full_extent_bytes": 480,
+      "full_extent_sha256": "284ac76cff16587e65073958e21340fc8466518f561d51c3595a6595f84f2d49",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioFormatReadWaveFile@@YIHPAVFileClass@@PAUAudioFormat@@PAH@Z",
+      "symbol_prefix": "?AudioFormatReadWaveFile@@YIHPAVFileClass@@PAUAudioFormat@@PAH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 176,
+          "kind": 20,
+          "symbol": "_malloc",
+          "target": 7874096,
+          "addend": 0,
+          "resolved": 3645516
+        },
+        {
+          "offset": 208,
+          "kind": 20,
+          "symbol": "_malloc",
+          "target": 7874096,
+          "addend": 0,
+          "resolved": 3645484
+        },
+        {
+          "offset": 449,
+          "kind": 20,
+          "symbol": "_free",
+          "target": 7874024,
+          "addend": 0,
+          "resolved": 3645171
+        }
+      ],
+      "source_sha256": "ae4be012fa1b195cfe77c9c01f8127eae10e29036b366cb6043ffc4c0a1e467c",
+      "source": "src/audsrc.cpp",
+      "population": "rebuild-audsrc",
+      "source_order": 4228400,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

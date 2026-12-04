@@ -1,0 +1,333 @@
+{
+  "id": "rebuild-audattr",
+  "population": {
+    "id": "rebuild-audattr",
+    "inventory_sha256": "f6150dab555d7f27ae4e8c333f10271885f5fc28062053b092e96b863174e243",
+    "gaps_sha256": "aa711cc35b13d2ea6f58112850d12f825aa9a4739ed90c1b25475c240129fbd6",
+    "historical_population_sha256": "06479c86e973ab530514b5e2591b023d468efeed9eeaca298d961ef92ae037c4",
+    "historical_acceptance_sha256": "4c6ec31800708dbf26e5d2a3de2de0816225d1d133ccb3e20e8f0ec8416d346a"
+  },
+  "references": {
+    "?AudioLevelInit@@YIXPAUAudioLevel@@H@Z": 4223024,
+    "?AudioLevelSetDuration@@YIXPAUAudioLevel@@_KH@Z": 4223184,
+    "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z": 4223104,
+    "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z": 4223216,
+    "?AudioAttribsInit@@YIXPAUAudioAttribs@@@Z": 4198400,
+    "?AudioAttribsUpdate@@YIXPAUAudioAttribs@@@Z": 4198528,
+    "?AudioAttribsChanged@@YIHPAUAudioAttribs@@@Z": 4198560,
+    "?AudioAttribsApply@@YIXPAUAudioAttribs@@0@Z": 4198592,
+    "?AudioAttribsUsed@@YIXPAUAudioAttribs@@@Z": 4198768,
+    "?AudioAttribsCalcPitch@@YIHPAUAudioAttribs@@H@Z": 4198800
+  },
+  "regions": [
+    {
+      "entry": 4198400,
+      "method": "00401000",
+      "body_bytes": 117,
+      "body_sha256": "c5267e720b43a1107f64da5d50dbbb70c5549d95fbbcf75c307210e6dbef2928",
+      "padding_bytes": 11,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "02f5b9523f22a30dfea7d798d1030f9ced15c6d48d26c7bf28c03d128ad0df68",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsInit@@YIXPAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioAttribsInit@@YIXPAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?AudioLevelInit@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223024,
+          "addend": 0,
+          "resolved": 24609
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?AudioLevelInit@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223024,
+          "addend": 0,
+          "resolved": 24594
+        },
+        {
+          "offset": 41,
+          "kind": 20,
+          "symbol": "?AudioLevelInit@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223024,
+          "addend": 0,
+          "resolved": 24579
+        },
+        {
+          "offset": 60,
+          "kind": 20,
+          "symbol": "?AudioLevelSetDuration@@YIXPAUAudioLevel@@_KH@Z",
+          "target": 4223184,
+          "addend": 0,
+          "resolved": 24720
+        },
+        {
+          "offset": 79,
+          "kind": 20,
+          "symbol": "?AudioLevelSetDuration@@YIXPAUAudioLevel@@_KH@Z",
+          "target": 4223184,
+          "addend": 0,
+          "resolved": 24701
+        },
+        {
+          "offset": 98,
+          "kind": 20,
+          "symbol": "?AudioLevelSetDuration@@YIXPAUAudioLevel@@_KH@Z",
+          "target": 4223184,
+          "addend": 0,
+          "resolved": 24682
+        },
+        {
+          "offset": 113,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 24587
+        }
+      ],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4198528,
+      "method": "00401080",
+      "body_bytes": 25,
+      "body_sha256": "f9df8eced0f4def51ccc5a599fc513724c5801b61cec36403fc47f886cf0410d",
+      "padding_bytes": 7,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "11e565a990f5ff4bfd0d64fdfc201149140d48805f2f758c15973bb3fbb36085",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsUpdate@@YIXPAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioAttribsUpdate@@YIXPAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24680
+        },
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24672
+        },
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24663
+        }
+      ],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198528,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4198560,
+      "method": "004010a0",
+      "body_bytes": 27,
+      "body_sha256": "504e60fe2e05c4b3dea001dd9e76904baddb8ee700a0deaeacdc2004885db726",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9e3caba04fadce59f9617045caaebde1de54c40ab42f40211472165ce76b46c2",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsChanged@@YIHPAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioAttribsChanged@@YIHPAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198560,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4198592,
+      "method": "004010c0",
+      "body_bytes": 164,
+      "body_sha256": "1542656e20a412cc0a8fa1ce641c18e0ae0cf9b5234f9bef63fafa7a0733a829",
+      "padding_bytes": 12,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "f6da98cd2a884882a239f49e5770ce498b330f756221b93c1ed2af0cc3923192",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsApply@@YIXPAUAudioAttribs@@0@Z",
+      "symbol_prefix": "?AudioAttribsApply@@YIXPAUAudioAttribs@@0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 24482
+        },
+        {
+          "offset": 33,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24587
+        },
+        {
+          "offset": 75,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 24433
+        },
+        {
+          "offset": 82,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24538
+        },
+        {
+          "offset": 116,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 24392
+        },
+        {
+          "offset": 124,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24496
+        },
+        {
+          "offset": 149,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 24359
+        },
+        {
+          "offset": 160,
+          "kind": 20,
+          "symbol": "?AudioLevelUpdate@@YIHPAUAudioLevel@@@Z",
+          "target": 4223216,
+          "addend": 0,
+          "resolved": 24460
+        }
+      ],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198592,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4198768,
+      "method": "00401170",
+      "body_bytes": 28,
+      "body_sha256": "9d53681502c8ccd8e495440d2cbcdb2af5334a5491f1a7f6257e1b001f031ad9",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "67d56dcc4f1a1ab0a5444538ae2fd7e92bf624666ed30b8e47045dd80342877b",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsUsed@@YIXPAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioAttribsUsed@@YIXPAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198768,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4198800,
+      "method": "00401190",
+      "body_bytes": 29,
+      "body_sha256": "ed8e25a363da93f6dc6ed3865311d3854052c291ccb697d596b6b08c24b45b26",
+      "padding_bytes": 3,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "4ed140027b041aec27cdb24c36e90c2d851051097c34983ae537e4be2790b339",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioAttribsCalcPitch@@YIHPAUAudioAttribs@@H@Z",
+      "symbol_prefix": "?AudioAttribsCalcPitch@@YIHPAUAudioAttribs@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f7240f517ba6eb12887a37efebb613c7dbd0fae6151d9b1d44abf8ba06b5d12c",
+      "source": "src/audattr.cpp",
+      "population": "rebuild-audattr",
+      "source_order": 4198800,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

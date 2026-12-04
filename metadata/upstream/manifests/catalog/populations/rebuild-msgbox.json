@@ -1,0 +1,353 @@
+{
+  "id": "rebuild-msgbox",
+  "population": {
+    "id": "rebuild-msgbox",
+    "inventory_sha256": "798cb43cc28a339250922e5ae43a4ad075caaccd3a35e8c74bfd448539e1892a",
+    "gaps_sha256": "cb47d042b6f09fa6480431eaaddc42519fff17664e613ffcde2c31fb7dc10f68",
+    "historical_population_sha256": "be20f0036cf3aa1874fbc26a4a1821681762b4af96a361bf5018fa7039f371ac",
+    "historical_acceptance_sha256": "af826b6b73fac44e8d9585252a63f90a71cc529697a208c46d973ec626565988"
+  },
+  "references": {
+    "_RECT_NONE": 10950776,
+    "?MouseCursor@@3PAVMouse@@A": 8625256,
+    "?Darken_Surface@@YIXPAVSurface@@_N@Z": 5331376,
+    "?Message_Box_Proc@@YGHPAUHWND__@@IIJ@Z": 5982400,
+    "?Begin_Dialog@OwnerDraw@@YIPAUHWND__@@HP6GHPAU2@IIJ@ZJ@Z": 6288912,
+    "__imp__SetWindowLongA@12": 7971976,
+    "__imp__GetDlgItem@8": 7971996,
+    "__imp__SendMessageA@16": 7972000,
+    "?Display_Dialog@OwnerDraw@@YIXPAUHWND__@@@Z": 6289344,
+    "?Dialog_Message_Handler@OwnerDraw@@YI_NXZ": 6291664,
+    "?GameActive@@3_NA": 10750296,
+    "?Title_Screen_Restore@@YIX_N@Z": 5337968,
+    "?End_Dialog@OwnerDraw@@YIXPAUHWND__@@@Z": 6289120,
+    "?Default_Dialog_Proc@OwnerDraw@@YIHPAUHWND__@@IIJ@Z": 6290176,
+    "?On_WM_MOVING@@YI_NPAUHWND__@@IJ@Z": 7564672,
+    "__imp__GetWindowLongA@8": 7971980,
+    "_$E2": 5981840,
+    "?Process@WWMessageBox@@QAEHPBG000_N@Z": 5981872,
+    "?Message_Box_On_WM_COMMAND@@YIXPAUHWND__@@HHH@Z": 5982592
+  },
+  "regions": [
+    {
+      "entry": 5981840,
+      "method": "005b4690",
+      "body_bytes": 23,
+      "body_sha256": "0a8be85b2773ac080fd150d8c701cbcefc68ae5cb164247f0e7172bb837bafbe",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "5bb49336de41b6041bfc2f5d145554248e3b10514074039b27e74c5fdaa017c6",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10950776,
+          "addend": 0,
+          "resolved": 10950776
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10950776,
+          "addend": 4,
+          "resolved": 10950780
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10950776,
+          "addend": 8,
+          "resolved": 10950784
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10950776,
+          "addend": 12,
+          "resolved": 10950788
+        }
+      ],
+      "source_sha256": "eea056989bff46066020246b46a080aadef10a2b62fca2f66f97064051fa30d3",
+      "source": "src/msgbox.cpp",
+      "population": "rebuild-msgbox",
+      "source_order": 5981840,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5981872,
+      "method": "005b46b0",
+      "body_bytes": 524,
+      "body_sha256": "38849ac45bc345ff9b015f6b23b66f101128a1514d636518bf0e163c188ccb9d",
+      "padding_bytes": 4,
+      "full_extent_bytes": 528,
+      "full_extent_sha256": "971032067d38d1c0867173ae40670cae9c429c3c5befa9ba6db5f8408182ba7a",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Process@WWMessageBox@@QAEHPBG000_N@Z",
+      "symbol_prefix": "?Process@WWMessageBox@@QAEHPBG000_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 5,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 133,
+          "kind": 20,
+          "symbol": "?Darken_Surface@@YIXPAVSurface@@_N@Z",
+          "target": 5331376,
+          "addend": 0,
+          "resolved": 4294316663
+        },
+        {
+          "offset": 173,
+          "kind": 6,
+          "symbol": "?Message_Box_Proc@@YGHPAUHWND__@@IIJ@Z",
+          "target": 5982400,
+          "addend": 0,
+          "resolved": 5982400
+        },
+        {
+          "offset": 178,
+          "kind": 20,
+          "symbol": "?Begin_Dialog@OwnerDraw@@YIPAUHWND__@@HP6GHPAU2@IIJ@ZJ@Z",
+          "target": 6288912,
+          "addend": 0,
+          "resolved": 306858
+        },
+        {
+          "offset": 203,
+          "kind": 6,
+          "symbol": "__imp__SetWindowLongA@12",
+          "target": 7971976,
+          "addend": 0,
+          "resolved": 7971976
+        },
+        {
+          "offset": 213,
+          "kind": 6,
+          "symbol": "__imp__GetDlgItem@8",
+          "target": 7971996,
+          "addend": 0,
+          "resolved": 7971996
+        },
+        {
+          "offset": 219,
+          "kind": 6,
+          "symbol": "__imp__SendMessageA@16",
+          "target": 7972000,
+          "addend": 0,
+          "resolved": 7972000
+        },
+        {
+          "offset": 358,
+          "kind": 20,
+          "symbol": "?Display_Dialog@OwnerDraw@@YIXPAUHWND__@@@Z",
+          "target": 6289344,
+          "addend": 0,
+          "resolved": 307110
+        },
+        {
+          "offset": 369,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 384,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 395,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 417,
+          "kind": 20,
+          "symbol": "?Dialog_Message_Handler@OwnerDraw@@YI_NXZ",
+          "target": 6291664,
+          "addend": 0,
+          "resolved": 309371
+        },
+        {
+          "offset": 426,
+          "kind": 6,
+          "symbol": "?GameActive@@3_NA",
+          "target": 10750296,
+          "addend": 0,
+          "resolved": 10750296
+        },
+        {
+          "offset": 437,
+          "kind": 20,
+          "symbol": "?Title_Screen_Restore@@YIX_N@Z",
+          "target": 5337968,
+          "addend": 0,
+          "resolved": 4294322951
+        },
+        {
+          "offset": 462,
+          "kind": 20,
+          "symbol": "?End_Dialog@OwnerDraw@@YIXPAUHWND__@@@Z",
+          "target": 6289120,
+          "addend": 0,
+          "resolved": 306782
+        },
+        {
+          "offset": 472,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 487,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        },
+        {
+          "offset": 498,
+          "kind": 6,
+          "symbol": "?MouseCursor@@3PAVMouse@@A",
+          "target": 8625256,
+          "addend": 0,
+          "resolved": 8625256
+        }
+      ],
+      "source_sha256": "eea056989bff46066020246b46a080aadef10a2b62fca2f66f97064051fa30d3",
+      "source": "src/msgbox.cpp",
+      "population": "rebuild-msgbox",
+      "source_order": 5981872,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5982400,
+      "method": "005b48c0",
+      "body_bytes": 179,
+      "body_sha256": "8e34e2aa08ab7ef111b4bbcadf0b4ecc550ff90bfe372bf5b90327f590424cb3",
+      "padding_bytes": 13,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "d345a2b3bf37f87e69f29f93e575140605a82252721f994172204534207b5e0a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Message_Box_Proc@@YGHPAUHWND__@@IIJ@Z",
+      "symbol_prefix": "?Message_Box_Proc@@YGHPAUHWND__@@IIJ@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 27,
+          "kind": 20,
+          "symbol": "?Default_Dialog_Proc@OwnerDraw@@YIHPAUHWND__@@IIJ@Z",
+          "target": 6290176,
+          "addend": 0,
+          "resolved": 307745
+        },
+        {
+          "offset": 61,
+          "kind": 20,
+          "symbol": "?On_WM_MOVING@@YI_NPAUHWND__@@IJ@Z",
+          "target": 7564672,
+          "addend": 0,
+          "resolved": 1582207
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "__imp__GetWindowLongA@8",
+          "target": 7971980,
+          "addend": 0,
+          "resolved": 7971980
+        }
+      ],
+      "source_sha256": "eea056989bff46066020246b46a080aadef10a2b62fca2f66f97064051fa30d3",
+      "source": "src/msgbox.cpp",
+      "population": "rebuild-msgbox",
+      "source_order": 5982400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5982592,
+      "method": "005b4980",
+      "body_bytes": 93,
+      "body_sha256": "c20a9227540be59a4bfc5474a741869a0af35ea9a794b32d3fa072432f947972",
+      "padding_bytes": 3,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "539e36802069acd17c0593660f90a7e39950e16f2bbd5397f477fece48852090",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Message_Box_On_WM_COMMAND@@YIXPAUHWND__@@HHH@Z",
+      "symbol_prefix": "?Message_Box_On_WM_COMMAND@@YIXPAUHWND__@@HHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__imp__GetWindowLongA@8",
+          "target": 7971980,
+          "addend": 0,
+          "resolved": 7971980
+        }
+      ],
+      "source_sha256": "eea056989bff46066020246b46a080aadef10a2b62fca2f66f97064051fa30d3",
+      "source": "src/msgbox.cpp",
+      "population": "rebuild-msgbox",
+      "source_order": 5982592,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

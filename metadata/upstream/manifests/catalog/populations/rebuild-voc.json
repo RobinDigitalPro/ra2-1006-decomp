@@ -1,0 +1,5715 @@
+{
+  "id": "rebuild-voc",
+  "population": {
+    "id": "rebuild-voc",
+    "inventory_sha256": "338729de20ddb7572ceb64e1fb04cb2b187020902ece0bc708a6452a324f2925",
+    "gaps_sha256": "cb405ff4dcdc1c51abf591354c3256ec273931824136be6ec3d25b8bb5ab58c2",
+    "historical_population_sha256": "672e3db0e01e7dfb3c7a51d303a5bb56d480e60c607dc68f54cc9a95956f893c",
+    "historical_acceptance_sha256": "00d0f111251d00d23a1f3a163a2598e8fe25179b89f884fb38a3f80138bf827a"
+  },
+  "references": {
+    "_RECT_NONE": 11339696,
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 11339720,
+    "_ISO_TILE_SIZE": 8055160,
+    "_LEPTONS_PER_PIXEL": 11339832,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 11339792,
+    "_ONE_RAD": 8055168,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 11339784,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 11339744,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 11339688,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 11339840,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 11339752,
+    "_CELL_DIAG_SLOPE_ANGLE": 11339776,
+    "_BRIDGE_LEPTON_HEIGHT": 11339824,
+    "_CELL_NONE": 11339712,
+    "_COORD_NONE": 11339760,
+    "_$E131": 7419856,
+    "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A": 11339800,
+    "??_7?$DynamicVectorClass@PAVVocClass@@@@6B@": 8055180,
+    "_atexit": 7874954,
+    "??_7?$VectorClass@PAVVocClass@@@@6B@": 8055212,
+    "??3@YAXPAX@Z": 7871803,
+    "?AudioEventTypeFind@@YIPAVAudioEventType@@PBD@Z": 4219840,
+    "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z": 4215120,
+    "?Find_Section@INIClass@@QBEPAUINISection@1@PBD@Z": 5294512,
+    "??_C@_0M@OOFK@Invalid?5Voc?$AA@": 8362812,
+    "??_C@_00A@?$AA@": 8635740,
+    "??_C@_06MEDA@Sounds?$AA@": 8280644,
+    "?Get_String@INIClass@@QBEHPBD00PADH@Z": 5302688,
+    "??_C@_03OALN@?5?7?6?$AA@": 8362808,
+    "_strtok": 7876290,
+    "?AudioEventTypeAddSample@@YIHPAVAudioEventType@@PBD@Z": 4220080,
+    "?DefaultVolume@@3MA": 8362608,
+    "??_C@_06OPOL@Volume?$AA@": 8362800,
+    "?Get_Float@INIClass@@QBENPBD0N@Z": 5301152,
+    "__real@4@3ff8a3d70a0000000000": 8019440,
+    "__real@4@3fff8000000000000000": 7976952,
+    "__real@4@00000000000000000000": 7972664,
+    "__real@4@400d8000000000000000": 8026028,
+    "?AudioEventTypeSetVolume@@YIXPAVAudioEventType@@H@Z": 4220256,
+    "??_C@_06IJCK@VShift?$AA@": 8362792,
+    "?Get_Int@INIClass@@QBEHPBD0H@Z": 5298160,
+    "?AudioEventTypeSetVShift@@YIXPAVAudioEventType@@H@Z": 4220464,
+    "?DefaultMinVolume@@3MA": 8362612,
+    "??_C@_09EHOI@MinVolume?$AA@": 8362780,
+    "?AudioEventTypeSetMinVolume@@YIXPAVAudioEventType@@M@Z": 4220416,
+    "??_C@_06HDDE@NORMAL?$AA@": 8178852,
+    "??_C@_08MJHG@Priority?$AA@": 8351800,
+    "?DefaultPriority@@3HA": 8362604,
+    "?AudioPriorityFromName@@YI_NPBDPAH@Z": 4220896,
+    "?AudioEventTypeSetPriority@@YIXPAVAudioEventType@@H@Z": 4220240,
+    "??_C@_06MBHJ@Attack?$AA@": 8182012,
+    "?AudioEventTypeSetAttack@@YIXPAVAudioEventType@@H@Z": 4220208,
+    "??_C@_05DPHK@Decay?$AA@": 8362772,
+    "?AudioEventTypeSetDecay@@YIXPAVAudioEventType@@H@Z": 4220224,
+    "??_C@_07FNBF@Control?$AA@": 8362764,
+    "?DefaultControl@@3IA": 11339856,
+    "?AudioControlApplyKeyword@@YI_NPAIPBD@Z": 4220976,
+    "?AudioEventTypeSetControl@@YIXPAVAudioEventType@@I@Z": 4220288,
+    "??_C@_04FCOP@Type?$AA@": 8232684,
+    "?DefaultType@@3IA": 8362616,
+    "?AudioTypeApplyKeyword@@YIHPAIPBD@Z": 4221056,
+    "?AudioEventTypeSetType@@YIXPAVAudioEventType@@I@Z": 4220368,
+    "?DefaultLimit@@3HA": 8362624,
+    "??_C@_05BMGN@Limit?$AA@": 8362756,
+    "?AudioEventTypeSetLimit@@YIXPAVAudioEventType@@H@Z": 4220384,
+    "??_C@_04PHFA@Loop?$AA@": 8232464,
+    "?AudioEventTypeSetLoop@@YIXPAVAudioEventType@@H@Z": 4220496,
+    "?DefaultRange@@3HA": 8362620,
+    "??_C@_05MCCK@Range?$AA@": 8362748,
+    "?AudioEventTypeSetRange@@YIXPAVAudioEventType@@H@Z": 4220400,
+    "??_C@_05BBKO@Delay?$AA@": 8362740,
+    "_atoi": 7876093,
+    "?AudioEventTypeSetDelay@@YIXPAVAudioEventType@@HH@Z": 4220432,
+    "??_C@_06NDCI@FShift?$AA@": 8362732,
+    "?AudioEventTypeSetFShift@@YIXPAVAudioEventType@@HH@Z": 4220448,
+    "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z": 4219200,
+    "?AudioEventGetType@@YIPAVAudioEventType@@PAVAudioEvent@@@Z": 4219680,
+    "?AudioEventStop@@YIXPAVAudioEvent@@@Z": 4215552,
+    "?AudioEventCreate@@YIPAVAudioEvent@@PAVAudioEventType@@@Z": 4215152,
+    "?AudioEventSetVolume@@YIXPAVAudioEvent@@H@Z": 4219360,
+    "?AudioEventSetPan@@YIXPAVAudioEvent@@H@Z": 4219520,
+    "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z": 4219136,
+    "?Volume_At@@YIMABVCoord@@PAHPAVAudioEventType@@@Z": 7421744,
+    "?TacticalRect@@3V?$TRect@H@@A": 8623664,
+    "__real@4@3ffe8000000000000000": 7986560,
+    "?AudioEventTypeRange@@YIHPAVAudioEventType@@@Z": 4215056,
+    "?AudioEventTypeGetType@@YIIPAVAudioEventType@@@Z": 4215104,
+    "?Map@@3VMouseClass@@A": 8594656,
+    "??AMapClass@@QBEAAVCellClass@@ABVCell@@@Z": 5537904,
+    "?TacticalMap@@3PAVTactical@@A": 8624492,
+    "?Coord_To_Pixel@Tactical@@QAE_NABVCoord@@AAVPoint2D@@@Z": 6957520,
+    "?AudioEventTypeMinVolume@@YIMPAVAudioEventType@@@Z": 4215072,
+    "__real@8@3ffaccccccccccccd000": 7999736,
+    "__real@4@400c8000000000000000": 8055240,
+    "?AudioControllerGetType@@YIPAVAudioEventType@@PAUAudioController@@@Z": 4219264,
+    "?AudioEventTypeLoopsForever@@YIHPAVAudioEventType@@@Z": 4220512,
+    "?AudioEventSetFlag8@@YIXPAVAudioEvent@@@Z": 4215536,
+    "?StaticSoundPool@@3PAUAudioMemoryPool@@A": 11339844,
+    "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z": 4224080,
+    "?Init@AudioController@@QAEXXZ": 4217840,
+    "?ListNodeInit@@YIXPAUListNode@@@Z": 4223488,
+    "?PlayAt@VocClass@@SIPAXHABVCoord@@PAUAudioController@@@Z": 7421536,
+    "?StaticSounds@@3UListNode@@A": 11339728,
+    "?ListNodeInsert@@YIXPAUListNode@@0@Z": 4223824,
+    "?StaticSoundCount@@3HA": 11339848,
+    "?StaticSoundMaximum@@3HA": 11339852,
+    "?ListFirstItem@@YIPAUListNode@@PAU1@@Z": 4223728,
+    "?ListNextItem@@YIPAUListNode@@PAU1@@Z": 4223760,
+    "?UpdateAt@VocClass@@SIPAXABVCoord@@PAUAudioController@@@Z": 7422384,
+    "?ListNodeRemove@@YIXPAUListNode@@@Z": 4223872,
+    "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z": 4224096,
+    "?End@AudioController@@QAEXXZ": 4218848,
+    "?Stop@AudioController@@QAEXXZ": 4218192,
+    "?AudioEventPause@@YIXPAVAudioEvent@@@Z": 4215792,
+    "?AudioEventResume@@YIXPAVAudioEvent@@@Z": 4215872,
+    "?ListInit@@YIXPAUListNode@@@Z": 4223472,
+    "?MemoryPoolCreate@@YIPAUAudioMemoryPool@@II@Z": 4224000,
+    "??_C@_08COGH@Defaults?$AA@": 8362836,
+    "??_C@_09PIFF@SoundList?$AA@": 8362824,
+    "?Entry_Count@INIClass@@QBEHPBD@Z": 5294848,
+    "?Get_Entry@INIClass@@QBEPBDPBDH@Z": 5295616,
+    "_stricmp": 7872288,
+    "??2@YAPAXI@Z": 7872535,
+    "?Fill_In@VocClass@@QAE_NAAVCCINIClass@@@Z": 7420112,
+    "?MemoryPoolDestroy@@YIXPAUAudioMemoryPool@@@Z": 4224064,
+    "??_C@_06CPHF@?$DMnone?$DO?$AA@": 8183500,
+    "?ListCountItems@@YIHPAUListNode@@@Z": 4223712,
+    "?Audio_Stop_Events@@YIXXZ": 4222400,
+    "_$E2": 7419296,
+    "_$E5": 7419328,
+    "_$E8": 7419376,
+    "_$E11": 7419408,
+    "_$E14": 7419440,
+    "_$E17": 7419472,
+    "_$E20": 7419504,
+    "_$E23": 7419536,
+    "_$E26": 7419600,
+    "_$E29": 7419648,
+    "_$E32": 7419696,
+    "_$E35": 7419744,
+    "_$E38": 7419760,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "??_I@YGXPAXIHP6EX0@Z@Z": 4239104,
+    "_$E133": 7419792,
+    "??_G?$DynamicVectorClass@PAVVocClass@@@@UAEPAXI@Z": 7426112,
+    "??_7type_info@@6B@": 8066532,
+    "??_G?$VectorClass@PAVVocClass@@@@UAEPAXI@Z": 7426032,
+    "??0VocClass@@QAE@PBD@Z": 7419920,
+    "??1VocClass@@QAE@XZ": 7420032,
+    "?PlayGlobal@VocClass@@SIPAXHMHPAUAudioController@@@Z": 7421360,
+    "?PlayIndexAtPos@VocClass@@SIPAXHABVCoord@@H@Z": 7422608,
+    "?Sound_Service@@YIXXZ": 7422768,
+    "?Stop_At@VocClass@@SIXABVCoord@@H@Z": 7422896,
+    "?Sound_Clear_Static@@YIXXZ": 7422992,
+    "?Pause@VocStaticSound@@QAEXXZ": 7423072,
+    "?Resume@VocStaticSound@@QAEXXZ": 7423104,
+    "?Sound_Pause_All@@YIXXZ": 7423152,
+    "?Sound_Resume_All@@YIXXZ": 7423216,
+    "?Init_Vocs@@YIXAAVCCINIClass@@@Z": 7423296,
+    "?Free_Vocs@@YIXXZ": 7424096,
+    "?From_Name@VocClass@@SI?AW4VocType@@PBD@Z": 7424320,
+    "?VocClass_From_Name@@YIPAVVocClass@@PBD@Z": 7424400,
+    "?Voc_Name@@YIPBDW4VocType@@@Z": 7424512,
+    "?Voc_Type@VocClass@@QAE?AW4VocType@@XZ": 7424560,
+    "?Has_Event@VocClass@@QBE_NXZ": 7424608,
+    "?Voc_Event_Name@@YIPBDPBVVocClass@@@Z": 7424624,
+    "?Static_Sounds_Save@@YIJPAUIStream@@@Z": 7424656,
+    "?Static_Sounds_Load@@YIJPAUIStream@@@Z": 7424896,
+    "?Controller_Set_Voc@@YIXPAUAudioController@@H@Z": 7425296,
+    "?Clear@?$DynamicVectorClass@PAVVocClass@@@@UAEXXZ": 7425328,
+    "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z": 7425376,
+    "?GetItem@?$VectorClass@PAVVocClass@@@@UBEPAVVocClass@@H@Z": 7425408,
+    "??8?$VectorClass@PAVVocClass@@@@UBE_NABV0@@Z": 7425424,
+    "?Resize@?$VectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z": 7425488,
+    "?Clear@?$VectorClass@PAVVocClass@@@@UAEXXZ": 7425664,
+    "?ID@?$VectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z": 7425712,
+    "?ID@?$VectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z": 7425776,
+    "?Resize@?$DynamicVectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z": 7425808,
+    "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z": 7425984,
+    "??_ESubzoneTrackingStruct@@QAEPAXI@Z": 4239264,
+    "??_G?$VectorClass@USubzoneConnectionStruct@@@@UAEPAXI@Z": 4239920,
+    "??_7?$VectorClass@USubzoneConnectionStruct@@@@6B@": 7972716,
+    "?GetItem@?$VectorClass@USubzoneConnectionStruct@@@@UBE?AUSubzoneConnectionStruct@@H@Z": 4239440,
+    "??8?$VectorClass@USubzoneConnectionStruct@@@@UBE_NABV0@@Z": 4239472,
+    "?Resize@?$VectorClass@USubzoneConnectionStruct@@@@UAE_NHPBUSubzoneConnectionStruct@@@Z": 4239536,
+    "?Clear@?$VectorClass@USubzoneConnectionStruct@@@@UAEXXZ": 4239776,
+    "?ID@?$VectorClass@USubzoneConnectionStruct@@@@UAEHABUSubzoneConnectionStruct@@@Z": 4239824,
+    "?ID@?$VectorClass@USubzoneConnectionStruct@@@@UAEHPBUSubzoneConnectionStruct@@@Z": 4239888
+  },
+  "regions": [
+    {
+      "entry": 7419296,
+      "method": "007135a0",
+      "body_bytes": 23,
+      "body_sha256": "ab6e4d5165b5b0da037dc9cde07b4de7ee8406e1e061fc4174d03155da490326",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "d2dfa0299673d6c98e4a3e808b41e2188772f4ef3070b959faac0634617d2634",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11339696,
+          "addend": 0,
+          "resolved": 11339696
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11339696,
+          "addend": 4,
+          "resolved": 11339700
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11339696,
+          "addend": 8,
+          "resolved": 11339704
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11339696,
+          "addend": 12,
+          "resolved": 11339708
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419328,
+      "method": "007135c0",
+      "body_bytes": 40,
+      "body_sha256": "3e678475ebe1416b48abde0563042245f90652c6f5493b50c51baa6e488be799",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "2fe0626453bd5aa439e0af0a244e0c6ac82d3c8ea79c96653c9c14adfa66689b",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 453599
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4292505138
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 11339720,
+          "addend": 0,
+          "resolved": 11339720
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419328,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419376,
+      "method": "007135f0",
+      "body_bytes": 19,
+      "body_sha256": "39da88a84059f409de3de4d57f715bfba61cec0c521158fd30869c771790c88b",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c5e58c0bf86eebf5342040382d0683501e4c91e939b55bf0c1aafe0b2f919e6d",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 11339720,
+          "addend": 0,
+          "resolved": 11339720
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 8055160,
+          "addend": 0,
+          "resolved": 8055160
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 11339832,
+          "addend": 0,
+          "resolved": 11339832
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419376,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419408,
+      "method": "00713610",
+      "body_bytes": 19,
+      "body_sha256": "541e7515bb9a82eb38cd4c7afdf26dc602752861e60ed25d449a8e8ac205b172",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "ed10f80809a168c77530c3fe9679ca92674efb0f12570f117c8aacc1acae24fc",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 11339832,
+          "addend": 0,
+          "resolved": 11339832
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 11339792,
+          "addend": 0,
+          "resolved": 11339792
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419408,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419440,
+      "method": "00713630",
+      "body_bytes": 19,
+      "body_sha256": "a2325835ad0fd60d3b3889a8a7a1c20bb8a1187c5cb37f23dba790dc88f0cfed",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "a2eda4d6a8eda428a54b330195718a72ae2c0cea3f0fb91079514bcb14a0c28c",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8055168,
+          "addend": 0,
+          "resolved": 8055168
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 11339784,
+          "addend": 0,
+          "resolved": 11339784
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419440,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419472,
+      "method": "00713650",
+      "body_bytes": 19,
+      "body_sha256": "b3df1a321adfda382e90aba9688745c8af922a0a6957117cc13ab600c107a954",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c6346fede67175e5af19c43b6f3509f5ccca5a5e42604cde395c8b30cb681a56",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8055168,
+          "addend": 0,
+          "resolved": 8055168
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 11339744,
+          "addend": 0,
+          "resolved": 11339744
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419472,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419504,
+      "method": "00713670",
+      "body_bytes": 19,
+      "body_sha256": "cbcfd3d0da30e2ff031c372590b9d2ed7a644f800122a291ccec2ef6402a7126",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "97d0a2be10f89f8a92a02c5a1721445d6d9439e1dd762841b8e1620a8d5ff567",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8055168,
+          "addend": 0,
+          "resolved": 8055168
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 11339688,
+          "addend": 0,
+          "resolved": 11339688
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419504,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419536,
+      "method": "00713690",
+      "body_bytes": 49,
+      "body_sha256": "44b70c2215f46620fd63bfb70d5938ec754c388df7997dc79f29d10ff7e0b8c5",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "27b9804a91e9df971ea92e5e33c8551307df91180faa328d43692010dbdc6d2c",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 11339688,
+          "addend": 0,
+          "resolved": 11339688
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 11339744,
+          "addend": 0,
+          "resolved": 11339744
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 4292505209
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 11339720,
+          "addend": 0,
+          "resolved": 11339720
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 440917
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 11339840,
+          "addend": 0,
+          "resolved": 11339840
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419536,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419600,
+      "method": "007136d0",
+      "body_bytes": 33,
+      "body_sha256": "4769b2957cb1ea344a50e191af0980e76fabb2e92e3ecc0bc011fa74802f6228",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "723f083b21bc695c0f07789a8688d2aff470e0439077928fcb2102943c2d3065",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 11339840,
+          "addend": 0,
+          "resolved": 11339840
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4292505289
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 11339752,
+          "addend": 0,
+          "resolved": 11339752
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419600,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419648,
+      "method": "00713700",
+      "body_bytes": 44,
+      "body_sha256": "0c3eeabdaf6c1cf2bfba7a4aff8c1fbf3a3d6ccf11b171f4e04ed006421d6f21",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "7f8a3f30c02799645ee9387ccca24b265f78254792abf3a746f6444715d63a0b",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 11339840,
+          "addend": 0,
+          "resolved": 11339840
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 11339720,
+          "addend": 0,
+          "resolved": 11339720
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4292505230
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 11339776,
+          "addend": 0,
+          "resolved": 11339776
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419696,
+      "method": "00713730",
+      "body_bytes": 39,
+      "body_sha256": "00429301e4d40e32c63cb7f883d1a6e6d834d8871643cdceba61bff72be7bd5d",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "a377c32444b15e465bf29b60de22ae5552f9409a3b91a37b2bec65e98d5a5e93",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 11339840,
+          "addend": 0,
+          "resolved": 11339840
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 440768
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 11339824,
+          "addend": 0,
+          "resolved": 11339824
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419696,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419744,
+      "method": "00713760",
+      "body_bytes": 15,
+      "body_sha256": "06411f1204ac78a996d293a23400ff73f54cab41422a9a528c9a2c1bf992387a",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "575bc793ab35d47541f17bc9b73137d9aefd53180d0f69db2f3c5db6f21dc811",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 11339712,
+          "addend": 0,
+          "resolved": 11339712
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 11339712,
+          "addend": 2,
+          "resolved": 11339714
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419760,
+      "method": "00713770",
+      "body_bytes": 18,
+      "body_sha256": "8b69a5f5db722808de55725fd650d501ba5524bd2e4d114dae9c28765dcf035b",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "5cf5b84a38f7f55f6e2c4d8c920229040083d4815ceaaf88b778d53f5410a2c8",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E38",
+      "symbol_prefix": "_$E38",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 11339760,
+          "addend": 0,
+          "resolved": 11339760
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 11339760,
+          "addend": 4,
+          "resolved": 11339764
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 11339760,
+          "addend": 8,
+          "resolved": 11339768
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419792,
+      "method": "00713790",
+      "body_bytes": 61,
+      "body_sha256": "476d4d2f053dcd54579c753071bce4910bfebc1c0b2f4e9a7c74f9284e1912fc",
+      "padding_bytes": 3,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "e105e3043b7c5bc32d61c089b02e697b15075e6df84909ac2f47626341293c50",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E133",
+      "symbol_prefix": "_$E133",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_$E131",
+          "target": 7419856,
+          "addend": 0,
+          "resolved": 7419856
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 8,
+          "resolved": 11339808
+        },
+        {
+          "offset": 19,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 12,
+          "resolved": 11339812
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 13,
+          "resolved": 11339813
+        },
+        {
+          "offset": 31,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 35,
+          "kind": 6,
+          "symbol": "??_7?$DynamicVectorClass@PAVVocClass@@@@6B@",
+          "target": 8055180,
+          "addend": 0,
+          "resolved": 8055180
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 20,
+          "resolved": 11339820
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 55,
+          "kind": 20,
+          "symbol": "_atexit",
+          "target": 7874954,
+          "addend": 0,
+          "resolved": 455103
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419792,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419856,
+      "method": "007137d0",
+      "body_bytes": 59,
+      "body_sha256": "9b2ed143b78e348aceb2759bdbd1a10f5486d0a0f7287615814b1b73b1b514fa",
+      "padding_bytes": 5,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "84d32c1abb4cc41f88f8800f5b685f4170901ab27173c6da9d7e589da3d767ad",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E131",
+      "symbol_prefix": "_$E131",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "??_7?$VectorClass@PAVVocClass@@@@6B@",
+          "target": 8055212,
+          "addend": 0,
+          "resolved": 8055212
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 13,
+          "resolved": 11339813
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 451911
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 47,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 13,
+          "resolved": 11339813
+        },
+        {
+          "offset": 53,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 8,
+          "resolved": 11339808
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419856,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7419920,
+      "method": "00713810",
+      "body_bytes": 109,
+      "body_sha256": "3d9f84b5328064018962051e81d264f55af4b2706a82c91b6f668b7c4996e535",
+      "padding_bytes": 3,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "46c02797385b906427047ec0afad5b319f573ff16dc544312086421ab7c5c86f",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0VocClass@@QAE@PBD@Z",
+      "symbol_prefix": "??0VocClass@@QAE@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 8,
+          "resolved": 11339808
+        },
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 13,
+          "resolved": 11339813
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 20,
+          "resolved": 11339820
+        },
+        {
+          "offset": 49,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 57,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 79,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 97,
+          "kind": 20,
+          "symbol": "?AudioEventTypeFind@@YIPAVAudioEventType@@PBD@Z",
+          "target": 4219840,
+          "addend": 0,
+          "resolved": 4291767115
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7419920,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7420032,
+      "method": "00713880",
+      "body_bytes": 76,
+      "body_sha256": "acb2633b56f1e590fa1586e9176af178d17f025db53641b9b0b80445cba58d1b",
+      "padding_bytes": 4,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "e10b2870a6dd6cf32cd911d460fa5af95a31448f0be894ca3af1f2fd1dabfdf2",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1VocClass@@QAE@XZ",
+      "symbol_prefix": "??1VocClass@@QAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 17,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 31,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 52,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 66,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7420032,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7420112,
+      "method": "007138d0",
+      "body_bytes": 1239,
+      "body_sha256": "b27cb74623516658d0a42aeb4b8bdf6dba715e8c9805691cc2b52dec8aabe895",
+      "padding_bytes": 9,
+      "full_extent_bytes": 1248,
+      "full_extent_sha256": "9dae6f0b8f4c947163b9a0f07f01ca604d169b7664fe084b2cf4bb5f7413eadd",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Fill_In@VocClass@@QAE_NAAVCCINIClass@@@Z",
+      "symbol_prefix": "?Fill_In@VocClass@@QAE_NAAVCCINIClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291762279
+        },
+        {
+          "offset": 36,
+          "kind": 20,
+          "symbol": "?Find_Section@INIClass@@QBEPAUINISection@1@PBD@Z",
+          "target": 5294512,
+          "addend": 0,
+          "resolved": 4292841656
+        },
+        {
+          "offset": 60,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291762240
+        },
+        {
+          "offset": 67,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 82,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "??_C@_06MEDA@Sounds?$AA@",
+          "target": 8280644,
+          "addend": 0,
+          "resolved": 8280644
+        },
+        {
+          "offset": 95,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292849773
+        },
+        {
+          "offset": 104,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 110,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 456064
+        },
+        {
+          "offset": 126,
+          "kind": 20,
+          "symbol": "?AudioEventTypeAddSample@@YIHPAVAudioEventType@@PBD@Z",
+          "target": 4220080,
+          "addend": 0,
+          "resolved": 4291767134
+        },
+        {
+          "offset": 131,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 138,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 456036
+        },
+        {
+          "offset": 156,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291762144
+        },
+        {
+          "offset": 163,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 169,
+          "kind": 6,
+          "symbol": "?DefaultVolume@@3MA",
+          "target": 8362608,
+          "addend": 0,
+          "resolved": 8362608
+        },
+        {
+          "offset": 182,
+          "kind": 6,
+          "symbol": "??_C@_06OPOL@Volume?$AA@",
+          "target": 8362800,
+          "addend": 0,
+          "resolved": 8362800
+        },
+        {
+          "offset": 188,
+          "kind": 20,
+          "symbol": "?Get_Float@INIClass@@QBENPBD0N@Z",
+          "target": 5301152,
+          "addend": 0,
+          "resolved": 4292848144
+        },
+        {
+          "offset": 194,
+          "kind": 6,
+          "symbol": "__real@4@3ff8a3d70a0000000000",
+          "target": 8019440,
+          "addend": 0,
+          "resolved": 8019440
+        },
+        {
+          "offset": 200,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 215,
+          "kind": 6,
+          "symbol": "__real@4@3fff8000000000000000",
+          "target": 7976952,
+          "addend": 0,
+          "resolved": 7976952
+        },
+        {
+          "offset": 223,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 238,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 244,
+          "kind": 6,
+          "symbol": "__real@4@400d8000000000000000",
+          "target": 8026028,
+          "addend": 0,
+          "resolved": 8026028
+        },
+        {
+          "offset": 249,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 440131
+        },
+        {
+          "offset": 258,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetVolume@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220256,
+          "addend": 0,
+          "resolved": 4291767178
+        },
+        {
+          "offset": 269,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291762031
+        },
+        {
+          "offset": 276,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 283,
+          "kind": 6,
+          "symbol": "??_C@_06IJCK@VShift?$AA@",
+          "target": 8362792,
+          "addend": 0,
+          "resolved": 8362792
+        },
+        {
+          "offset": 291,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292845049
+        },
+        {
+          "offset": 300,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetVShift@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220464,
+          "addend": 0,
+          "resolved": 4291767344
+        },
+        {
+          "offset": 311,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761989
+        },
+        {
+          "offset": 318,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 324,
+          "kind": 6,
+          "symbol": "?DefaultMinVolume@@3MA",
+          "target": 8362612,
+          "addend": 0,
+          "resolved": 8362612
+        },
+        {
+          "offset": 337,
+          "kind": 6,
+          "symbol": "??_C@_09EHOI@MinVolume?$AA@",
+          "target": 8362780,
+          "addend": 0,
+          "resolved": 8362780
+        },
+        {
+          "offset": 343,
+          "kind": 20,
+          "symbol": "?Get_Float@INIClass@@QBENPBD0N@Z",
+          "target": 5301152,
+          "addend": 0,
+          "resolved": 4292847989
+        },
+        {
+          "offset": 349,
+          "kind": 6,
+          "symbol": "__real@4@3ff8a3d70a0000000000",
+          "target": 8019440,
+          "addend": 0,
+          "resolved": 8019440
+        },
+        {
+          "offset": 359,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 386,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 413,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetMinVolume@@YIXPAVAudioEventType@@M@Z",
+          "target": 4220416,
+          "addend": 0,
+          "resolved": 4291767183
+        },
+        {
+          "offset": 424,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761876
+        },
+        {
+          "offset": 431,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 446,
+          "kind": 6,
+          "symbol": "??_C@_06HDDE@NORMAL?$AA@",
+          "target": 8178852,
+          "addend": 0,
+          "resolved": 8178852
+        },
+        {
+          "offset": 451,
+          "kind": 6,
+          "symbol": "??_C@_08MJHG@Priority?$AA@",
+          "target": 8351800,
+          "addend": 0,
+          "resolved": 8351800
+        },
+        {
+          "offset": 459,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292849409
+        },
+        {
+          "offset": 465,
+          "kind": 6,
+          "symbol": "?DefaultPriority@@3HA",
+          "target": 8362604,
+          "addend": 0,
+          "resolved": 8362604
+        },
+        {
+          "offset": 482,
+          "kind": 20,
+          "symbol": "?AudioPriorityFromName@@YI_NPBDPAH@Z",
+          "target": 4220896,
+          "addend": 0,
+          "resolved": 4291767594
+        },
+        {
+          "offset": 493,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetPriority@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220240,
+          "addend": 0,
+          "resolved": 4291766927
+        },
+        {
+          "offset": 504,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761796
+        },
+        {
+          "offset": 511,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 518,
+          "kind": 6,
+          "symbol": "??_C@_06MBHJ@Attack?$AA@",
+          "target": 8182012,
+          "addend": 0,
+          "resolved": 8182012
+        },
+        {
+          "offset": 526,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292844814
+        },
+        {
+          "offset": 535,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetAttack@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220208,
+          "addend": 0,
+          "resolved": 4291766853
+        },
+        {
+          "offset": 546,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761754
+        },
+        {
+          "offset": 553,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 560,
+          "kind": 6,
+          "symbol": "??_C@_05DPHK@Decay?$AA@",
+          "target": 8362772,
+          "addend": 0,
+          "resolved": 8362772
+        },
+        {
+          "offset": 568,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292844772
+        },
+        {
+          "offset": 577,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetDecay@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220224,
+          "addend": 0,
+          "resolved": 4291766827
+        },
+        {
+          "offset": 588,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761712
+        },
+        {
+          "offset": 595,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 610,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 615,
+          "kind": 6,
+          "symbol": "??_C@_07FNBF@Control?$AA@",
+          "target": 8362764,
+          "addend": 0,
+          "resolved": 8362764
+        },
+        {
+          "offset": 623,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292849245
+        },
+        {
+          "offset": 632,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 638,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455536
+        },
+        {
+          "offset": 644,
+          "kind": 6,
+          "symbol": "?DefaultControl@@3IA",
+          "target": 11339856,
+          "addend": 0,
+          "resolved": 11339856
+        },
+        {
+          "offset": 674,
+          "kind": 20,
+          "symbol": "?AudioControlApplyKeyword@@YI_NPAIPBD@Z",
+          "target": 4220976,
+          "addend": 0,
+          "resolved": 4291767482
+        },
+        {
+          "offset": 679,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 686,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455488
+        },
+        {
+          "offset": 704,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetControl@@YIXPAVAudioEventType@@I@Z",
+          "target": 4220288,
+          "addend": 0,
+          "resolved": 4291766764
+        },
+        {
+          "offset": 715,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761585
+        },
+        {
+          "offset": 722,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 737,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 742,
+          "kind": 6,
+          "symbol": "??_C@_04FCOP@Type?$AA@",
+          "target": 8232684,
+          "addend": 0,
+          "resolved": 8232684
+        },
+        {
+          "offset": 750,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292849118
+        },
+        {
+          "offset": 759,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 765,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455409
+        },
+        {
+          "offset": 771,
+          "kind": 6,
+          "symbol": "?DefaultType@@3IA",
+          "target": 8362616,
+          "addend": 0,
+          "resolved": 8362616
+        },
+        {
+          "offset": 801,
+          "kind": 20,
+          "symbol": "?AudioTypeApplyKeyword@@YIHPAIPBD@Z",
+          "target": 4221056,
+          "addend": 0,
+          "resolved": 4291767435
+        },
+        {
+          "offset": 806,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 813,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455361
+        },
+        {
+          "offset": 831,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetType@@YIXPAVAudioEventType@@I@Z",
+          "target": 4220368,
+          "addend": 0,
+          "resolved": 4291766717
+        },
+        {
+          "offset": 842,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761458
+        },
+        {
+          "offset": 849,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 855,
+          "kind": 6,
+          "symbol": "?DefaultLimit@@3HA",
+          "target": 8362624,
+          "addend": 0,
+          "resolved": 8362624
+        },
+        {
+          "offset": 863,
+          "kind": 6,
+          "symbol": "??_C@_05BMGN@Limit?$AA@",
+          "target": 8362756,
+          "addend": 0,
+          "resolved": 8362756
+        },
+        {
+          "offset": 869,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292844471
+        },
+        {
+          "offset": 878,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetLimit@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220384,
+          "addend": 0,
+          "resolved": 4291766686
+        },
+        {
+          "offset": 889,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761411
+        },
+        {
+          "offset": 896,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 903,
+          "kind": 6,
+          "symbol": "??_C@_04PHFA@Loop?$AA@",
+          "target": 8232464,
+          "addend": 0,
+          "resolved": 8232464
+        },
+        {
+          "offset": 911,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292844429
+        },
+        {
+          "offset": 920,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetLoop@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220496,
+          "addend": 0,
+          "resolved": 4291766756
+        },
+        {
+          "offset": 931,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761369
+        },
+        {
+          "offset": 938,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 944,
+          "kind": 6,
+          "symbol": "?DefaultRange@@3HA",
+          "target": 8362620,
+          "addend": 0,
+          "resolved": 8362620
+        },
+        {
+          "offset": 950,
+          "kind": 6,
+          "symbol": "??_C@_05MCCK@Range?$AA@",
+          "target": 8362748,
+          "addend": 0,
+          "resolved": 8362748
+        },
+        {
+          "offset": 958,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292844382
+        },
+        {
+          "offset": 967,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetRange@@YIXPAVAudioEventType@@H@Z",
+          "target": 4220400,
+          "addend": 0,
+          "resolved": 4291766613
+        },
+        {
+          "offset": 978,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761322
+        },
+        {
+          "offset": 985,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 1001,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 1006,
+          "kind": 6,
+          "symbol": "??_C@_05BBKO@Delay?$AA@",
+          "target": 8362740,
+          "addend": 0,
+          "resolved": 8362740
+        },
+        {
+          "offset": 1014,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292848854
+        },
+        {
+          "offset": 1023,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 1029,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455145
+        },
+        {
+          "offset": 1044,
+          "kind": 20,
+          "symbol": "_atoi",
+          "target": 7876093,
+          "addend": 0,
+          "resolved": 454933
+        },
+        {
+          "offset": 1049,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 1058,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455116
+        },
+        {
+          "offset": 1073,
+          "kind": 20,
+          "symbol": "_atoi",
+          "target": 7876093,
+          "addend": 0,
+          "resolved": 454904
+        },
+        {
+          "offset": 1088,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetDelay@@YIXPAVAudioEventType@@HH@Z",
+          "target": 4220432,
+          "addend": 0,
+          "resolved": 4291766524
+        },
+        {
+          "offset": 1100,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291761200
+        },
+        {
+          "offset": 1107,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 1122,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 1127,
+          "kind": 6,
+          "symbol": "??_C@_06NDCI@FShift?$AA@",
+          "target": 8362732,
+          "addend": 0,
+          "resolved": 8362732
+        },
+        {
+          "offset": 1135,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292848733
+        },
+        {
+          "offset": 1144,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 1150,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 455024
+        },
+        {
+          "offset": 1165,
+          "kind": 20,
+          "symbol": "_atoi",
+          "target": 7876093,
+          "addend": 0,
+          "resolved": 454812
+        },
+        {
+          "offset": 1170,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 1179,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 454995
+        },
+        {
+          "offset": 1194,
+          "kind": 20,
+          "symbol": "_atoi",
+          "target": 7876093,
+          "addend": 0,
+          "resolved": 454783
+        },
+        {
+          "offset": 1209,
+          "kind": 20,
+          "symbol": "?AudioEventTypeSetFShift@@YIXPAVAudioEventType@@HH@Z",
+          "target": 4220448,
+          "addend": 0,
+          "resolved": 4291766419
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7420112,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7421360,
+      "method": "00713db0",
+      "body_bytes": 171,
+      "body_sha256": "3f2816363440664a7507875fedf14ea31d684e2592f9df186310a82b953454b2",
+      "padding_bytes": 5,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "e33867f0aec1567e9937389a6eeca1054c15152b47699be454badefdc8e2d58a",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PlayGlobal@VocClass@@SIPAXHMHPAUAudioController@@@Z",
+      "symbol_prefix": "?PlayGlobal@VocClass@@SIPAXHMHPAUAudioController@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 45,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291765087
+        },
+        {
+          "offset": 58,
+          "kind": 20,
+          "symbol": "?AudioEventGetType@@YIPAVAudioEventType@@PAVAudioEvent@@@Z",
+          "target": 4219680,
+          "addend": 0,
+          "resolved": 4291765554
+        },
+        {
+          "offset": 69,
+          "kind": 20,
+          "symbol": "?AudioEventStop@@YIXPAVAudioEvent@@@Z",
+          "target": 4215552,
+          "addend": 0,
+          "resolved": 4291761415
+        },
+        {
+          "offset": 86,
+          "kind": 6,
+          "symbol": "__real@4@400d8000000000000000",
+          "target": 8026028,
+          "addend": 0,
+          "resolved": 8026028
+        },
+        {
+          "offset": 91,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 439041
+        },
+        {
+          "offset": 117,
+          "kind": 20,
+          "symbol": "?AudioEventCreate@@YIPAVAudioEvent@@PAVAudioEventType@@@Z",
+          "target": 4215152,
+          "addend": 0,
+          "resolved": 4291760967
+        },
+        {
+          "offset": 132,
+          "kind": 20,
+          "symbol": "?AudioEventSetVolume@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219360,
+          "addend": 0,
+          "resolved": 4291765160
+        },
+        {
+          "offset": 143,
+          "kind": 20,
+          "symbol": "?AudioEventSetPan@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219520,
+          "addend": 0,
+          "resolved": 4291765309
+        },
+        {
+          "offset": 158,
+          "kind": 20,
+          "symbol": "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z",
+          "target": 4219136,
+          "addend": 0,
+          "resolved": 4291764910
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7421360,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7421536,
+      "method": "00713e60",
+      "body_bytes": 205,
+      "body_sha256": "ffbfdfa3f81d586918e3cc060d5dfe4b1df092f43bdfb9192e423952f9dce7d7",
+      "padding_bytes": 3,
+      "full_extent_bytes": 208,
+      "full_extent_sha256": "4feea57136285fe0f381dc897c618a2eee12a66cc8368b68c5f2ebcc849d982a",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PlayAt@VocClass@@SIPAXHABVCoord@@PAUAudioController@@@Z",
+      "symbol_prefix": "?PlayAt@VocClass@@SIPAXHABVCoord@@PAUAudioController@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 43,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291764913
+        },
+        {
+          "offset": 56,
+          "kind": 20,
+          "symbol": "?AudioEventGetType@@YIPAVAudioEventType@@PAVAudioEvent@@@Z",
+          "target": 4219680,
+          "addend": 0,
+          "resolved": 4291765380
+        },
+        {
+          "offset": 67,
+          "kind": 20,
+          "symbol": "?AudioEventStop@@YIXPAVAudioEvent@@@Z",
+          "target": 4215552,
+          "addend": 0,
+          "resolved": 4291761241
+        },
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "?Volume_At@@YIMABVCoord@@PAHPAVAudioEventType@@@Z",
+          "target": 7421744,
+          "addend": 0,
+          "resolved": 119
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 104,
+          "kind": 6,
+          "symbol": "__real@4@400d8000000000000000",
+          "target": 8026028,
+          "addend": 0,
+          "resolved": 8026028
+        },
+        {
+          "offset": 109,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 438847
+        },
+        {
+          "offset": 135,
+          "kind": 20,
+          "symbol": "?AudioEventCreate@@YIPAVAudioEvent@@PAVAudioEventType@@@Z",
+          "target": 4215152,
+          "addend": 0,
+          "resolved": 4291760773
+        },
+        {
+          "offset": 150,
+          "kind": 20,
+          "symbol": "?AudioEventSetVolume@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219360,
+          "addend": 0,
+          "resolved": 4291764966
+        },
+        {
+          "offset": 161,
+          "kind": 20,
+          "symbol": "?AudioEventSetPan@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219520,
+          "addend": 0,
+          "resolved": 4291765115
+        },
+        {
+          "offset": 176,
+          "kind": 20,
+          "symbol": "?AudioEventStop@@YIXPAVAudioEvent@@@Z",
+          "target": 4215552,
+          "addend": 0,
+          "resolved": 4291761132
+        },
+        {
+          "offset": 192,
+          "kind": 20,
+          "symbol": "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z",
+          "target": 4219136,
+          "addend": 0,
+          "resolved": 4291764700
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7421536,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7421744,
+      "method": "00713f30",
+      "body_bytes": 634,
+      "body_sha256": "e3eb2edc3554df5f0041eb37bd9b1b7e1ae7ab8055323be39b39fde89d9bda53",
+      "padding_bytes": 6,
+      "full_extent_bytes": 640,
+      "full_extent_sha256": "2fff9b94f272c9678752af8e6ed0bee29a080c583217592015ee5eceda42fd1e",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Volume_At@@YIMABVCoord@@PAHPAVAudioEventType@@@Z",
+      "symbol_prefix": "?Volume_At@@YIMABVCoord@@PAHPAVAudioEventType@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "?TacticalRect@@3V?$TRect@H@@A",
+          "target": 8623664,
+          "addend": 8,
+          "resolved": 8623672
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "__real@4@3ffe8000000000000000",
+          "target": 7986560,
+          "addend": 0,
+          "resolved": 7986560
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?TacticalRect@@3V?$TRect@H@@A",
+          "target": 8623664,
+          "addend": 12,
+          "resolved": 8623676
+        },
+        {
+          "offset": 56,
+          "kind": 6,
+          "symbol": "__real@4@3ffe8000000000000000",
+          "target": 7986560,
+          "addend": 0,
+          "resolved": 7986560
+        },
+        {
+          "offset": 75,
+          "kind": 20,
+          "symbol": "?AudioEventTypeRange@@YIHPAVAudioEventType@@@Z",
+          "target": 4215056,
+          "addend": 0,
+          "resolved": 4291760529
+        },
+        {
+          "offset": 103,
+          "kind": 20,
+          "symbol": "?AudioEventTypeGetType@@YIIPAVAudioEventType@@@Z",
+          "target": 4215104,
+          "addend": 0,
+          "resolved": 4291760549
+        },
+        {
+          "offset": 148,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 11339712,
+          "addend": 0,
+          "resolved": 11339712
+        },
+        {
+          "offset": 175,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 11339712,
+          "addend": 2,
+          "resolved": 11339714
+        },
+        {
+          "offset": 183,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 202,
+          "kind": 6,
+          "symbol": "?Map@@3VMouseClass@@A",
+          "target": 8594656,
+          "addend": 0,
+          "resolved": 8594656
+        },
+        {
+          "offset": 208,
+          "kind": 20,
+          "symbol": "??AMapClass@@QBEAAVCellClass@@ABVCell@@@Z",
+          "target": 5537904,
+          "addend": 0,
+          "resolved": 4293083244
+        },
+        {
+          "offset": 223,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 244,
+          "kind": 6,
+          "symbol": "?TacticalMap@@3PAVTactical@@A",
+          "target": 8624492,
+          "addend": 0,
+          "resolved": 8624492
+        },
+        {
+          "offset": 250,
+          "kind": 20,
+          "symbol": "?Coord_To_Pixel@Tactical@@QAE_NABVCoord@@AAVPoint2D@@@Z",
+          "target": 6957520,
+          "addend": 0,
+          "resolved": 4294502818
+        },
+        {
+          "offset": 267,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 438481
+        },
+        {
+          "offset": 297,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 438451
+        },
+        {
+          "offset": 341,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 362,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 377,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 423,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 483,
+          "kind": 20,
+          "symbol": "?AudioEventTypeMinVolume@@YIMPAVAudioEventType@@@Z",
+          "target": 4215072,
+          "addend": 0,
+          "resolved": 4291760137
+        },
+        {
+          "offset": 501,
+          "kind": 20,
+          "symbol": "?AudioEventTypeMinVolume@@YIMPAVAudioEventType@@@Z",
+          "target": 4215072,
+          "addend": 0,
+          "resolved": 4291760119
+        },
+        {
+          "offset": 515,
+          "kind": 6,
+          "symbol": "__real@8@3ffaccccccccccccd000",
+          "target": 7999736,
+          "addend": 0,
+          "resolved": 7999736
+        },
+        {
+          "offset": 528,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 598,
+          "kind": 6,
+          "symbol": "__real@4@400c8000000000000000",
+          "target": 8055240,
+          "addend": 0,
+          "resolved": 8055240
+        },
+        {
+          "offset": 608,
+          "kind": 6,
+          "symbol": "__real@4@400c8000000000000000",
+          "target": 8055240,
+          "addend": 0,
+          "resolved": 8055240
+        },
+        {
+          "offset": 613,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 438135
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7421744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7422384,
+      "method": "007141b0",
+      "body_bytes": 215,
+      "body_sha256": "f132c0930b7977bcce148b2456ac3376f66506a65ad834704faeebe5c0a6db00",
+      "padding_bytes": 9,
+      "full_extent_bytes": 224,
+      "full_extent_sha256": "3e1c3f4881300d08eccd9c0f341dd4672dac857dfa14b6134d18e7d11b5a7c5e",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?UpdateAt@VocClass@@SIPAXABVCoord@@PAUAudioController@@@Z",
+      "symbol_prefix": "?UpdateAt@VocClass@@SIPAXABVCoord@@PAUAudioController@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 24,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291764084
+        },
+        {
+          "offset": 33,
+          "kind": 20,
+          "symbol": "?AudioControllerGetType@@YIPAVAudioEventType@@PAUAudioController@@@Z",
+          "target": 4219264,
+          "addend": 0,
+          "resolved": 4291764139
+        },
+        {
+          "offset": 55,
+          "kind": 20,
+          "symbol": "?Volume_At@@YIMABVCoord@@PAHPAVAudioEventType@@@Z",
+          "target": 7421744,
+          "addend": 0,
+          "resolved": 4294966597
+        },
+        {
+          "offset": 65,
+          "kind": 6,
+          "symbol": "__real@4@00000000000000000000",
+          "target": 7972664,
+          "addend": 0,
+          "resolved": 7972664
+        },
+        {
+          "offset": 83,
+          "kind": 20,
+          "symbol": "?AudioEventTypeLoopsForever@@YIHPAVAudioEventType@@@Z",
+          "target": 4220512,
+          "addend": 0,
+          "resolved": 4291765337
+        },
+        {
+          "offset": 94,
+          "kind": 20,
+          "symbol": "?AudioEventCreate@@YIPAVAudioEvent@@PAVAudioEventType@@@Z",
+          "target": 4215152,
+          "addend": 0,
+          "resolved": 4291759966
+        },
+        {
+          "offset": 107,
+          "kind": 20,
+          "symbol": "?AudioEventSetFlag8@@YIXPAVAudioEvent@@@Z",
+          "target": 4215536,
+          "addend": 0,
+          "resolved": 4291760337
+        },
+        {
+          "offset": 121,
+          "kind": 6,
+          "symbol": "__real@4@400d8000000000000000",
+          "target": 8026028,
+          "addend": 0,
+          "resolved": 8026028
+        },
+        {
+          "offset": 126,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 437982
+        },
+        {
+          "offset": 147,
+          "kind": 20,
+          "symbol": "?AudioEventSetVolume@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219360,
+          "addend": 0,
+          "resolved": 4291764121
+        },
+        {
+          "offset": 158,
+          "kind": 20,
+          "symbol": "?AudioEventSetPan@@YIXPAVAudioEvent@@H@Z",
+          "target": 4219520,
+          "addend": 0,
+          "resolved": 4291764270
+        },
+        {
+          "offset": 168,
+          "kind": 20,
+          "symbol": "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z",
+          "target": 4219136,
+          "addend": 0,
+          "resolved": 4291763876
+        },
+        {
+          "offset": 189,
+          "kind": 20,
+          "symbol": "?AudioEventStop@@YIXPAVAudioEvent@@@Z",
+          "target": 4215552,
+          "addend": 0,
+          "resolved": 4291760271
+        },
+        {
+          "offset": 201,
+          "kind": 20,
+          "symbol": "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z",
+          "target": 4219136,
+          "addend": 0,
+          "resolved": 4291763843
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7422384,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7422608,
+      "method": "00714290",
+      "body_bytes": 152,
+      "body_sha256": "ce2962807e973170a4d0fbe5dccf12df0f21f974eae949c29df7b5222ee1c00f",
+      "padding_bytes": 8,
+      "full_extent_bytes": 160,
+      "full_extent_sha256": "43b059bf65a45d04ac999400504630b4b8efc60cfdbe51ae15d882ad12de6473",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PlayIndexAtPos@VocClass@@SIPAXHABVCoord@@H@Z",
+      "symbol_prefix": "?PlayIndexAtPos@VocClass@@SIPAXHABVCoord@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 21,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z",
+          "target": 4224080,
+          "addend": 0,
+          "resolved": 4291768738
+        },
+        {
+          "offset": 49,
+          "kind": 20,
+          "symbol": "?Init@AudioController@@QAEXXZ",
+          "target": 4217840,
+          "addend": 0,
+          "resolved": 4291762475
+        },
+        {
+          "offset": 56,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4291768116
+        },
+        {
+          "offset": 99,
+          "kind": 20,
+          "symbol": "?PlayAt@VocClass@@SIPAXHABVCoord@@PAUAudioController@@@Z",
+          "target": 7421536,
+          "addend": 0,
+          "resolved": 4294966121
+        },
+        {
+          "offset": 106,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 113,
+          "kind": 20,
+          "symbol": "?ListNodeInsert@@YIXPAUListNode@@0@Z",
+          "target": 4223824,
+          "addend": 0,
+          "resolved": 4291768395
+        },
+        {
+          "offset": 118,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 124,
+          "kind": 6,
+          "symbol": "?StaticSoundMaximum@@3HA",
+          "target": 11339852,
+          "addend": 0,
+          "resolved": 11339852
+        },
+        {
+          "offset": 133,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 140,
+          "kind": 6,
+          "symbol": "?StaticSoundMaximum@@3HA",
+          "target": 11339852,
+          "addend": 0,
+          "resolved": 11339852
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7422608,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7422768,
+      "method": "00714330",
+      "body_bytes": 118,
+      "body_sha256": "057563644c7baee480a10c94a9c96eafc4ed32b9d7d941a8ebf300107bb196ab",
+      "padding_bytes": 10,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "bacf2878c49e6b9dbead81f9cc05fe8c6a6dec986e6216011964b5f2702ad4e8",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Sound_Service@@YIXXZ",
+      "symbol_prefix": "?Sound_Service@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 7,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291768245
+        },
+        {
+          "offset": 22,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291768262
+        },
+        {
+          "offset": 42,
+          "kind": 20,
+          "symbol": "?UpdateAt@VocClass@@SIPAXABVCoord@@PAUAudioController@@@Z",
+          "target": 7422384,
+          "addend": 0,
+          "resolved": 4294966866
+        },
+        {
+          "offset": 52,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291763672
+        },
+        {
+          "offset": 63,
+          "kind": 20,
+          "symbol": "?AudioControllerGetType@@YIPAVAudioEventType@@PAUAudioController@@@Z",
+          "target": 4219264,
+          "addend": 0,
+          "resolved": 4291763725
+        },
+        {
+          "offset": 74,
+          "kind": 20,
+          "symbol": "?AudioEventTypeLoopsForever@@YIHPAVAudioEventType@@@Z",
+          "target": 4220512,
+          "addend": 0,
+          "resolved": 4291764962
+        },
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4291768311
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 98,
+          "kind": 20,
+          "symbol": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+          "target": 4224096,
+          "addend": 0,
+          "resolved": 4291768522
+        },
+        {
+          "offset": 104,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7422768,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7422896,
+      "method": "007143b0",
+      "body_bytes": 82,
+      "body_sha256": "0105d572f0b7a76be907f963e723d2039e600274d8178d6cbe05c3e79ba22d09",
+      "padding_bytes": 14,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "0d654531641142b8c82f0caba1c6f4c7831174e90a7329bca0a2f9d2c3b03954",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Stop_At@VocClass@@SIXABVCoord@@H@Z",
+      "symbol_prefix": "?Stop_At@VocClass@@SIXABVCoord@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291768111
+        },
+        {
+          "offset": 61,
+          "kind": 20,
+          "symbol": "?End@AudioController@@QAEXXZ",
+          "target": 4218848,
+          "addend": 0,
+          "resolved": 4291763183
+        },
+        {
+          "offset": 68,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291768088
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7422896,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7422992,
+      "method": "00714410",
+      "body_bytes": 77,
+      "body_sha256": "d3d175786b3ee8f33f561ee13663870c44d49a55f1c8e280bc22c038c02f0e65",
+      "padding_bytes": 3,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "393f23710b7c6f91273767e05daad6b3012f66b57fe8955242d6e7ec5413823e",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Sound_Clear_Static@@YIXXZ",
+      "symbol_prefix": "?Sound_Clear_Static@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 7,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291768021
+        },
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291768039
+        },
+        {
+          "offset": 31,
+          "kind": 20,
+          "symbol": "?Stop@AudioController@@QAEXXZ",
+          "target": 4218192,
+          "addend": 0,
+          "resolved": 4291762461
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4291768134
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 51,
+          "kind": 20,
+          "symbol": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+          "target": 4224096,
+          "addend": 0,
+          "resolved": 4291768345
+        },
+        {
+          "offset": 57,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7422992,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7423072,
+      "method": "00714460",
+      "body_bytes": 27,
+      "body_sha256": "99e53f5b1c4ca8b6f4c23579811b3f52a8f98d58cc1645fa7a1baa520ffd6af1",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8cad074f5fafd5796f92a1e9dd9a1487000c27e9ca7edd58fbc94493b9ff798c",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Pause@VocStaticSound@@QAEXXZ",
+      "symbol_prefix": "?Pause@VocStaticSound@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291763409
+        },
+        {
+          "offset": 22,
+          "kind": 20,
+          "symbol": "?AudioEventPause@@YIXPAVAudioEvent@@@Z",
+          "target": 4215792,
+          "addend": 0,
+          "resolved": 4291759990
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7423072,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7423104,
+      "method": "00714480",
+      "body_bytes": 45,
+      "body_sha256": "561924477461ef1f90fcaa9174c27a04f9d1334ba5eaaea764db69faae8c827c",
+      "padding_bytes": 3,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "0ddda94e8b0bcbdea8752d56392f2865affc76b9be6d7b00bd26cfd8e1d5d7fb",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Resume@VocStaticSound@@QAEXXZ",
+      "symbol_prefix": "?Resume@VocStaticSound@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291763359
+        },
+        {
+          "offset": 40,
+          "kind": 20,
+          "symbol": "?AudioEventResume@@YIXPAVAudioEvent@@@Z",
+          "target": 4215872,
+          "addend": 0,
+          "resolved": 4291760020
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7423104,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7423152,
+      "method": "007144b0",
+      "body_bytes": 58,
+      "body_sha256": "b511684c0ac32d2a778679a1ec465b2eb845cfa7d4c5ef73348906df2bc7a82a",
+      "padding_bytes": 6,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "37dec3b2fb9343a5185a69bbb345ae0536314b004c2dcd2ed53e35b23d1816ce",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Sound_Pause_All@@YIXXZ",
+      "symbol_prefix": "?Sound_Pause_All@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 7,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291767861
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291763312
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "?AudioEventPause@@YIXPAVAudioEvent@@@Z",
+          "target": 4215792,
+          "addend": 0,
+          "resolved": 4291759893
+        },
+        {
+          "offset": 46,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291767854
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7423152,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7423216,
+      "method": "007144f0",
+      "body_bytes": 76,
+      "body_sha256": "6d2255c5d613a4cdccae18243621a01f75d5fb0a5b1ab7f0e525fee30f6e5318",
+      "padding_bytes": 4,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "66f5029ea3e098d2327f5887e8673431518d1e755ce3abb3715df8d7bbcff65c",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Sound_Resume_All@@YIXXZ",
+      "symbol_prefix": "?Sound_Resume_All@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 7,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291767797
+        },
+        {
+          "offset": 46,
+          "kind": 20,
+          "symbol": "?AudioControllerGetEvent@@YIPAVAudioEvent@@PAUAudioController@@@Z",
+          "target": 4219200,
+          "addend": 0,
+          "resolved": 4291763230
+        },
+        {
+          "offset": 57,
+          "kind": 20,
+          "symbol": "?AudioEventResume@@YIXPAVAudioEvent@@@Z",
+          "target": 4215872,
+          "addend": 0,
+          "resolved": 4291759891
+        },
+        {
+          "offset": 64,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291767772
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7423216,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7423296,
+      "method": "00714540",
+      "body_bytes": 791,
+      "body_sha256": "be310e4f983316e4c38a27bce5eee5a29c28394ea30e2ea271ba14c1f9a7aa97",
+      "padding_bytes": 9,
+      "full_extent_bytes": 800,
+      "full_extent_sha256": "656a5aaee114f06903d5a43de58fd95f1c5f31819666bf0bd0340e99278128d4",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init_Vocs@@YIXAAVCCINIClass@@@Z",
+      "symbol_prefix": "?Init_Vocs@@YIXAAVCCINIClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "?ListInit@@YIXPAUListNode@@@Z",
+          "target": 4223472,
+          "addend": 0,
+          "resolved": 4291767451
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "?MemoryPoolCreate@@YIPAUAudioMemoryPool@@II@Z",
+          "target": 4224000,
+          "addend": 0,
+          "resolved": 4291767964
+        },
+        {
+          "offset": 39,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "?StaticSoundMaximum@@3HA",
+          "target": 11339852,
+          "addend": 0,
+          "resolved": 11339852
+        },
+        {
+          "offset": 69,
+          "kind": 20,
+          "symbol": "?Find_Section@INIClass@@QBEPAUINISection@1@PBD@Z",
+          "target": 5294512,
+          "addend": 0,
+          "resolved": 4292838439
+        },
+        {
+          "offset": 88,
+          "kind": 6,
+          "symbol": "?DefaultVolume@@3MA",
+          "target": 8362608,
+          "addend": 0,
+          "resolved": 8362608
+        },
+        {
+          "offset": 101,
+          "kind": 6,
+          "symbol": "??_C@_06OPOL@Volume?$AA@",
+          "target": 8362800,
+          "addend": 0,
+          "resolved": 8362800
+        },
+        {
+          "offset": 106,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 111,
+          "kind": 20,
+          "symbol": "?Get_Float@INIClass@@QBENPBD0N@Z",
+          "target": 5301152,
+          "addend": 0,
+          "resolved": 4292845037
+        },
+        {
+          "offset": 117,
+          "kind": 6,
+          "symbol": "?DefaultVolume@@3MA",
+          "target": 8362608,
+          "addend": 0,
+          "resolved": 8362608
+        },
+        {
+          "offset": 123,
+          "kind": 6,
+          "symbol": "?DefaultMinVolume@@3MA",
+          "target": 8362612,
+          "addend": 0,
+          "resolved": 8362612
+        },
+        {
+          "offset": 136,
+          "kind": 6,
+          "symbol": "??_C@_09EHOI@MinVolume?$AA@",
+          "target": 8362780,
+          "addend": 0,
+          "resolved": 8362780
+        },
+        {
+          "offset": 141,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 146,
+          "kind": 20,
+          "symbol": "?Get_Float@INIClass@@QBENPBD0N@Z",
+          "target": 5301152,
+          "addend": 0,
+          "resolved": 4292845002
+        },
+        {
+          "offset": 152,
+          "kind": 6,
+          "symbol": "?DefaultMinVolume@@3MA",
+          "target": 8362612,
+          "addend": 0,
+          "resolved": 8362612
+        },
+        {
+          "offset": 167,
+          "kind": 6,
+          "symbol": "??_C@_06HDDE@NORMAL?$AA@",
+          "target": 8178852,
+          "addend": 0,
+          "resolved": 8178852
+        },
+        {
+          "offset": 172,
+          "kind": 6,
+          "symbol": "??_C@_08MJHG@Priority?$AA@",
+          "target": 8351800,
+          "addend": 0,
+          "resolved": 8351800
+        },
+        {
+          "offset": 177,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 184,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292846500
+        },
+        {
+          "offset": 189,
+          "kind": 6,
+          "symbol": "?DefaultPriority@@3HA",
+          "target": 8362604,
+          "addend": 0,
+          "resolved": 8362604
+        },
+        {
+          "offset": 198,
+          "kind": 20,
+          "symbol": "?AudioPriorityFromName@@YI_NPBDPAH@Z",
+          "target": 4220896,
+          "addend": 0,
+          "resolved": 4291764694
+        },
+        {
+          "offset": 213,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 218,
+          "kind": 6,
+          "symbol": "??_C@_07FNBF@Control?$AA@",
+          "target": 8362764,
+          "addend": 0,
+          "resolved": 8362764
+        },
+        {
+          "offset": 223,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 230,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292846454
+        },
+        {
+          "offset": 239,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 245,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 452745
+        },
+        {
+          "offset": 258,
+          "kind": 6,
+          "symbol": "?DefaultControl@@3IA",
+          "target": 11339856,
+          "addend": 0,
+          "resolved": 11339856
+        },
+        {
+          "offset": 269,
+          "kind": 6,
+          "symbol": "?DefaultControl@@3IA",
+          "target": 11339856,
+          "addend": 0,
+          "resolved": 11339856
+        },
+        {
+          "offset": 274,
+          "kind": 20,
+          "symbol": "?AudioControlApplyKeyword@@YI_NPAIPBD@Z",
+          "target": 4220976,
+          "addend": 0,
+          "resolved": 4291764698
+        },
+        {
+          "offset": 279,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 286,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 452704
+        },
+        {
+          "offset": 308,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 313,
+          "kind": 6,
+          "symbol": "??_C@_04FCOP@Type?$AA@",
+          "target": 8232684,
+          "addend": 0,
+          "resolved": 8232684
+        },
+        {
+          "offset": 318,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 325,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292846359
+        },
+        {
+          "offset": 334,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 340,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 452650
+        },
+        {
+          "offset": 353,
+          "kind": 6,
+          "symbol": "?DefaultType@@3IA",
+          "target": 8362616,
+          "addend": 0,
+          "resolved": 8362616
+        },
+        {
+          "offset": 364,
+          "kind": 6,
+          "symbol": "?DefaultType@@3IA",
+          "target": 8362616,
+          "addend": 0,
+          "resolved": 8362616
+        },
+        {
+          "offset": 369,
+          "kind": 20,
+          "symbol": "?AudioTypeApplyKeyword@@YIHPAIPBD@Z",
+          "target": 4221056,
+          "addend": 0,
+          "resolved": 4291764683
+        },
+        {
+          "offset": 374,
+          "kind": 6,
+          "symbol": "??_C@_03OALN@?5?7?6?$AA@",
+          "target": 8362808,
+          "addend": 0,
+          "resolved": 8362808
+        },
+        {
+          "offset": 381,
+          "kind": 20,
+          "symbol": "_strtok",
+          "target": 7876290,
+          "addend": 0,
+          "resolved": 452609
+        },
+        {
+          "offset": 394,
+          "kind": 6,
+          "symbol": "?DefaultLimit@@3HA",
+          "target": 8362624,
+          "addend": 0,
+          "resolved": 8362624
+        },
+        {
+          "offset": 402,
+          "kind": 6,
+          "symbol": "??_C@_05BMGN@Limit?$AA@",
+          "target": 8362756,
+          "addend": 0,
+          "resolved": 8362756
+        },
+        {
+          "offset": 407,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 412,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292841744
+        },
+        {
+          "offset": 417,
+          "kind": 6,
+          "symbol": "?DefaultLimit@@3HA",
+          "target": 8362624,
+          "addend": 0,
+          "resolved": 8362624
+        },
+        {
+          "offset": 422,
+          "kind": 6,
+          "symbol": "?DefaultRange@@3HA",
+          "target": 8362620,
+          "addend": 0,
+          "resolved": 8362620
+        },
+        {
+          "offset": 428,
+          "kind": 6,
+          "symbol": "??_C@_05MCCK@Range?$AA@",
+          "target": 8362748,
+          "addend": 0,
+          "resolved": 8362748
+        },
+        {
+          "offset": 433,
+          "kind": 6,
+          "symbol": "??_C@_08COGH@Defaults?$AA@",
+          "target": 8362836,
+          "addend": 0,
+          "resolved": 8362836
+        },
+        {
+          "offset": 440,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 4292841716
+        },
+        {
+          "offset": 445,
+          "kind": 6,
+          "symbol": "?DefaultRange@@3HA",
+          "target": 8362620,
+          "addend": 0,
+          "resolved": 8362620
+        },
+        {
+          "offset": 450,
+          "kind": 6,
+          "symbol": "??_C@_09PIFF@SoundList?$AA@",
+          "target": 8362824,
+          "addend": 0,
+          "resolved": 8362824
+        },
+        {
+          "offset": 457,
+          "kind": 20,
+          "symbol": "?Find_Section@INIClass@@QBEPAUINISection@1@PBD@Z",
+          "target": 5294512,
+          "addend": 0,
+          "resolved": 4292838051
+        },
+        {
+          "offset": 475,
+          "kind": 6,
+          "symbol": "??_C@_09PIFF@SoundList?$AA@",
+          "target": 8362824,
+          "addend": 0,
+          "resolved": 8362824
+        },
+        {
+          "offset": 482,
+          "kind": 20,
+          "symbol": "?Entry_Count@INIClass@@QBEHPBD@Z",
+          "target": 5294848,
+          "addend": 0,
+          "resolved": 4292838362
+        },
+        {
+          "offset": 510,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 516,
+          "kind": 6,
+          "symbol": "??_C@_09PIFF@SoundList?$AA@",
+          "target": 8362824,
+          "addend": 0,
+          "resolved": 8362824
+        },
+        {
+          "offset": 523,
+          "kind": 20,
+          "symbol": "?Get_Entry@INIClass@@QBEPBDPBDH@Z",
+          "target": 5295616,
+          "addend": 0,
+          "resolved": 4292839089
+        },
+        {
+          "offset": 531,
+          "kind": 6,
+          "symbol": "??_C@_09PIFF@SoundList?$AA@",
+          "target": 8362824,
+          "addend": 0,
+          "resolved": 8362824
+        },
+        {
+          "offset": 536,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 4292846148
+        },
+        {
+          "offset": 557,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 568,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 582,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291758534
+        },
+        {
+          "offset": 589,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 600,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 448388
+        },
+        {
+          "offset": 612,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 631,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 448604
+        },
+        {
+          "offset": 651,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 8,
+          "resolved": 11339808
+        },
+        {
+          "offset": 657,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 665,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 13,
+          "resolved": 11339813
+        },
+        {
+          "offset": 679,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 20,
+          "resolved": 11339820
+        },
+        {
+          "offset": 689,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 699,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 712,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 721,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 727,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 739,
+          "kind": 20,
+          "symbol": "?AudioEventTypeFind@@YIPAVAudioEventType@@PBD@Z",
+          "target": 4219840,
+          "addend": 0,
+          "resolved": 4291763097
+        },
+        {
+          "offset": 753,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 764,
+          "kind": 20,
+          "symbol": "?Fill_In@VocClass@@QAE_NAAVCCINIClass@@@Z",
+          "target": 7420112,
+          "addend": 0,
+          "resolved": 4294963344
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7423296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424096,
+      "method": "00714860",
+      "body_bytes": 220,
+      "body_sha256": "e276e2442bf0bf7dae66f88ee4f88e0382db21cd5e435679b4e6fce6adc42f41",
+      "padding_bytes": 4,
+      "full_extent_bytes": 224,
+      "full_extent_sha256": "4c90499fdb7840f35e6caaf54efe6bed2448eb24e30934c015a0720cf7bb957c",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Free_Vocs@@YIXXZ",
+      "symbol_prefix": "?Free_Vocs@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 12,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 0,
+          "resolved": 11339800
+        },
+        {
+          "offset": 52,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 65,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 73,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 97,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 447606
+        },
+        {
+          "offset": 105,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 114,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 123,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 128,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291766796
+        },
+        {
+          "offset": 142,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291766814
+        },
+        {
+          "offset": 152,
+          "kind": 20,
+          "symbol": "?Stop@AudioController@@QAEXXZ",
+          "target": 4218192,
+          "addend": 0,
+          "resolved": 4291761236
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4291766909
+        },
+        {
+          "offset": 165,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 172,
+          "kind": 20,
+          "symbol": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+          "target": 4224096,
+          "addend": 0,
+          "resolved": 4291767120
+        },
+        {
+          "offset": 178,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 189,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 198,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 203,
+          "kind": 20,
+          "symbol": "?MemoryPoolDestroy@@YIXPAUAudioMemoryPool@@@Z",
+          "target": 4224064,
+          "addend": 0,
+          "resolved": 4291767057
+        },
+        {
+          "offset": 209,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424096,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424320,
+      "method": "00714940",
+      "body_bytes": 80,
+      "body_sha256": "e2522bface80976693c4bdd3b06952e1e31dbd5b22f661fcc4ee00f1322ebba7",
+      "padding_bytes": 0,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "e2522bface80976693c4bdd3b06952e1e31dbd5b22f661fcc4ee00f1322ebba7",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?From_Name@VocClass@@SI?AW4VocType@@PBD@Z",
+      "symbol_prefix": "?From_Name@VocClass@@SI?AW4VocType@@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 20,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 34,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291758058
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 48,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 447916
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424320,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424400,
+      "method": "00714990",
+      "body_bytes": 104,
+      "body_sha256": "cf3d55623533ff358fedbbedd4f66937060dbc29975839ba1d2d44503e67df73",
+      "padding_bytes": 8,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "9312223165a0cd97a66bc5680451abb5b21b4a6bb9f0d25898aafc7f33a003c1",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VocClass_From_Name@@YIPAVVocClass@@PBD@Z",
+      "symbol_prefix": "?VocClass_From_Name@@YIPAVVocClass@@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 6,
+          "symbol": "??_C@_06CPHF@?$DMnone?$DO?$AA@",
+          "target": 8183500,
+          "addend": 0,
+          "resolved": 8183500
+        },
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 447869
+        },
+        {
+          "offset": 27,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 52,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291757960
+        },
+        {
+          "offset": 59,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 66,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 447818
+        },
+        {
+          "offset": 78,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 94,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424512,
+      "method": "00714a00",
+      "body_bytes": 43,
+      "body_sha256": "618f97bb3b48a4d074f146e54130e61534fc7d26189b83aeb38b5c1fc5c59821",
+      "padding_bytes": 5,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "2849ac706d4a4d9d059da8ffd906253efa828816970400d6bd8081449e8db3fb",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Voc_Name@@YIPBDW4VocType@@@Z",
+      "symbol_prefix": "?Voc_Name@@YIPBDW4VocType@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 27,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291757873
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "??_C@_06CPHF@?$DMnone?$DO?$AA@",
+          "target": 8183500,
+          "addend": 0,
+          "resolved": 8183500
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424512,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3046"
+    },
+    {
+      "entry": 7424560,
+      "method": "00714a30",
+      "body_bytes": 36,
+      "body_sha256": "3ac76804fa3b37ce40ac913e1a01f7356787c73f006ddfb01ffd32fc95588702",
+      "padding_bytes": 12,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "9b292907ce6af1f5364c87cb3f33224e70eb0d680912bf3949c65b5edde1b40d",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Voc_Type@VocClass@@QAE?AW4VocType@@XZ",
+      "symbol_prefix": "?Voc_Type@VocClass@@QAE?AW4VocType@@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424560,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424608,
+      "method": "00714a60",
+      "body_bytes": 10,
+      "body_sha256": "c50c5ab4e409c9d72f63d77c1185c116db66c1f61c3268a8dc67558be33e45a0",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "6157ef2dc9cffe56a4bb674f9d1fae3497b2ebf110d4ea6a67a1dea50fd70e19",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Has_Event@VocClass@@QBE_NXZ",
+      "symbol_prefix": "?Has_Event@VocClass@@QBE_NXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424608,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    },
+    {
+      "entry": 7424624,
+      "method": "00714a70",
+      "body_bytes": 17,
+      "body_sha256": "1236b0a3f8848eec44831bd82a04ad9dc720228abf7ea54aa6829ee563bf88d8",
+      "padding_bytes": 15,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "a1e4e2fea8da861e0cb0bd1bbd759b2fcf5a03bc76fa32eb34b573239eb97683",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Voc_Event_Name@@YIPBDPBVVocClass@@@Z",
+      "symbol_prefix": "?Voc_Event_Name@@YIPBDPBVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 7,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291757781
+        },
+        {
+          "offset": 12,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424624,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-2332"
+    },
+    {
+      "entry": 7424656,
+      "method": "00714a90",
+      "body_bytes": 233,
+      "body_sha256": "f8582933c4598cfead7dc7b7d5680f9480d92bb3c3072204f853415ae8a622f8",
+      "padding_bytes": 7,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "011381d37734a0661b1c86de68635e037547c05a8afda0de0ec944d7294fbfe8",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Static_Sounds_Save@@YIJPAUIStream@@@Z",
+      "symbol_prefix": "?Static_Sounds_Save@@YIJPAUIStream@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "?ListCountItems@@YIHPAUListNode@@@Z",
+          "target": 4223712,
+          "addend": 0,
+          "resolved": 4291766333
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 55,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291766309
+        },
+        {
+          "offset": 84,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291757672
+        },
+        {
+          "offset": 95,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 107,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 121,
+          "kind": 20,
+          "symbol": "?AudioEventTypeName@@YIPBDPAVAudioEventType@@@Z",
+          "target": 4215120,
+          "addend": 0,
+          "resolved": 4291757635
+        },
+        {
+          "offset": 128,
+          "kind": 6,
+          "symbol": "??_C@_0M@OOFK@Invalid?5Voc?$AA@",
+          "target": 8362812,
+          "addend": 0,
+          "resolved": 8362812
+        },
+        {
+          "offset": 135,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 447493
+        },
+        {
+          "offset": 147,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 209,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291766187
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7424896,
+      "method": "00714b80",
+      "body_bytes": 397,
+      "body_sha256": "2d04bdc0999db88318de97f850ee5aba2447c3c32bc8a269b2bc281d7206e8d7",
+      "padding_bytes": 3,
+      "full_extent_bytes": 400,
+      "full_extent_sha256": "898a2e3e9327c3595620693c8ccd16c78c06b4c36ba1bfb6743258212853bf1c",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Static_Sounds_Load@@YIJPAUIStream@@@Z",
+      "symbol_prefix": "?Static_Sounds_Load@@YIJPAUIStream@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4291766105
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4291766124
+        },
+        {
+          "offset": 42,
+          "kind": 20,
+          "symbol": "?Stop@AudioController@@QAEXXZ",
+          "target": 4218192,
+          "addend": 0,
+          "resolved": 4291760546
+        },
+        {
+          "offset": 49,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4291766219
+        },
+        {
+          "offset": 55,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 62,
+          "kind": 20,
+          "symbol": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+          "target": 4224096,
+          "addend": 0,
+          "resolved": 4291766430
+        },
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 79,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 86,
+          "kind": 20,
+          "symbol": "?Audio_Stop_Events@@YIXXZ",
+          "target": 4222400,
+          "addend": 0,
+          "resolved": 4291764710
+        },
+        {
+          "offset": 175,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 195,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 213,
+          "kind": 20,
+          "symbol": "?AudioEventTypeLoopsForever@@YIHPAVAudioEventType@@@Z",
+          "target": 4220512,
+          "addend": 0,
+          "resolved": 4291762695
+        },
+        {
+          "offset": 255,
+          "kind": 6,
+          "symbol": "?StaticSoundPool@@3PAUAudioMemoryPool@@A",
+          "target": 11339844,
+          "addend": 0,
+          "resolved": 11339844
+        },
+        {
+          "offset": 260,
+          "kind": 20,
+          "symbol": "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z",
+          "target": 4224080,
+          "addend": 0,
+          "resolved": 4291766216
+        },
+        {
+          "offset": 276,
+          "kind": 20,
+          "symbol": "?Init@AudioController@@QAEXXZ",
+          "target": 4217840,
+          "addend": 0,
+          "resolved": 4291759960
+        },
+        {
+          "offset": 283,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4291765601
+        },
+        {
+          "offset": 318,
+          "kind": 20,
+          "symbol": "?PlayAt@VocClass@@SIPAXHABVCoord@@PAUAudioController@@@Z",
+          "target": 7421536,
+          "addend": 0,
+          "resolved": 4294963614
+        },
+        {
+          "offset": 325,
+          "kind": 6,
+          "symbol": "?StaticSounds@@3UListNode@@A",
+          "target": 11339728,
+          "addend": 0,
+          "resolved": 11339728
+        },
+        {
+          "offset": 330,
+          "kind": 20,
+          "symbol": "?ListNodeInsert@@YIXPAUListNode@@0@Z",
+          "target": 4223824,
+          "addend": 0,
+          "resolved": 4291765890
+        },
+        {
+          "offset": 335,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 341,
+          "kind": 6,
+          "symbol": "?StaticSoundMaximum@@3HA",
+          "target": 11339852,
+          "addend": 0,
+          "resolved": 11339852
+        },
+        {
+          "offset": 349,
+          "kind": 6,
+          "symbol": "?StaticSoundCount@@3HA",
+          "target": 11339848,
+          "addend": 0,
+          "resolved": 11339848
+        },
+        {
+          "offset": 356,
+          "kind": 6,
+          "symbol": "?StaticSoundMaximum@@3HA",
+          "target": 11339852,
+          "addend": 0,
+          "resolved": 11339852
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7424896,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7425296,
+      "method": "00714d10",
+      "body_bytes": 31,
+      "body_sha256": "024ff1c7372a7817e9d9f30cb4e0aed09269d9680acb725170b040997b7a610e",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "67a7e1a2483bf9c17e9a0990a935220ca4c9dbcc7694dfc4291f8ca5f92b30b5",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Controller_Set_Voc@@YIXPAUAudioController@@H@Z",
+      "symbol_prefix": "?Controller_Set_Voc@@YIXPAUAudioController@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 16,
+          "resolved": 11339816
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "?Vocs@@3V?$DynamicVectorClass@PAVVocClass@@@@A",
+          "target": 11339800,
+          "addend": 4,
+          "resolved": 11339804
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?SetEvent@AudioController@@QAIXPAVAudioEvent@@PAVVocClass@@@Z",
+          "target": 4219136,
+          "addend": 0,
+          "resolved": 4291761106
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7425328,
+      "method": "00714d30",
+      "body_bytes": 42,
+      "body_sha256": "b5c307850e4e9ac7fa792929dbb2e61cdbae64673e803d6cd6a9ea05a61fe9ef",
+      "padding_bytes": 6,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "1fadf16a8c308e98938af02317847cf7b88a130338475cdbd7fd7193b4cc67ff",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Clear@?$DynamicVectorClass@PAVVocClass@@@@UAEXXZ",
+      "symbol_prefix": "?Clear@?$DynamicVectorClass@PAVVocClass@@@@UAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 23,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 446448
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425328,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425376,
+      "method": "00714d60",
+      "body_bytes": 27,
+      "body_sha256": "eeb29d112613b0653ee85b4ff58bddb59157c8b4fc65a386db3052b948d71bbb",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "50ac6ede411dbd3deb1da7a115478ddc8a3fd5d49ffa3ed64f4c1597a5486ebc",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z",
+      "symbol_prefix": "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425376,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425408,
+      "method": "00714d80",
+      "body_bytes": 13,
+      "body_sha256": "da1c0b5074b32d4e80b5f5f042a075a73f60de8e9432201ad45100959599be93",
+      "padding_bytes": 3,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "303129b1a01ef27e24f6b44e0c65b46e0fd9d0b94de6c447e930b7ddd8d30870",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?GetItem@?$VectorClass@PAVVocClass@@@@UBEPAVVocClass@@H@Z",
+      "symbol_prefix": "?GetItem@?$VectorClass@PAVVocClass@@@@UBEPAVVocClass@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425408,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425424,
+      "method": "00714d90",
+      "body_bytes": 62,
+      "body_sha256": "99fe6bd84f8a1f0d9572ae92ea81f06a015346609cbad0891ad8ecc2749ac66d",
+      "padding_bytes": 2,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "0eef8d7862a022f5ef32d9410122878a63096e608afd76a915433c41963b522d",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??8?$VectorClass@PAVVocClass@@@@UBE_NABV0@@Z",
+      "symbol_prefix": "??8?$VectorClass@PAVVocClass@@@@UBE_NABV0@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425424,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425488,
+      "method": "00714dd0",
+      "body_bytes": 174,
+      "body_sha256": "f7744d388a11a78c99d68b85e02e1fc329d6f05d4f6a6043d90a37940767f227",
+      "padding_bytes": 2,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "2c2ccc689097ea2c35d16733fa0e5835e344d52d3f9fed80caffd3d0b0313740",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Resize@?$VectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z",
+      "symbol_prefix": "?Resize@?$VectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 447004
+        },
+        {
+          "offset": 119,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 446192
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425488,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425664,
+      "method": "00714e80",
+      "body_bytes": 39,
+      "body_sha256": "38a4bae5fe06ce90a016d316ebadeae9cb0cb2c526bddcca247fd483d2f5e3c8",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "63678a8095a499cf914f203a22d24e81076a1824ef41a9a588dbe3639c050875",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Clear@?$VectorClass@PAVVocClass@@@@UAEXXZ",
+      "symbol_prefix": "?Clear@?$VectorClass@PAVVocClass@@@@UAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 446115
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425664,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425712,
+      "method": "00714eb0",
+      "body_bytes": 51,
+      "body_sha256": "e3e3573314364fc9fddd251c2209250fe9494b30d9deba04de380312643513d3",
+      "padding_bytes": 13,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "c6868881439f371398a306736b476d92acc4acea388f0261fff975e3b7d52e82",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?ID@?$VectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z",
+      "symbol_prefix": "?ID@?$VectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425712,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425776,
+      "method": "00714ef0",
+      "body_bytes": 27,
+      "body_sha256": "eeb29d112613b0653ee85b4ff58bddb59157c8b4fc65a386db3052b948d71bbb",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "50ac6ede411dbd3deb1da7a115478ddc8a3fd5d49ffa3ed64f4c1597a5486ebc",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?ID@?$VectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z",
+      "symbol_prefix": "?ID@?$VectorClass@PAVVocClass@@@@UAEHPBQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425776,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425808,
+      "method": "00714f10",
+      "body_bytes": 176,
+      "body_sha256": "cf1de820545c613441d686764cb6090846998be2081059aff7cd37551e36e02a",
+      "padding_bytes": 0,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "cf1de820545c613441d686764cb6090846998be2081059aff7cd37551e36e02a",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Resize@?$DynamicVectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z",
+      "symbol_prefix": "?Resize@?$DynamicVectorClass@PAVVocClass@@@@UAE_NHPBQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 35,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 446688
+        },
+        {
+          "offset": 106,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 445885
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425808,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7425984,
+      "method": "00714fc0",
+      "body_bytes": 38,
+      "body_sha256": "f26d5ad5016911e9e8163dda6581e871aa8f94e75e09d2fd64ca9407bd4ef804",
+      "padding_bytes": 10,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "7f245f62d175c76d575c8b9ee7ac4dab5e79472b63942de246ae5c90719b8ef4",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z",
+      "symbol_prefix": "?ID@?$DynamicVectorClass@PAVVocClass@@@@UAEHABQAVVocClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7425984,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-1622"
+    },
+    {
+      "entry": 7426032,
+      "method": "714ff0",
+      "body_bytes": 73,
+      "body_sha256": "6185af0468303ecf5210a59168dccbee98a6bf7620be6af4cf3c10efbbc4bf17",
+      "padding_bytes": 7,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "4947c0325f456eb736a1fda116ad93ee3e113da8acd7a5744bd332246d749c97",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_G?$VectorClass@PAVVocClass@@@@UAEPAXI@Z",
+      "symbol_prefix": "??_G?$VectorClass@PAVVocClass@@@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "??_7?$VectorClass@PAVVocClass@@@@6B@",
+          "target": 8055212,
+          "addend": 0,
+          "resolved": 8055212
+        },
+        {
+          "offset": 25,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 445742
+        },
+        {
+          "offset": 60,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 445707
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7426032,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-15"
+    },
+    {
+      "entry": 7426112,
+      "method": "715040",
+      "body_bytes": 73,
+      "body_sha256": "575333475bba9f638334c20511df4592ed447521eab3552b18615ffd8d34f43b",
+      "padding_bytes": 7,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "a452f4cd18a217af8c25aa72b44eac32788a45fd51492250ab7c406f0f83476a",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_G?$DynamicVectorClass@PAVVocClass@@@@UAEPAXI@Z",
+      "symbol_prefix": "??_G?$DynamicVectorClass@PAVVocClass@@@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "??_7?$VectorClass@PAVVocClass@@@@6B@",
+          "target": 8055212,
+          "addend": 0,
+          "resolved": 8055212
+        },
+        {
+          "offset": 25,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 445662
+        },
+        {
+          "offset": 60,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 445627
+        }
+      ],
+      "source_sha256": "ecd16760704a0f8bdf523f8f0d24feb7c66655939df7e66665956fb57c524bad",
+      "source": "src/voc.cpp",
+      "population": "rebuild-voc",
+      "source_order": 7426112,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-15"
+    }
+  ]
+}

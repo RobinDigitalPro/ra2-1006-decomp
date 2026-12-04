@@ -1,0 +1,1267 @@
+{
+  "id": "rebuild-audstrm",
+  "population": {
+    "id": "rebuild-audstrm",
+    "inventory_sha256": "5f07e34092134b173e969f47dfa648a15ad5eefae0318d3f92128bc7211554e2",
+    "gaps_sha256": "0951b2b3c59869c9f27df1c483020bbcaef60ba11a4e5e47b648704b26b3fdc9",
+    "historical_population_sha256": "737b6269d883dad6af9fb0321c07c74d314b1358e3caef4601d2552659ba85da",
+    "historical_acceptance_sha256": "ece5da4ffe3bc79e4994295c80c6afda9d3a24518869b6418fb47732116e1a31"
+  },
+  "references": {
+    "??2@YAPAXI@Z": 7872535,
+    "?ListInit@@YIXPAUListNode@@@Z": 4223472,
+    "?ListNodeRemove@@YIXPAUListNode@@@Z": 4223872,
+    "??3@YAXPAX@Z": 7871803,
+    "?STM_access_return_to_start@@YIXPAUSTM_ACCESS@@@Z": 4229200,
+    "?ListNodeAppend@@YIXPAUListNode@@0@Z": 4223856,
+    "?ListNodeInit@@YIXPAUListNode@@@Z": 4223488,
+    "??_C@_05DHHK@Write?$AA@": 8179164,
+    "??_C@_04KCBC@Read?$AA@": 8179156,
+    "??_C@_0DG@GPDE@?$CFs?5access?5to?5stream?5failed?4?5Acce@": 8179100,
+    "?DebugString@@YAXPBDZZ": 4221168,
+    "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z": 4231392,
+    "_fwrite": 7874515,
+    "_fread": 7874236,
+    "?STM_AccessUpdate@@YIHPAUSTM_ACCESS@@@Z": 4231200,
+    "?STM_StreamCreate@@YIPAUSTM_STREAM@@XZ": 4228880,
+    "?STM_StreamDestroy@@YIXPAUSTM_STREAM@@@Z": 4228960,
+    "?STM_StreamDestroyBuffers@@YIXPAUSTM_STREAM@@@Z": 4229264,
+    "?STM_StreamReset@@YIXPAUSTM_STREAM@@@Z": 4229520,
+    "?STM_StreamAddSBuffer@@YIXPAUSTM_STREAM@@PAUSTM_SBUFFER@@@Z": 4229680,
+    "?STM_StreamCreateSBuffers@@YIHPAUSTM_STREAM@@HHH@Z": 4229728,
+    "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z": 4229968,
+    "?STM_StreamTotalBytesIn@@YIIPAUSTM_STREAM@@@Z": 4230224,
+    "?STM_StreamTotalBytesTillFull@@YIIPAUSTM_STREAM@@@Z": 4230240,
+    "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z": 4230256,
+    "?STM_StreamFull@@YIHPAUSTM_STREAM@@@Z": 4230272,
+    "?STM_SBufferCreate@@YIPAUSTM_SBUFFER@@HH@Z": 4230304,
+    "?STM_SBufferDestroy@@YIXPAUSTM_SBUFFER@@@Z": 4230432,
+    "?STM_SBufferRemove@@YIXPAUSTM_SBUFFER@@@Z": 4230464,
+    "?STM_SBufferNext@@YIPAUSTM_SBUFFER@@PAU1@@Z": 4230512,
+    "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z": 4230544,
+    "?STM_AccessSetMode@@YIHPAUSTM_ACCESS@@H@Z": 4230608,
+    "?STM_AccessMode@@YIHPAUSTM_ACCESS@@@Z": 4230624,
+    "?STM_AccessID@@YIHPAUSTM_ACCESS@@@Z": 4230640,
+    "?STM_AccessTransfer@@YIHPAUSTM_ACCESS@@PAXH@Z": 4230656,
+    "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z": 4230816,
+    "?STM_AccessCRTFileTransfer@@YIHPAUSTM_ACCESS@@PAU_iobuf@@HPAH@Z": 4230992,
+    "?STM_AccessGetError@@YIHPAUSTM_ACCESS@@@Z": 4231184,
+    "?STM_AccessReturnToStart@@YIXPAUSTM_ACCESS@@@Z": 4231632,
+    "?STM_AccessNextBlock@@YIHPAUSTM_ACCESS@@@Z": 4231696,
+    "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z": 4231728,
+    "?STM_AccessTotalBytes@@YIIPAUSTM_ACCESS@@@Z": 4231744,
+    "?STM_AccessPosition@@YIIPAUSTM_ACCESS@@@Z": 4231760,
+    "?STM_AccessUpStreamAccessor@@YIPAUSTM_ACCESS@@PAU1@@Z": 4231776
+  },
+  "regions": [
+    {
+      "entry": 4228880,
+      "method": "00408710",
+      "body_bytes": 77,
+      "body_sha256": "b9e1d7e097270ed960b589a1f51fd225a2ba93dc99a0381cf8bfeb83b62b2d75",
+      "padding_bytes": 3,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "6fae151397dbd3cca1263268383555bcf63b149e1966df357a874b1c96479a62",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamCreate@@YIPAUSTM_STREAM@@XZ",
+      "symbol_prefix": "?STM_StreamCreate@@YIPAUSTM_STREAM@@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3643643
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "?ListInit@@YIXPAUListNode@@@Z",
+          "target": 4223472,
+          "addend": 0,
+          "resolved": 4294961852
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4228880,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4228960,
+      "method": "00408760",
+      "body_bytes": 228,
+      "body_sha256": "e1a770176b1095cfec37c5f68080f4642fe1a382dc95d503ca5d57616d86d62e",
+      "padding_bytes": 12,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "de9cbbc58eec37c0f97ef70c812a7e51d0b46c1ab858843ce8925407255b7770",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamDestroy@@YIXPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamDestroy@@YIXPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4294962175
+        },
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3642763
+        },
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3642754
+        },
+        {
+          "offset": 190,
+          "kind": 20,
+          "symbol": "?STM_access_return_to_start@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4229200,
+          "addend": 0,
+          "resolved": 46
+        },
+        {
+          "offset": 215,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3642624
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4228960,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229200,
+      "method": "00408850",
+      "body_bytes": 56,
+      "body_sha256": "0d850792389ca428c6a992076e8476b6d75e57206b2f173913c56d8364b0bec7",
+      "padding_bytes": 8,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "01b1b513f2a29ec662c506dbcc8d3f8ff6216034b673f36ba07baea7d9ffd23d",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_access_return_to_start@@YIXPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_access_return_to_start@@YIXPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229200,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229264,
+      "method": "00408890",
+      "body_bytes": 242,
+      "body_sha256": "9231bf1cda86c90066fa3126e787690043d74b8deccc67cab73a056d62372cba",
+      "padding_bytes": 14,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "0c8c7670adb0a6d0adb3ed8e0be357033bdfacc5fa9cdbe8f82e8b800ce6d61d",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamDestroyBuffers@@YIXPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamDestroyBuffers@@YIXPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 31,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4294961869
+        },
+        {
+          "offset": 74,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3642461
+        },
+        {
+          "offset": 83,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3642452
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229520,
+      "method": "00408990",
+      "body_bytes": 159,
+      "body_sha256": "44c943aee2eefa93c5e43d413485d6c1f7a2682b055edc72b3fa7a5e5acde9f0",
+      "padding_bytes": 1,
+      "full_extent_bytes": 160,
+      "full_extent_sha256": "238f96838eb8c855c81cb586e85d9e888c9bc0e50107b7e70a3ff115c6f0f4be",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamReset@@YIXPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamReset@@YIXPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229520,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229680,
+      "method": "00408a30",
+      "body_bytes": 44,
+      "body_sha256": "cab0e350708603641380d6b2420571dfaf5a2c32cf2f013d895d35a39543b24f",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "b2901e16e7ec07ed6923ab25e87a832276543bc93199a70f919e6b3fea93dd85",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamAddSBuffer@@YIXPAUSTM_STREAM@@PAUSTM_SBUFFER@@@Z",
+      "symbol_prefix": "?STM_StreamAddSBuffer@@YIXPAUSTM_STREAM@@PAUSTM_SBUFFER@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 20,
+          "symbol": "?ListNodeAppend@@YIXPAUListNode@@0@Z",
+          "target": 4223856,
+          "addend": 0,
+          "resolved": 4294961458
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229680,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229728,
+      "method": "00408a60",
+      "body_bytes": 235,
+      "body_sha256": "254af40b0db339f193efc195332072a8385d3e48f7caa46bfb48eb809f8da174",
+      "padding_bytes": 5,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "4d53bff8b92e35f611d128ac70a7de388e172f7c11f526fefedbdd5286ce2dad",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamCreateSBuffers@@YIHPAUSTM_STREAM@@HHH@Z",
+      "symbol_prefix": "?STM_StreamCreateSBuffers@@YIHPAUSTM_STREAM@@HHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 60,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3642743
+        },
+        {
+          "offset": 83,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4294960969
+        },
+        {
+          "offset": 93,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3642710
+        },
+        {
+          "offset": 147,
+          "kind": 20,
+          "symbol": "?ListNodeAppend@@YIXPAUListNode@@0@Z",
+          "target": 4223856,
+          "addend": 0,
+          "resolved": 4294961273
+        },
+        {
+          "offset": 214,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3641857
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4229968,
+      "method": "00408b50",
+      "body_bytes": 254,
+      "body_sha256": "ec8d916e46026634053c18a2d093cc60f41662c7ac072bf1991501974f8425a1",
+      "padding_bytes": 2,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "670f3dbc39a5f5b358378065050b02c5d30dc6a6225c1887719988d08c4a4c04",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z",
+      "symbol_prefix": "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "??_C@_05DHHK@Write?$AA@",
+          "target": 8179164,
+          "addend": 0,
+          "resolved": 8179164
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "??_C@_04KCBC@Read?$AA@",
+          "target": 8179156,
+          "addend": 0,
+          "resolved": 8179156
+        },
+        {
+          "offset": 47,
+          "kind": 6,
+          "symbol": "??_C@_0DG@GPDE@?$CFs?5access?5to?5stream?5failed?4?5Acce@",
+          "target": 8179100,
+          "addend": 0,
+          "resolved": 8179100
+        },
+        {
+          "offset": 52,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4294958440
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4229968,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230224,
+      "method": "00408c50",
+      "body_bytes": 15,
+      "body_sha256": "34734d5873e04862a74b8e02d74e48f24e25b84318a93e3a040ab437a9a838a2",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "fee7a96ca4ff909b9d9843a3026042c2e44cd954eb061acd5172fbd5be7984af",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamTotalBytesIn@@YIIPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamTotalBytesIn@@YIIPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230224,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230240,
+      "method": "00408c60",
+      "body_bytes": 9,
+      "body_sha256": "3edb2230f576085396cff53d9f694b66c0462fbcc226dba1ecce474913e620bb",
+      "padding_bytes": 7,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "9dbbc240d2b89896254e8e56b77dcdd08fb147f5777f8c93c753c4767fbb1cc8",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamTotalBytesTillFull@@YIIPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamTotalBytesTillFull@@YIIPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230240,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230256,
+      "method": "00408c70",
+      "body_bytes": 4,
+      "body_sha256": "01d3abacb68aac3537badfe563d0e21d0244fb61db1d805bcef8f455407fad96",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "e3260bde03b483ec8272c5f50ff35530c0995f2acb01be226e3d12246027c69d",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230256,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230272,
+      "method": "00408c80",
+      "body_bytes": 18,
+      "body_sha256": "d922c323774a21d6632b038ae72d0e86a3590801c8300a5e37dd0dd193b11585",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "af8b6e3856e246e602574d077d117c480b5b1106d89051d01689a422975c780a",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_StreamFull@@YIHPAUSTM_STREAM@@@Z",
+      "symbol_prefix": "?STM_StreamFull@@YIHPAUSTM_STREAM@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230272,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230304,
+      "method": "00408ca0",
+      "body_bytes": 115,
+      "body_sha256": "2471c740ed2a313e074ffaf315cd1450821d27a7933fcf125bbe5536c874d1a7",
+      "padding_bytes": 13,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "9d0e5a94258655832e0d1ef94790657061c28901734b38b211bb99d93f41dc03",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_SBufferCreate@@YIPAUSTM_SBUFFER@@HH@Z",
+      "symbol_prefix": "?STM_SBufferCreate@@YIPAUSTM_SBUFFER@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3642216
+        },
+        {
+          "offset": 34,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4294960442
+        },
+        {
+          "offset": 52,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3642175
+        },
+        {
+          "offset": 72,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3641423
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230304,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230432,
+      "method": "00408d20",
+      "body_bytes": 30,
+      "body_sha256": "cff5e2e5597008a0cfe310810c70380479c2d112d39e4640745ca72c73aeb5a7",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9745011ea53086af38a809cd96f98d4013d466af5f648662a72cb486c59d496d",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_SBufferDestroy@@YIXPAUSTM_SBUFFER@@@Z",
+      "symbol_prefix": "?STM_SBufferDestroy@@YIXPAUSTM_SBUFFER@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3641355
+        },
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3641346
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230432,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230464,
+      "method": "00408d40",
+      "body_bytes": 45,
+      "body_sha256": "f2b13cbd78f130dd58249c49b8a3dcbe8fbe364505f5f1898e151b5d1626cf06",
+      "padding_bytes": 3,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "a637fcb3b6a7c584996d1ec94bafd866fefb9fb53708f3e0d19471c773fe5785",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_SBufferRemove@@YIXPAUSTM_SBUFFER@@@Z",
+      "symbol_prefix": "?STM_SBufferRemove@@YIXPAUSTM_SBUFFER@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4294960696
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230464,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230512,
+      "method": "00408d70",
+      "body_bytes": 21,
+      "body_sha256": "f585fddf925afd9fae07cfec191c17249d93777476e927026c5be902245ba7a4",
+      "padding_bytes": 11,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "ab50d8c3c169cb0143286efc3feec0fe37bf0396636ecfa3db59f1206e298cb8",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_SBufferNext@@YIPAUSTM_SBUFFER@@PAU1@@Z",
+      "symbol_prefix": "?STM_SBufferNext@@YIPAUSTM_SBUFFER@@PAU1@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230512,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230544,
+      "method": "00408d90",
+      "body_bytes": 50,
+      "body_sha256": "a83075393675b12ae5c11af6a0c65442d6a008858feb3e1cf4265e2a44490776",
+      "padding_bytes": 14,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "b607fd6f6bb1cf51b8a2fd82e50b71cab0b7ccf27eee1c92a084511efca3c873",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230544,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230608,
+      "method": "00408dd0",
+      "body_bytes": 6,
+      "body_sha256": "b7de27cc2933122fe7c77660195215e51d34a9f338794cd727fd8511ae0a1bde",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "44041cac83345919b979f6e935f0f2103faa5c0db664c4b3e879a2bafb24a452",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessSetMode@@YIHPAUSTM_ACCESS@@H@Z",
+      "symbol_prefix": "?STM_AccessSetMode@@YIHPAUSTM_ACCESS@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230608,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230624,
+      "method": "00408de0",
+      "body_bytes": 4,
+      "body_sha256": "38058506e8e859d5be73a33baa621352c08ea01f2224ee170173253757193941",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "7eb88cd4e133095c53e94b3dbf6d2e398ac1bb3c43db8d553a7853f4e99c33dd",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessMode@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessMode@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230624,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230640,
+      "method": "00408df0",
+      "body_bytes": 4,
+      "body_sha256": "01d3abacb68aac3537badfe563d0e21d0244fb61db1d805bcef8f455407fad96",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "e3260bde03b483ec8272c5f50ff35530c0995f2acb01be226e3d12246027c69d",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessID@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessID@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230640,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230656,
+      "method": "00408e00",
+      "body_bytes": 152,
+      "body_sha256": "36c47b1e9bf099df45cdd729ea9bf55d30b41ae85bf43e738650ebcc2aba0abb",
+      "padding_bytes": 8,
+      "full_extent_bytes": 160,
+      "full_extent_sha256": "f8ff3da18f1145b2a28d5216c374a21b64cc3173dc20e897d8aa37d57b44c361",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessTransfer@@YIHPAUSTM_ACCESS@@PAXH@Z",
+      "symbol_prefix": "?STM_AccessTransfer@@YIHPAUSTM_ACCESS@@PAXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 706
+        },
+        {
+          "offset": 100,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 632
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230816,
+      "method": "00408ea0",
+      "body_bytes": 174,
+      "body_sha256": "1e9a06914d44080dcd6377eebf7a0472a5a769bb96c24c2d5b2982a65004b390",
+      "padding_bytes": 2,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "4088060a3730ed07e8e5b744184f9a523a3ce03b59a5ccef9cc5e1b44f4baa5d",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z",
+      "symbol_prefix": "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 560
+        },
+        {
+          "offset": 116,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 456
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230816,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4230992,
+      "method": "00408f50",
+      "body_bytes": 187,
+      "body_sha256": "b34adfc2545218770dad552156ef6f4d583056daa37992104233c8a6ce63a97e",
+      "padding_bytes": 5,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "c8829c71e0e953086e36e729288c4d3ed84141e6aea2517f94f9db49919a26ee",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessCRTFileTransfer@@YIHPAUSTM_ACCESS@@PAU_iobuf@@HPAH@Z",
+      "symbol_prefix": "?STM_AccessCRTFileTransfer@@YIHPAUSTM_ACCESS@@PAU_iobuf@@HPAH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 384
+        },
+        {
+          "offset": 75,
+          "kind": 20,
+          "symbol": "_fwrite",
+          "target": 7874515,
+          "addend": 0,
+          "resolved": 3643444
+        },
+        {
+          "offset": 95,
+          "kind": 20,
+          "symbol": "_fread",
+          "target": 7874236,
+          "addend": 0,
+          "resolved": 3643145
+        },
+        {
+          "offset": 129,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 267
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4230992,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231184,
+      "method": "00409010",
+      "body_bytes": 4,
+      "body_sha256": "e27121b8816e0aef2ed29676899d26e79f66af7e5ee5aed902be7208122bb635",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "31fa0b8d3632bf95ba787af99d5d58ec945f39283ee2dfa83cd82c8464046067",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessGetError@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessGetError@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231184,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231200,
+      "method": "00409020",
+      "body_bytes": 188,
+      "body_sha256": "a3090d3db6169632c279bc0edb0de8c1aeaa0b1fad6e9c956661cb2e5aa48ba2",
+      "padding_bytes": 4,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "81084c062118ab2a706ca6d7ad3b707dc2c99cff28ece3b252c3d97686d179be",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessUpdate@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessUpdate@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 178,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 10
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231200,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231392,
+      "method": "004090e0",
+      "body_bytes": 237,
+      "body_sha256": "15dbae56558bdfdb41ba6eaccf918e7a8d380132f6c00a6b665993e33f47b9b5",
+      "padding_bytes": 3,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "abf2d81ec049db6aeefae96553fa336c2a82f82cb318f9ebde383d18f9f267b6",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+      "symbol_prefix": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 225,
+          "kind": 20,
+          "symbol": "?STM_AccessUpdate@@YIHPAUSTM_ACCESS@@@Z",
+          "target": 4231200,
+          "addend": 0,
+          "resolved": 4294966875
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231392,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231632,
+      "method": "004091d0",
+      "body_bytes": 51,
+      "body_sha256": "a04f90c3d98a0658705208f6df9f63719940587c7e64abb8804d5fb62c4dff8c",
+      "padding_bytes": 13,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "447894f705bdad3a58051623eab364266e298a468ceb3208aed6fbfbba3d81c6",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessReturnToStart@@YIXPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessReturnToStart@@YIXPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 47,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 4294967005
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231632,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231696,
+      "method": "00409210",
+      "body_bytes": 31,
+      "body_sha256": "3e649fbebfbb20362e3a66571d9c42e37af6a3f20d11ec4610316ec727009959",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "2968166d7dcdea4cb9faf4e8feac18bfd8ad163e5bcf1628f5a28efdde2c7a04",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessNextBlock@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessNextBlock@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 4294966982
+        },
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 4294966968
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231696,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231728,
+      "method": "00409230",
+      "body_bytes": 15,
+      "body_sha256": "4a1b84a04e98d573f698fe94883c49e66fab0510b490686b157dae116e06ed74",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "267689d6edc1bd07609f74ff03c21460e7c210bb1490523a452a3111f1a77c44",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 4294966950
+        }
+      ],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231744,
+      "method": "00409240",
+      "body_bytes": 9,
+      "body_sha256": "0d0123b01b975054b33de7a8618b5703a7e7db4d52273d7143605e12b334a607",
+      "padding_bytes": 7,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c667cc4db630986ed0c40f66a8651d5486ebec5ef88a1692bcee3f37b5af2ea0",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessTotalBytes@@YIIPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessTotalBytes@@YIIPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231760,
+      "method": "00409250",
+      "body_bytes": 4,
+      "body_sha256": "c8cc0b90c656bd6a43ec1c5684c1a494142d2fce4803153d9b1a0944cad7e281",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "cddc6ef2c7b4e08c4c25f4fd190a1ab160fe57a2f87c2e2a07aba0a8180233d8",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessPosition@@YIIPAUSTM_ACCESS@@@Z",
+      "symbol_prefix": "?STM_AccessPosition@@YIIPAUSTM_ACCESS@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231776,
+      "method": "00409260",
+      "body_bytes": 21,
+      "body_sha256": "b2bdfcbc0dd8174275d2a0be973ed50a610a3e274d0d3d6b903c04be725ec885",
+      "padding_bytes": 11,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "feb518f898cc34790dd5152bd1a2d9da23db7849215dfec2c35cba7546e51c40",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?STM_AccessUpStreamAccessor@@YIPAUSTM_ACCESS@@PAU1@@Z",
+      "symbol_prefix": "?STM_AccessUpStreamAccessor@@YIPAUSTM_ACCESS@@PAU1@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "22b82d30105ce5cd5449ffda97a92869802487e23dd5d5911c55a7018ef6d613",
+      "source": "src/audstrm.cpp",
+      "population": "rebuild-audstrm",
+      "source_order": 4231776,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

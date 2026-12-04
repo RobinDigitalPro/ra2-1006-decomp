@@ -1,0 +1,17 @@
+# build products and anything with original bytes stay out
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+build/
+orig/
+# clone build (tools/game_build): output folder and the local toolchain config
+/out/
+tools/game_build/build_config.json
+__pycache__/
+# resources: derived .res files (never commit; --res original writes one from your GAME.EXE below out/) and the files
+# res_text.py / res_make_art.py generate when run by hand into src/game/res
+*.res
+src/game/res/ra2_1001_text.h
+src/game/res/art/

@@ -1,0 +1,796 @@
+{
+  "id": "rebuild-combuf",
+  "population": {
+    "id": "rebuild-combuf",
+    "inventory_sha256": "5c411f7ae930ec09a751fbfc6afee9126886a77c5de500d425850a1d0f232d5e",
+    "gaps_sha256": "37a1032bb70589ee1216e30e27da8fabf5b8db43bbb45815fa1547eb28be6826",
+    "historical_population_sha256": "3a7a6bae911894f8efa9038c645401e983812913a0f3680ff2d3d49040b0a39d",
+    "historical_acceptance_sha256": "17b707d6bebb8c56fd20261fff77913974cd7299017a346c08ebd361aa2c85f5"
+  },
+  "references": {
+    "_RECT_NONE": 8719600,
+    "??_7CommBufferClass@@6B@": 7986612,
+    "??2@YAPAXI@Z": 7872535,
+    "?Init@CommBufferClass@@QAEXXZ": 4719232,
+    "??3@YAXPAX@Z": 7871803,
+    "??_C@_0CE@DDIM@Queue_Send?5?9?5No?5room?5in?5send?5que@": 8204404,
+    "?DebugString@@YAXPBDZZ": 4221168,
+    "??_C@_0CE@GELF@buflen?5?$DO?5MaxPacketSize?5by?5?$CFd?5byt@": 8204368,
+    "??_C@_0EC@DB@Can?8t?5queue?5incoming?5packet?5?9?5Un@": 8204440,
+    "?TickCount@@3V?$TTimerClass@VSystemTimerClass@@@@A": 8624512,
+    "??RSystemTimerClass@@QBEHXZ": 6923312,
+    "??1CommBufferClass@@UAE@XZ": 4719056,
+    "_$E3": 4718752,
+    "??0CommBufferClass@@QAE@HHHH@Z": 4718784,
+    "??_GCommBufferClass@@UAEPAXI@Z": 4721376,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVCommBufferClass@@@8": 8204336,
+    "?Init_Send_Queue@CommBufferClass@@QAEXXZ": 4719472,
+    "?Queue_Send@CommBufferClass@@QAEHPAXH0HG@Z": 4719600,
+    "?UnQueue_Send@CommBufferClass@@QAEHPAXPAHH01PAG@Z": 4719952,
+    "?Get_Send@CommBufferClass@@QAEPAUSendQueueType@@H@Z": 4720384,
+    "?Queue_Receive@CommBufferClass@@QAEHPAXH0H@Z": 4720432,
+    "?UnQueue_Receive@CommBufferClass@@QAEHPAXPAHH01@Z": 4720752,
+    "?Get_Receive@CommBufferClass@@QAEPAUReceiveQueueType@@H@Z": 4721088,
+    "?Add_Delay@CommBufferClass@@QAEXI@Z": 4721136,
+    "?Avg_Response_Time@CommBufferClass@@QAEIXZ": 4721248,
+    "?Max_Response_Time@CommBufferClass@@QAEIXZ": 4721264,
+    "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z": 4721280,
+    "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z": 4721328
+  },
+  "regions": [
+    {
+      "entry": 4718752,
+      "method": "004800a0",
+      "body_bytes": 23,
+      "body_sha256": "76250adfaa59d561acc1e136ab3c8141c07ef7c6dd34083310cff94ee6e29018",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "fde67e34f6a8d3c4ab0da958f0c9557cb9e0de7126838cb5a3812ce5c62f79b2",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E3",
+      "symbol_prefix": "_$E3",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8719600,
+          "addend": 0,
+          "resolved": 8719600
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8719600,
+          "addend": 4,
+          "resolved": 8719604
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8719600,
+          "addend": 8,
+          "resolved": 8719608
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8719600,
+          "addend": 12,
+          "resolved": 8719612
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4718752,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4718784,
+      "method": "004800c0",
+      "body_bytes": 269,
+      "body_sha256": "d7a032730fa71644415ce00c39f572cc91ac6c69611545ffd2c0833686928be2",
+      "padding_bytes": 3,
+      "full_extent_bytes": 272,
+      "full_extent_sha256": "51bb8c7bc0358dd4642c75235e2b114205d49a8e3988497b51d44bddf5670ded",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0CommBufferClass@@QAE@HHHH@Z",
+      "symbol_prefix": "??0CommBufferClass@@QAE@HHHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 31,
+          "kind": 6,
+          "symbol": "??_7CommBufferClass@@6B@",
+          "target": 7986612,
+          "addend": 0,
+          "resolved": 7986612
+        },
+        {
+          "offset": 48,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153699
+        },
+        {
+          "offset": 63,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153684
+        },
+        {
+          "offset": 79,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153668
+        },
+        {
+          "offset": 95,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153652
+        },
+        {
+          "offset": 118,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153629
+        },
+        {
+          "offset": 141,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153606
+        },
+        {
+          "offset": 192,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153555
+        },
+        {
+          "offset": 215,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3153532
+        },
+        {
+          "offset": 256,
+          "kind": 20,
+          "symbol": "?Init@CommBufferClass@@QAEXXZ",
+          "target": 4719232,
+          "addend": 0,
+          "resolved": 188
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4718784,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4719056,
+      "method": "004801d0",
+      "body_bytes": 170,
+      "body_sha256": "b11c4d62e9616223faf222384ac0bd1e1a3e0fe9858d13cb1356e119868a13c3",
+      "padding_bytes": 6,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "86a1d40df24519eda48696321e753706a57a4c81b397d3acc23326debc39a1ac",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1CommBufferClass@@UAE@XZ",
+      "symbol_prefix": "??1CommBufferClass@@UAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 6,
+          "symbol": "??_7CommBufferClass@@6B@",
+          "target": 7986612,
+          "addend": 0,
+          "resolved": 7986612
+        },
+        {
+          "offset": 31,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152712
+        },
+        {
+          "offset": 51,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152692
+        },
+        {
+          "offset": 89,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152654
+        },
+        {
+          "offset": 109,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152634
+        },
+        {
+          "offset": 132,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152611
+        },
+        {
+          "offset": 141,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152602
+        },
+        {
+          "offset": 150,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152593
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3152584
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4719056,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4719232,
+      "method": "00480280",
+      "body_bytes": 239,
+      "body_sha256": "1f9d128c33ea33c840d7f1d1f0f5402edb5c2eb126eda435289653d2d1dc5b3f",
+      "padding_bytes": 1,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "6e34ec5cc971301f66c0c6def3d3a3241cf82e3c90924be84e7d978ab54de3a0",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init@CommBufferClass@@QAEXXZ",
+      "symbol_prefix": "?Init@CommBufferClass@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4719232,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4719472,
+      "method": "00480370",
+      "body_bytes": 120,
+      "body_sha256": "20032ec0d80ec753bb08179b6d37a59515e8c083601a931e9f0a36112c51d248",
+      "padding_bytes": 8,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "64e7c22ad430ba8cba4e28db9cefb86fbe06624d4db9dd884111868af68d3f5c",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init_Send_Queue@CommBufferClass@@QAEXXZ",
+      "symbol_prefix": "?Init_Send_Queue@CommBufferClass@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4719472,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4719600,
+      "method": "004803f0",
+      "body_bytes": 339,
+      "body_sha256": "bf3c54dafe85f8642ab9af275ef68b486f29ed5ec998617bb8e43e4e8f6ff777",
+      "padding_bytes": 13,
+      "full_extent_bytes": 352,
+      "full_extent_sha256": "4b8514c7154bc0d3ac88e5a20775b967f2ee71c4ce548c54c88a3e64f846415a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Queue_Send@CommBufferClass@@QAEHPAXH0HG@Z",
+      "symbol_prefix": "?Queue_Send@CommBufferClass@@QAEHPAXH0HG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 290,
+          "kind": 6,
+          "symbol": "??_C@_0CE@DDIM@Queue_Send?5?9?5No?5room?5in?5send?5que@",
+          "target": 8204404,
+          "addend": 0,
+          "resolved": 8204404
+        },
+        {
+          "offset": 295,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4294468565
+        },
+        {
+          "offset": 318,
+          "kind": 6,
+          "symbol": "??_C@_0CE@GELF@buflen?5?$DO?5MaxPacketSize?5by?5?$CFd?5byt@",
+          "target": 8204368,
+          "addend": 0,
+          "resolved": 8204368
+        },
+        {
+          "offset": 323,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4294468537
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4719600,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4719952,
+      "method": "00480550",
+      "body_bytes": 424,
+      "body_sha256": "6030fa3273048c1bcc96fc9eafa669bb2810bd2cb49990d8de9d628bcffef79d",
+      "padding_bytes": 8,
+      "full_extent_bytes": 432,
+      "full_extent_sha256": "7feeac2df3128303ddcd1d53a8a0a8e0b551dc6d7c47a845f3990d49d17d58b6",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?UnQueue_Send@CommBufferClass@@QAEHPAXPAHH01PAG@Z",
+      "symbol_prefix": "?UnQueue_Send@CommBufferClass@@QAEHPAXPAHH01PAG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4719952,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4720384,
+      "method": "00480700",
+      "body_bytes": 34,
+      "body_sha256": "4eb1b58107a00832c4cb8f3b5a06c8e3cb0b5a6570b4210918c14173ddef8e24",
+      "padding_bytes": 14,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "c67fcebf05ca55e831cb3aef16c7d39ff51a1b699ded0f0cb81367b8d5e6bf01",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Send@CommBufferClass@@QAEPAUSendQueueType@@H@Z",
+      "symbol_prefix": "?Get_Send@CommBufferClass@@QAEPAUSendQueueType@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4720384,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4720432,
+      "method": "00480730",
+      "body_bytes": 310,
+      "body_sha256": "437307353a849593055e9d71357ded08d1646df5f53eb9c3b9e03e92ba1842e1",
+      "padding_bytes": 10,
+      "full_extent_bytes": 320,
+      "full_extent_sha256": "819b392243fdd1a5f6f5d81a4dc224d351214c68d93708da639cf38af2bc73cf",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Queue_Receive@CommBufferClass@@QAEHPAXH0H@Z",
+      "symbol_prefix": "?Queue_Receive@CommBufferClass@@QAEHPAXH0H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "??_C@_0EC@DB@Can?8t?5queue?5incoming?5packet?5?9?5Un@",
+          "target": 8204440,
+          "addend": 0,
+          "resolved": 8204440
+        },
+        {
+          "offset": 75,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4294467953
+        },
+        {
+          "offset": 133,
+          "kind": 6,
+          "symbol": "?TickCount@@3V?$TTimerClass@VSystemTimerClass@@@@A",
+          "target": 8624512,
+          "addend": 0,
+          "resolved": 8624512
+        },
+        {
+          "offset": 139,
+          "kind": 6,
+          "symbol": "?TickCount@@3V?$TTimerClass@VSystemTimerClass@@@@A",
+          "target": 8624512,
+          "addend": 8,
+          "resolved": 8624520
+        },
+        {
+          "offset": 149,
+          "kind": 6,
+          "symbol": "?TickCount@@3V?$TTimerClass@VSystemTimerClass@@@@A",
+          "target": 8624512,
+          "addend": 4,
+          "resolved": 8624516
+        },
+        {
+          "offset": 154,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 2202722
+        },
+        {
+          "offset": 160,
+          "kind": 6,
+          "symbol": "?TickCount@@3V?$TTimerClass@VSystemTimerClass@@@@A",
+          "target": 8624512,
+          "addend": 0,
+          "resolved": 8624512
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4720432,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4720752,
+      "method": "00480870",
+      "body_bytes": 331,
+      "body_sha256": "ccaedcebd918aed6a6bf3828eb3bbc7e38bd550e9a51c5335c7ed258bcea96ef",
+      "padding_bytes": 5,
+      "full_extent_bytes": 336,
+      "full_extent_sha256": "c82e42a3ff392a22842123bf8614675e26842d321fe6529b6c279328f0c762ce",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?UnQueue_Receive@CommBufferClass@@QAEHPAXPAHH01@Z",
+      "symbol_prefix": "?UnQueue_Receive@CommBufferClass@@QAEHPAXPAHH01@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4720752,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721088,
+      "method": "004809c0",
+      "body_bytes": 34,
+      "body_sha256": "db5027eca9d87783fe99dc2212ea57127980c7000cdeb5cc07bb3fc16d861629",
+      "padding_bytes": 14,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "33118c8002a5c0a9b379cf06174227f5c28c4f0b3cd41e70a0f1c97edeb0e0a1",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Receive@CommBufferClass@@QAEPAUReceiveQueueType@@H@Z",
+      "symbol_prefix": "?Get_Receive@CommBufferClass@@QAEPAUReceiveQueueType@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721088,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721136,
+      "method": "004809f0",
+      "body_bytes": 98,
+      "body_sha256": "f2c33dca1fa1efaf39da6b0e1a14514c1f564af90e0346effc0e6a1560761a90",
+      "padding_bytes": 14,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "bef145e3775bab9ef4b21387989dedd1ae4cd3caf690384db2861b7de72a5c76",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Add_Delay@CommBufferClass@@QAEXI@Z",
+      "symbol_prefix": "?Add_Delay@CommBufferClass@@QAEXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721136,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721248,
+      "method": "00480a60",
+      "body_bytes": 4,
+      "body_sha256": "0b78473b3a56c63ff2a64431fb600078066cbe407d3dee7ea8fd7575bd7f82d5",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "73a9d9f6200e41975c4a518eded1b1a7b3b3e14046665b5c8c32fc13e2a14a6b",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+      "symbol_prefix": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721248,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721264,
+      "method": "00480a70",
+      "body_bytes": 4,
+      "body_sha256": "07ad3a50b1c271e07fb57fb47d2f0e77f3342d41bfa410990cb1320a45035fb2",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "8546b43d5b510c6009c42f2a507f67cac3acc3c7cdc6f1f80a5b07646a816580",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Max_Response_Time@CommBufferClass@@QAEIXZ",
+      "symbol_prefix": "?Max_Response_Time@CommBufferClass@@QAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721280,
+      "method": "00480a80",
+      "body_bytes": 44,
+      "body_sha256": "718f5ca992e438403ece43274dcbb3038d8c9c14547d4969356de3c5b3b2d4b5",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "5afa83fce71622dfcac2c69083d576d2c129fee59da6c5134ba95f44da6c2c76",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+      "symbol_prefix": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721280,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721328,
+      "method": "00480ab0",
+      "body_bytes": 38,
+      "body_sha256": "ce4cb7f17fc93ea17602be69c0239e9d0331db5e83401628b4577e65ab5d57e1",
+      "padding_bytes": 10,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "48f5bcac722b0ac5e3cb75dd848de7491d557eb1c31ec8c8de7bcfa3a3bcca63",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z",
+      "symbol_prefix": "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721328,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4721376,
+      "method": "00480ae0",
+      "body_bytes": 30,
+      "body_sha256": "13a372c588610210d6f437b2887aaecc7dc1edd4125f471a6b3101d70a119dc5",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "5a65e28267015bf0c084c5d29af6b9caf61badc2eea7cd9c07016c920c1f0b17",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GCommBufferClass@@UAEPAXI@Z",
+      "symbol_prefix": "??_GCommBufferClass@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "??1CommBufferClass@@UAE@XZ",
+          "target": 4719056,
+          "addend": 0,
+          "resolved": 4294964968
+        },
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3150406
+        }
+      ],
+      "source_sha256": "f2a806cd2542188ccb02046bc91383f63522b8c8c0cbcdc2a3a05baf165a7492",
+      "source": "src/combuf.cpp",
+      "population": "rebuild-combuf",
+      "source_order": 4721376,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

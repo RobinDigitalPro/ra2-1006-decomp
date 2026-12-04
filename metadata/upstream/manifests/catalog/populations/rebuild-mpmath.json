@@ -1,0 +1,2751 @@
+{
+  "id": "rebuild-mpmath",
+  "population": {
+    "id": "rebuild-mpmath",
+    "inventory_sha256": "fe970da001e43523123f03668e6bb5ea9abb78b21256fe3ce72e9e64441a0d85",
+    "gaps_sha256": "7600b20147626694d6fdc06f7ed691aec979bf195382ac6904b114cca204b468",
+    "historical_population_sha256": "61393c273565bad189895c5fffa689b3440055b327780f3cccb4b85f6ca9cdf5",
+    "historical_acceptance_sha256": "37a170e033e4cb92f39d01827f4500dfd44b011323c09069d34e65474de949c7"
+  },
+  "references": {
+    "?primeTable@@3PAGA": 8272180,
+    "?XMP_Encode@@YIIPAEPBIH@Z": 5928944,
+    "?XMP_Shift_Left_Bits@@YIXPAIHH@Z": 5929728,
+    "?XMP_Inc@@YIXPAIH@Z": 5929232,
+    "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z": 5930784,
+    "?XMP_Unsigned_Div@@YIHPAI0PBI1H@Z": 5932656,
+    "_toupper": 7875027,
+    "_isxdigit": 7875508,
+    "_isdigit": 7875468,
+    "__scratch_modulus": 10949204,
+    "__modulus_bit_count": 10949464,
+    "__modulus_sub_precision": 10949180,
+    "__mod_divisor": 10949992,
+    "__modulus_shift": 10949988,
+    "?XMP_Shift_Right_Bits@@YIXPAIHH@Z": 5929408,
+    "__mod_quotient": 10949188,
+    "?XMP_Reciprocal@@YIHPAIPBIH@Z": 5934320,
+    "__reciprical_low_digit": 10949184,
+    "__reciprical_high_digit": 10949460,
+    "__double_staging_number": 10949468,
+    "?XMP_Hybrid_Mul@@YIXPAG0GH@Z": 5935376,
+    "?XMP_Prepare_Modulus@@YIHPBIH@Z": 5935648,
+    "?XMP_Mod_Mult@@YIHPAIPBI1H@Z": 5936128,
+    "?XMP_Unsigned_Div_Int@@YIGPAIPBIGH@Z": 5932352,
+    "?xmp_exponent_mod@@YIHPAIPBI11H@Z": 5937248,
+    "?XMP_Count_Bits@@YIIPBIH@Z": 5930176,
+    "?XMP_Randomize@@YIXPAIAAVStraw@@HH@Z": 5939504,
+    "?XMP_Compare@@YIHPBI0H@Z": 5930304,
+    "?XMP_Add@@YI_NPAIPBI1_NH@Z": 5930384,
+    "?XMP_Fetch_Prime_Table@@YIPBGXZ": 5928240,
+    "?XMP_Fetch_Prime_Size@@YIHXZ": 5928256,
+    "?XMP_Test_Eq_Int@@YI_NPBIHH@Z": 5928272,
+    "?XMP_DER_Length_Encode@@YIHIPAE@Z": 5928336,
+    "?XMP_DER_Encode@@YIHPBIPAEH@Z": 5928464,
+    "?XMP_DER_Decode@@YIXPAIPBEH@Z": 5928656,
+    "?XMP_Encode@@YIIPAEIPBIH@Z": 5928784,
+    "?XMP_Signed_Decode@@YIXPAIPBEHH@Z": 5929056,
+    "?XMP_Unsigned_Decode@@YIXPAIPBEHH@Z": 5929136,
+    "?XMP_Significance@@YIHPBIH@Z": 5929200,
+    "?XMP_Dec@@YIXPAIH@Z": 5929264,
+    "?XMP_Neg@@YIXPAIH@Z": 5929296,
+    "?XMP_Abs@@YIXPAIH@Z": 5929344,
+    "?XMP_Rotate_Left@@YI_NPAI_NH@Z": 5930048,
+    "?XMP_Not@@YIXPAIH@Z": 5930112,
+    "?XMP_Init@@YIXPAIIH@Z": 5930144,
+    "?XMP_Count_Bytes@@YIHPBIH@Z": 5930240,
+    "?XMP_Move@@YIXPAIPBIH@Z": 5930272,
+    "?XMP_Add_Int@@YI_NPAIPBII_NH@Z": 5930496,
+    "?XMP_Sub@@YI_NPAIPBI1_NH@Z": 5930592,
+    "?XMP_Sub_Int@@YI_NPAIPBIG_NH@Z": 5930688,
+    "?XMP_Unsigned_Mult_Int@@YIHPAIPBIFH@Z": 5931248,
+    "?XMP_Signed_Mult_Int@@YIHPAIPBIFH@Z": 5931312,
+    "?XMP_Signed_Mult@@YIHPAIPBI1H@Z": 5931840,
+    "?XMP_Signed_Div@@YIXPAI0PBI1H@Z": 5933184,
+    "?XMP_Inverse_A_Mod_B@@YIXPAIPBI1H@Z": 5933728,
+    "?XMP_Decode_ASCII@@YIXPBDPAIH@Z": 5934848,
+    "?XMP_Double_Mul@@YIXPAIPBI1H@Z": 5935456,
+    "?XMP_Mod_Mult_Clear@@YIXH@Z": 5936928,
+    "?mp_quo_digit@@YIGPAG@Z": 5937104,
+    "?memrev@@YIXPADI@Z": 5938128,
+    "?pfunc@@YIHPBX0@Z": 5938160,
+    "?XMP_Is_Small_Prime@@YI_NPBIH@Z": 5938192,
+    "?XMP_Small_Divisors_Test@@YI_NPBIH@Z": 5938320,
+    "?XMP_Fermat_Test@@YI_NPBIIH@Z": 5938400,
+    "?XMP_Rabin_Miller_Test@@YI_NAAVStraw@@PBIHH@Z": 5938704,
+    "?XMP_Randomize@@YIXPAIAAVStraw@@PBI2H@Z": 5939616,
+    "?XMP_Is_Prime@@YI_NPBIH@Z": 5940096
+  },
+  "regions": [
+    {
+      "entry": 5928240,
+      "method": "005a7530",
+      "body_bytes": 6,
+      "body_sha256": "163ff97e5f5d923358e915eff8735655445add33b1eee2c8d9fa3f0d3dcefb49",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "9b47ecabfdcea113f9d884a084847deb26172442f30c540db34f2b6386ca4673",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Fetch_Prime_Table@@YIPBGXZ",
+      "symbol_prefix": "?XMP_Fetch_Prime_Table@@YIPBGXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928240,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928256,
+      "method": "005a7540",
+      "body_bytes": 6,
+      "body_sha256": "4996304616d48fbe016cd723977698f021eb881ea8a53970943483a07d08283f",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "7c060d9773f2c000f4eefa780ba5e397272c131953b4490dfaad99516bae2eb2",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Fetch_Prime_Size@@YIHXZ",
+      "symbol_prefix": "?XMP_Fetch_Prime_Size@@YIHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928256,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928272,
+      "method": "005a7550",
+      "body_bytes": 50,
+      "body_sha256": "8105456e8ef96a0dd7e5a620467f1d9e07b65e374e0c37bba5cf3a3773394840",
+      "padding_bytes": 14,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "e23c9f25677eda05fce5544473ca7194473b5a052fff4b8af20b26bac8c83f0d",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Test_Eq_Int@@YI_NPBIHH@Z",
+      "symbol_prefix": "?XMP_Test_Eq_Int@@YI_NPBIHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928272,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928336,
+      "method": "005a7590",
+      "body_bytes": 116,
+      "body_sha256": "06adfba1bed47b0a21a6a241300761494a68a9c3b38ebbe72fbd4972a651beea",
+      "padding_bytes": 12,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "77563ab81d8da9d85c30c01e90cab15e6a3c1a6332962bae28e69581b1806dcf",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_DER_Length_Encode@@YIHIPAE@Z",
+      "symbol_prefix": "?XMP_DER_Length_Encode@@YIHIPAE@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928336,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928464,
+      "method": "005a7610",
+      "body_bytes": 180,
+      "body_sha256": "1e03c1da94f179d636f7e11f8d7f17a6be5a95a8be6abc2eaef8e5443a2ce3f4",
+      "padding_bytes": 12,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "24331845e9e95fa7519055da6072861778b79ebf27d1c16ca915604cc8feb79d",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_DER_Encode@@YIHPBIPAEH@Z",
+      "symbol_prefix": "?XMP_DER_Encode@@YIHPBIPAEH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 24,
+          "kind": 20,
+          "symbol": "?XMP_Encode@@YIIPAEPBIH@Z",
+          "target": 5928944,
+          "addend": 0,
+          "resolved": 452
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928464,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928656,
+      "method": "005a76d0",
+      "body_bytes": 126,
+      "body_sha256": "3aa9ae214b09d34423d193a43ba8b50c9e40f7bc4682a19c92a30b7b13180134",
+      "padding_bytes": 2,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "172e1b9201600298d6e3d0d3f93b30c12b9c25d65a95113388f125f29c860ded",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_DER_Decode@@YIXPAIPBEH@Z",
+      "symbol_prefix": "?XMP_DER_Decode@@YIXPAIPBEH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928784,
+      "method": "005a7750",
+      "body_bytes": 147,
+      "body_sha256": "41e95f3c2435e01c31e563b77264a49b342d23a06bd4e5493c4b94af7cc3db66",
+      "padding_bytes": 13,
+      "full_extent_bytes": 160,
+      "full_extent_sha256": "b7de65f17949be4ed6459d16305363faf043618041c6ef54d088bcb053e75632",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Encode@@YIIPAEIPBIH@Z",
+      "symbol_prefix": "?XMP_Encode@@YIIPAEIPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928784,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5928944,
+      "method": "005a77f0",
+      "body_bytes": 107,
+      "body_sha256": "853da8227555a82f1eba964dd38c0362800ab11b6cbcb7055d6c945e5ef7c8db",
+      "padding_bytes": 5,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "5fae65dc5e8e752955069d4f44729ad723903d29d9bdf23a76eafb4a06b30479",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Encode@@YIIPAEPBIH@Z",
+      "symbol_prefix": "?XMP_Encode@@YIIPAEPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5928944,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929056,
+      "method": "005a7860",
+      "body_bytes": 68,
+      "body_sha256": "d9d2b33eeee08934b8528747a047657b750b5d6385db7bb60bfc35fee8f57568",
+      "padding_bytes": 12,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "455ea5010c3aacd9689de6392c56de7a8af3eef9a3c596fe2b4e7e2180512ca8",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Signed_Decode@@YIXPAIPBEHH@Z",
+      "symbol_prefix": "?XMP_Signed_Decode@@YIXPAIPBEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929056,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929136,
+      "method": "005a78b0",
+      "body_bytes": 54,
+      "body_sha256": "8a3436ef3063f78aa38bb000cd08569a51946fdc3ed9018e8506c49a8eb3361b",
+      "padding_bytes": 10,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "10708ea02961ab16c6df279a5d2e5cd8548c448a42a67fef22984c444db650b3",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Unsigned_Decode@@YIXPAIPBEHH@Z",
+      "symbol_prefix": "?XMP_Unsigned_Decode@@YIXPAIPBEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929136,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929200,
+      "method": "005a78f0",
+      "body_bytes": 28,
+      "body_sha256": "ef0c61d20e86aed729915ae272ece0fea5279eb29ec6552085f0286dee0114a2",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "189fa6a595e20f98ea5ea3865b018f3c6c72916458601991b5a5cde69a430f59",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Significance@@YIHPBIH@Z",
+      "symbol_prefix": "?XMP_Significance@@YIHPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929200,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929232,
+      "method": "005a7910",
+      "body_bytes": 21,
+      "body_sha256": "b16714b0d3a2289fa478fc616f542a39627fc40186b9a11cb05e418da865e364",
+      "padding_bytes": 11,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "559fd64c1c8177be9098817175d16007e18e940e46762c0b8c6936422bd2d5ae",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Inc@@YIXPAIH@Z",
+      "symbol_prefix": "?XMP_Inc@@YIXPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929232,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929264,
+      "method": "005a7930",
+      "body_bytes": 27,
+      "body_sha256": "62ea47b19428e04052fbb3d0c7d3d65180dbe4e7274d4cde126c0bf72eb21c72",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "4242bbd4d3d4c41ac4d641aa003d84d8467e51a077d90563b4adf01823ea82c6",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Dec@@YIXPAIH@Z",
+      "symbol_prefix": "?XMP_Dec@@YIXPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929296,
+      "method": "005a7950",
+      "body_bytes": 48,
+      "body_sha256": "9c5fb4da1fa6bcce070796a9ebf9304be944be3d11e4b45f1ab8283a66a35b42",
+      "padding_bytes": 0,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "9c5fb4da1fa6bcce070796a9ebf9304be944be3d11e4b45f1ab8283a66a35b42",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Neg@@YIXPAIH@Z",
+      "symbol_prefix": "?XMP_Neg@@YIXPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929344,
+      "method": "005a7980",
+      "body_bytes": 56,
+      "body_sha256": "fe74aa42843050ac9b15e952ea3ce9a9c5059460f62e95dfc6cb998449257301",
+      "padding_bytes": 8,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "69fc9a4177949eaa51e65b0e7fdd72ead392fe538a52acf7afc526cfb610a675",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Abs@@YIXPAIH@Z",
+      "symbol_prefix": "?XMP_Abs@@YIXPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929344,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929408,
+      "method": "005a79c0",
+      "body_bytes": 306,
+      "body_sha256": "3eaf01b1e2858edffecb3645f7ef6d1f7aa8bc59eb99431ca7142dd2dedfd694",
+      "padding_bytes": 14,
+      "full_extent_bytes": 320,
+      "full_extent_sha256": "be96d276985ddb7f87bb6702860b0ce713b49897c2e6d8f3137e4ee73924487e",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+      "symbol_prefix": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929408,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5929728,
+      "method": "005a7b00",
+      "body_bytes": 306,
+      "body_sha256": "94fd5bcd0ee1c969b4b414085375d3299270ed1a3d5c71fb6c2f5b8d7c1b4c98",
+      "padding_bytes": 14,
+      "full_extent_bytes": 320,
+      "full_extent_sha256": "1233abe35c7432c8db45d0cd2d8e517e7adfa8145897dc5a8ffb1cdf8e930e35",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Shift_Left_Bits@@YIXPAIHH@Z",
+      "symbol_prefix": "?XMP_Shift_Left_Bits@@YIXPAIHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5929728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930048,
+      "method": "005a7c40",
+      "body_bytes": 50,
+      "body_sha256": "c295aefe5f8d31cf67d4e4a49aea04c93de17e4fe1e72fcee880889781d69cd7",
+      "padding_bytes": 14,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "1c94d59fb9c878016ad6072e0c34990abbb19271096541226e4032ecf7513a1e",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Rotate_Left@@YI_NPAI_NH@Z",
+      "symbol_prefix": "?XMP_Rotate_Left@@YI_NPAI_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930048,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930112,
+      "method": "005a7c80",
+      "body_bytes": 20,
+      "body_sha256": "748bbf65db13b290c6524ee00cf32ec5d3c060eb2f2807153e4108e6eb3472eb",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c1e26c78821a80f5084d4294721bfa95b4e952ecc830cf1a6a572bdca46f1eb4",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Not@@YIXPAIH@Z",
+      "symbol_prefix": "?XMP_Not@@YIXPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930112,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930144,
+      "method": "005a7ca0",
+      "body_bytes": 21,
+      "body_sha256": "bbef939b05ff2ea4047385e55dd6ccf0ae5214d20e0b92f0f65e0bc83b5ee687",
+      "padding_bytes": 11,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "699fc81c33f4b68dae60de27cd82f6443a5a4b0f06d0308c68e78f129cc8e91e",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Init@@YIXPAIIH@Z",
+      "symbol_prefix": "?XMP_Init@@YIXPAIIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930144,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930176,
+      "method": "005a7cc0",
+      "body_bytes": 60,
+      "body_sha256": "1173509dafe9b65929ecfc106225ca43159da72c2d2c9e9fb946767fe5e6584b",
+      "padding_bytes": 4,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "d76462597bf9ae0dbbbdc63bee58b9455b8f9c61b48725f1ddc13c13affd8b16",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Count_Bits@@YIIPBIH@Z",
+      "symbol_prefix": "?XMP_Count_Bits@@YIIPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930176,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930240,
+      "method": "005a7d00",
+      "body_bytes": 26,
+      "body_sha256": "cd9711a1cfefd3b529a1cac25d66481491fc74e5e0eeeeac0813cddaa4647964",
+      "padding_bytes": 6,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "e4b847ba70b62d4f8c5b5a8c512bd732460186a5bca35b702602faac1e1e17ad",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Count_Bytes@@YIHPBIH@Z",
+      "symbol_prefix": "?XMP_Count_Bytes@@YIHPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930240,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930272,
+      "method": "005a7d20",
+      "body_bytes": 17,
+      "body_sha256": "82d7dc44abfc35c13ea52fc332038673c65137a32e35dab28f56df945802f574",
+      "padding_bytes": 15,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "14a097fbadd2d2eba190124bc4eec132943637b1c80a502db011ea336807c0ac",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Move@@YIXPAIPBIH@Z",
+      "symbol_prefix": "?XMP_Move@@YIXPAIPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930272,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930304,
+      "method": "005a7d40",
+      "body_bytes": 70,
+      "body_sha256": "41bf3de5cc52c36d30833fb3a05a426453edcdf58a6411cafa706529f8cbb8d4",
+      "padding_bytes": 10,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "642b924beecfa4ee1006d6784823c36798d15c1bfeeafa6acb7d4ce18d92c957",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Compare@@YIHPBI0H@Z",
+      "symbol_prefix": "?XMP_Compare@@YIHPBI0H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930304,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930384,
+      "method": "005a7d90",
+      "body_bytes": 106,
+      "body_sha256": "94cacf62979b75f730728ebce6fb10ab5536fa4f591c683ec77fb156dfda7486",
+      "padding_bytes": 6,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "16e96ece68ef6792cc2dcf0b9a3b05ec605714a1461181971bfc480f5eaff7f2",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Add@@YI_NPAIPBI1_NH@Z",
+      "symbol_prefix": "?XMP_Add@@YI_NPAIPBI1_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930384,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930496,
+      "method": "005a7e00",
+      "body_bytes": 92,
+      "body_sha256": "9d7ddcf0f030205b541235426f4d0f10fd703170b81cbcc653c7291b59adc92e",
+      "padding_bytes": 4,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "5e44b468b3a9a9244d294ec5bc0e14f8cc48edfa878a431fa597721496a5265f",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Add_Int@@YI_NPAIPBII_NH@Z",
+      "symbol_prefix": "?XMP_Add_Int@@YI_NPAIPBII_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930496,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930592,
+      "method": "005a7e60",
+      "body_bytes": 86,
+      "body_sha256": "2a529a23460f468cbfc8f74e764d19207e3bf31e74ac03e55ed6612429c05aa8",
+      "padding_bytes": 10,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "49bb1a1aa6f0006f00833e1fca95dd53ce77b3edbb11e3df7c66affb0a89bcfd",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Sub@@YI_NPAIPBI1_NH@Z",
+      "symbol_prefix": "?XMP_Sub@@YI_NPAIPBI1_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930592,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930688,
+      "method": "005a7ec0",
+      "body_bytes": 84,
+      "body_sha256": "e3658abbc730853e007e0fb5bdde6e1e88c90b44af4e42e5aacaa9edbfce3241",
+      "padding_bytes": 12,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "65bcf7b186e8128821f772bb63bb0196ea7580b9aa09926e896e6ecbcc2dff8c",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Sub_Int@@YI_NPAIPBIG_NH@Z",
+      "symbol_prefix": "?XMP_Sub_Int@@YI_NPAIPBIG_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930688,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5930784,
+      "method": "005a7f20",
+      "body_bytes": 461,
+      "body_sha256": "cd1cec2b80df6b144a743cb883085a379a072c62c7de231052acba7fd3cfad6c",
+      "padding_bytes": 3,
+      "full_extent_bytes": 464,
+      "full_extent_sha256": "049b83ca1e2ff9a6546ea5533fd8acfea1048e4663bf693e3d63f3b53163259c",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+      "symbol_prefix": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 291,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Left_Bits@@YIXPAIHH@Z",
+          "target": 5929728,
+          "addend": 0,
+          "resolved": 4294965945
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5930784,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5931248,
+      "method": "005a80f0",
+      "body_bytes": 64,
+      "body_sha256": "a400f62975b620c3a198253dd96be700fbcd370115ba988c5f9254ba5c1687c0",
+      "padding_bytes": 0,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "a400f62975b620c3a198253dd96be700fbcd370115ba988c5f9254ba5c1687c0",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Unsigned_Mult_Int@@YIHPAIPBIFH@Z",
+      "symbol_prefix": "?XMP_Unsigned_Mult_Int@@YIHPAIPBIFH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5931248,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5931312,
+      "method": "005a8130",
+      "body_bytes": 519,
+      "body_sha256": "6ca9a0db71eb1e2a7f24ff4cf85cb9c622a758c004041d3f43397348c68a30b3",
+      "padding_bytes": 9,
+      "full_extent_bytes": 528,
+      "full_extent_sha256": "7e81b70f822b1e656284851d0e7cfb7c1ebc4a5bd3d50e38d9825b6ea3fc02e7",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Signed_Mult_Int@@YIHPAIPBIFH@Z",
+      "symbol_prefix": "?XMP_Signed_Mult_Int@@YIHPAIPBIFH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5931312,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5931840,
+      "method": "005a8340",
+      "body_bytes": 507,
+      "body_sha256": "f8900de6f1aed44b47978a47158b74f986a737dfaf763455713733535e6a2d51",
+      "padding_bytes": 5,
+      "full_extent_bytes": 512,
+      "full_extent_sha256": "ec9446b4b9a263ad3b96dd6676d5b185f6f37d01d4d9fb752f1ff3a60d69009a",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Signed_Mult@@YIHPAIPBI1H@Z",
+      "symbol_prefix": "?XMP_Signed_Mult@@YIHPAIPBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 103,
+          "kind": 20,
+          "symbol": "?XMP_Inc@@YIXPAIH@Z",
+          "target": 5929232,
+          "addend": 0,
+          "resolved": 4294964581
+        },
+        {
+          "offset": 213,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+          "target": 5930784,
+          "addend": 0,
+          "resolved": 4294966023
+        },
+        {
+          "offset": 248,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+          "target": 5930784,
+          "addend": 0,
+          "resolved": 4294965988
+        },
+        {
+          "offset": 417,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+          "target": 5930784,
+          "addend": 0,
+          "resolved": 4294965819
+        },
+        {
+          "offset": 488,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+          "target": 5930784,
+          "addend": 0,
+          "resolved": 4294965748
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5931840,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5932352,
+      "method": "005a8540",
+      "body_bytes": 293,
+      "body_sha256": "7ea92220df2f01e7bd48bc448e16b73517e22493a60e008aade00820e57553cc",
+      "padding_bytes": 11,
+      "full_extent_bytes": 304,
+      "full_extent_sha256": "2759059c13738fb185878840c9f6e5f25f014fb3c32234dcb49b697ec8a665d0",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Unsigned_Div_Int@@YIGPAIPBIGH@Z",
+      "symbol_prefix": "?XMP_Unsigned_Div_Int@@YIGPAIPBIGH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5932352,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5932656,
+      "method": "005a8670",
+      "body_bytes": 528,
+      "body_sha256": "9da27f3d024537378133389f9fe5329486770dbc30b0370dc3078441a93a78f9",
+      "padding_bytes": 0,
+      "full_extent_bytes": 528,
+      "full_extent_sha256": "9da27f3d024537378133389f9fe5329486770dbc30b0370dc3078441a93a78f9",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Unsigned_Div@@YIHPAI0PBI1H@Z",
+      "symbol_prefix": "?XMP_Unsigned_Div@@YIHPAI0PBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 302,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Left_Bits@@YIXPAIHH@Z",
+          "target": 5929728,
+          "addend": 0,
+          "resolved": 4294964062
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5932656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5933184,
+      "method": "005a8880",
+      "body_bytes": 539,
+      "body_sha256": "43e5abf06271514659cfc1878a200ee2b7cce512294446ab41e0fffd2d96c505",
+      "padding_bytes": 5,
+      "full_extent_bytes": 544,
+      "full_extent_sha256": "431c34c70cd2efe2dfb314da0633e4e3f9f81f6026d6e773574521a844244b7b",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Signed_Div@@YIXPAI0PBI1H@Z",
+      "symbol_prefix": "?XMP_Signed_Div@@YIXPAI0PBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 268,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Div@@YIHPAI0PBI1H@Z",
+          "target": 5932656,
+          "addend": 0,
+          "resolved": 4294966496
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5933184,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5933728,
+      "method": "005a8aa0",
+      "body_bytes": 585,
+      "body_sha256": "caac21a31bf6c02084ef2f2f2af602e17a02f64233f1c4b28b9f0ac20d530f68",
+      "padding_bytes": 7,
+      "full_extent_bytes": 592,
+      "full_extent_sha256": "d935a8e2aa242fdc5cdf3e8a9d6e72520230b42dad9d5ccc3ef714297a7e6703",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Inverse_A_Mod_B@@YIXPAIPBI1H@Z",
+      "symbol_prefix": "?XMP_Inverse_A_Mod_B@@YIXPAIPBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 286,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Div@@YIHPAI0PBI1H@Z",
+          "target": 5932656,
+          "addend": 0,
+          "resolved": 4294965934
+        },
+        {
+          "offset": 310,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Mult@@YIHPAIPBI1H@Z",
+          "target": 5930784,
+          "addend": 0,
+          "resolved": 4294964038
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5933728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5934320,
+      "method": "005a8cf0",
+      "body_bytes": 518,
+      "body_sha256": "7f4ee25adf8b724b22ce6763678f8d635b4aab34c5a95c0775b53490d02e5f99",
+      "padding_bytes": 10,
+      "full_extent_bytes": 528,
+      "full_extent_sha256": "577708fd196c47a265fee32d43819e4d36b8874a59f7617968764673db9cec63",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Reciprocal@@YIHPAIPBIH@Z",
+      "symbol_prefix": "?XMP_Reciprocal@@YIHPAIPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 333,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Left_Bits@@YIXPAIHH@Z",
+          "target": 5929728,
+          "addend": 0,
+          "resolved": 4294962367
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5934320,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5934848,
+      "method": "005a8f00",
+      "body_bytes": 518,
+      "body_sha256": "591f00a6cbb0edcf751b6caa01d54336c4ed6efa982938e0b669b7200bfdd162",
+      "padding_bytes": 10,
+      "full_extent_bytes": 528,
+      "full_extent_sha256": "f42f6f73f371281224e17c628616a9f77349dc654e5f1ae5e04ea8374c2eb28d",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "switch_data_bytes": 54,
+      "symbol": "?XMP_Decode_ASCII@@YIXPBDPAIH@Z",
+      "symbol_prefix": "?XMP_Decode_ASCII@@YIXPBDPAIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 58,
+          "kind": 20,
+          "symbol": "_toupper",
+          "target": 7875027,
+          "addend": 0,
+          "resolved": 1940117
+        },
+        {
+          "offset": 77,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5935332,
+          "addend": 0,
+          "resolved": 5935332
+        },
+        {
+          "offset": 84,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5935312,
+          "addend": 0,
+          "resolved": 5935312
+        },
+        {
+          "offset": 173,
+          "kind": 20,
+          "symbol": "_isxdigit",
+          "target": 7875508,
+          "addend": 0,
+          "resolved": 1940483
+        },
+        {
+          "offset": 190,
+          "kind": 20,
+          "symbol": "_isdigit",
+          "target": 7875468,
+          "addend": 0,
+          "resolved": 1940426
+        },
+        {
+          "offset": 208,
+          "kind": 20,
+          "symbol": "_toupper",
+          "target": 7875027,
+          "addend": 0,
+          "resolved": 1939967
+        },
+        {
+          "offset": 464,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5934966,
+          "addend": 0,
+          "resolved": 5934966
+        },
+        {
+          "offset": 468,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5934956,
+          "addend": 0,
+          "resolved": 5934956
+        },
+        {
+          "offset": 472,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5934936,
+          "addend": 0,
+          "resolved": 5934936
+        },
+        {
+          "offset": 476,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5934946,
+          "addend": 0,
+          "resolved": 5934946
+        },
+        {
+          "offset": 480,
+          "kind": 6,
+          "symbol": "$local",
+          "target": 5934966,
+          "addend": 0,
+          "resolved": 5934966
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5934848,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5935376,
+      "method": "005a9110",
+      "body_bytes": 76,
+      "body_sha256": "4b0e32b831defe2b895b6d24c903bb865d5e1356f0b0c25e908e47ed6823672f",
+      "padding_bytes": 4,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "35803afb8e738271c2cf123a5da6bb74c56880b48cd570bd6e10c783746cacda",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Hybrid_Mul@@YIXPAG0GH@Z",
+      "symbol_prefix": "?XMP_Hybrid_Mul@@YIXPAG0GH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5935376,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5935456,
+      "method": "005a9160",
+      "body_bytes": 177,
+      "body_sha256": "aa6fc4147c39942e29c246eed516d95cfff365b257d9b0b32cc4ee9e51352641",
+      "padding_bytes": 15,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "01c7aed894c2d50b02ac019d433bd9ecdcfd2010401bc32b25df25a6d3dc0e94",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Double_Mul@@YIXPAIPBI1H@Z",
+      "symbol_prefix": "?XMP_Double_Mul@@YIXPAIPBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5935456,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5935648,
+      "method": "005a9220",
+      "body_bytes": 475,
+      "body_sha256": "9381b245170f5d107c13765d2710e4e4fc69a5978b0d9086879cbca1a83f7229",
+      "padding_bytes": 5,
+      "full_extent_bytes": 480,
+      "full_extent_sha256": "5a4c850aed95bf6492caee508375c36e21c6c9a89ad1c91389ca727141b448d8",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Prepare_Modulus@@YIHPBIH@Z",
+      "symbol_prefix": "?XMP_Prepare_Modulus@@YIHPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 17,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 37,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 4294967292,
+          "resolved": 10949200
+        },
+        {
+          "offset": 76,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 4294967292,
+          "resolved": 10949200
+        },
+        {
+          "offset": 100,
+          "kind": 6,
+          "symbol": "__modulus_bit_count",
+          "target": 10949464,
+          "addend": 0,
+          "resolved": 10949464
+        },
+        {
+          "offset": 117,
+          "kind": 6,
+          "symbol": "__modulus_sub_precision",
+          "target": 10949180,
+          "addend": 0,
+          "resolved": 10949180
+        },
+        {
+          "offset": 144,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 4294967288,
+          "resolved": 10949196
+        },
+        {
+          "offset": 160,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 168,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 4,
+          "resolved": 10949996
+        },
+        {
+          "offset": 176,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 4,
+          "resolved": 10949996
+        },
+        {
+          "offset": 208,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 4294967292,
+          "resolved": 10949988
+        },
+        {
+          "offset": 237,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 243,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 248,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+          "target": 5929408,
+          "addend": 0,
+          "resolved": 4294960804
+        },
+        {
+          "offset": 253,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 258,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 265,
+          "kind": 20,
+          "symbol": "?XMP_Reciprocal@@YIHPAIPBIH@Z",
+          "target": 5934320,
+          "addend": 0,
+          "resolved": 4294965699
+        },
+        {
+          "offset": 275,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 282,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+          "target": 5929408,
+          "addend": 0,
+          "resolved": 4294960770
+        },
+        {
+          "offset": 288,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 316,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 322,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 328,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 334,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 355,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 4,
+          "resolved": 10949192
+        },
+        {
+          "offset": 367,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 4,
+          "resolved": 10949192
+        },
+        {
+          "offset": 395,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 4294967292,
+          "resolved": 10949184
+        },
+        {
+          "offset": 431,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 436,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+          "target": 5929408,
+          "addend": 0,
+          "resolved": 4294960616
+        },
+        {
+          "offset": 442,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 448,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 455,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 2,
+          "resolved": 10949190
+        },
+        {
+          "offset": 461,
+          "kind": 6,
+          "symbol": "__reciprical_low_digit",
+          "target": 10949184,
+          "addend": 0,
+          "resolved": 10949184
+        },
+        {
+          "offset": 468,
+          "kind": 6,
+          "symbol": "__reciprical_high_digit",
+          "target": 10949460,
+          "addend": 0,
+          "resolved": 10949460
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5935648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5936128,
+      "method": "005a9400",
+      "body_bytes": 785,
+      "body_sha256": "d74e0aec5960d11cef62d1a665db56d0785ccc9ac6005fd72e74eded888368cb",
+      "padding_bytes": 15,
+      "full_extent_bytes": 800,
+      "full_extent_sha256": "5fc64906cea31a7b8cd8ebcc80219a715303a09c6e6604ccda6a7415f6f3d46d",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Mod_Mult@@YIHPAIPBI1H@Z",
+      "symbol_prefix": "?XMP_Mod_Mult@@YIHPAIPBI1H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 27,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 54,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 67,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 91,
+          "kind": 20,
+          "symbol": "?XMP_Hybrid_Mul@@YIXPAG0GH@Z",
+          "target": 5935376,
+          "addend": 0,
+          "resolved": 4294966449
+        },
+        {
+          "offset": 112,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 4294967292,
+          "resolved": 10949464
+        },
+        {
+          "offset": 143,
+          "kind": 6,
+          "symbol": "__modulus_sub_precision",
+          "target": 10949180,
+          "addend": 0,
+          "resolved": 10949180
+        },
+        {
+          "offset": 160,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 168,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 174,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 196,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 219,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 224,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 231,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 255,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 2,
+          "resolved": 10949470
+        },
+        {
+          "offset": 278,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 305,
+          "kind": 6,
+          "symbol": "__reciprical_high_digit",
+          "target": 10949460,
+          "addend": 0,
+          "resolved": 10949460
+        },
+        {
+          "offset": 324,
+          "kind": 6,
+          "symbol": "__reciprical_low_digit",
+          "target": 10949184,
+          "addend": 0,
+          "resolved": 10949184
+        },
+        {
+          "offset": 422,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 657,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 682,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 690,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 696,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 719,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 725,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 734,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 767,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5936128,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5936928,
+      "method": "005a9720",
+      "body_bytes": 162,
+      "body_sha256": "4f93ef989e0b47af7406c91c53b50a08bec58b845922ecb80261d011a96e7cc0",
+      "padding_bytes": 14,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "b0991e3ce2a5f017e7a0ef0d813c3803f93e411bf20bcd324269e155c102df02",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Mod_Mult_Clear@@YIXH@Z",
+      "symbol_prefix": "?XMP_Mod_Mult_Clear@@YIXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__modulus_bit_count",
+          "target": 10949464,
+          "addend": 0,
+          "resolved": 10949464
+        },
+        {
+          "offset": 45,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 51,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 64,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 74,
+          "kind": 6,
+          "symbol": "__reciprical_low_digit",
+          "target": 10949184,
+          "addend": 0,
+          "resolved": 10949184
+        },
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 96,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 4,
+          "resolved": 10949192
+        },
+        {
+          "offset": 102,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 4,
+          "resolved": 10949996
+        },
+        {
+          "offset": 107,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 8,
+          "resolved": 10949196
+        },
+        {
+          "offset": 113,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 8,
+          "resolved": 10950000
+        },
+        {
+          "offset": 120,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 125,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 12,
+          "resolved": 10949200
+        },
+        {
+          "offset": 131,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 137,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 12,
+          "resolved": 10950004
+        },
+        {
+          "offset": 143,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 150,
+          "kind": 6,
+          "symbol": "__reciprical_high_digit",
+          "target": 10949460,
+          "addend": 0,
+          "resolved": 10949460
+        },
+        {
+          "offset": 156,
+          "kind": 6,
+          "symbol": "__modulus_sub_precision",
+          "target": 10949180,
+          "addend": 0,
+          "resolved": 10949180
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5936928,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5937104,
+      "method": "005a97d0",
+      "body_bytes": 143,
+      "body_sha256": "815ab3c37c516853643faf6370754876f33ebc8761028f63bddacd2be6cc23fd",
+      "padding_bytes": 1,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "3638aab00cd30ce976cbc160e014007a87c08355d2553736e051b79b2feeafff",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?mp_quo_digit@@YIGPAG@Z",
+      "symbol_prefix": "?mp_quo_digit@@YIGPAG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "__reciprical_high_digit",
+          "target": 10949460,
+          "addend": 0,
+          "resolved": 10949460
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "__reciprical_low_digit",
+          "target": 10949184,
+          "addend": 0,
+          "resolved": 10949184
+        },
+        {
+          "offset": 115,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5937104,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5937248,
+      "method": "005a9860",
+      "body_bytes": 879,
+      "body_sha256": "a5ed1635ec038d42bfa2bb2337067e8f80914e9aba76b33b350493c53557463f",
+      "padding_bytes": 1,
+      "full_extent_bytes": 880,
+      "full_extent_sha256": "7e5703c9deec8c2eeff2d06f4751b9be5e85e2bcfada3a8f3a8b09553d0bc6c8",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+      "symbol_prefix": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 396,
+          "kind": 20,
+          "symbol": "?XMP_Prepare_Modulus@@YIHPBIH@Z",
+          "target": 5935648,
+          "addend": 0,
+          "resolved": 4294965296
+        },
+        {
+          "offset": 631,
+          "kind": 20,
+          "symbol": "?XMP_Mod_Mult@@YIHPAIPBI1H@Z",
+          "target": 5936128,
+          "addend": 0,
+          "resolved": 4294965541
+        },
+        {
+          "offset": 655,
+          "kind": 20,
+          "symbol": "?XMP_Mod_Mult@@YIHPAIPBI1H@Z",
+          "target": 5936128,
+          "addend": 0,
+          "resolved": 4294965517
+        },
+        {
+          "offset": 719,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 739,
+          "kind": 6,
+          "symbol": "__modulus_bit_count",
+          "target": 10949464,
+          "addend": 0,
+          "resolved": 10949464
+        },
+        {
+          "offset": 750,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 756,
+          "kind": 6,
+          "symbol": "__scratch_modulus",
+          "target": 10949204,
+          "addend": 0,
+          "resolved": 10949204
+        },
+        {
+          "offset": 769,
+          "kind": 6,
+          "symbol": "__modulus_shift",
+          "target": 10949988,
+          "addend": 0,
+          "resolved": 10949988
+        },
+        {
+          "offset": 779,
+          "kind": 6,
+          "symbol": "__reciprical_low_digit",
+          "target": 10949184,
+          "addend": 0,
+          "resolved": 10949184
+        },
+        {
+          "offset": 790,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 796,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 801,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 4,
+          "resolved": 10949192
+        },
+        {
+          "offset": 807,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 4,
+          "resolved": 10949996
+        },
+        {
+          "offset": 812,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 8,
+          "resolved": 10949196
+        },
+        {
+          "offset": 818,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 8,
+          "resolved": 10950000
+        },
+        {
+          "offset": 824,
+          "kind": 6,
+          "symbol": "__double_staging_number",
+          "target": 10949468,
+          "addend": 0,
+          "resolved": 10949468
+        },
+        {
+          "offset": 829,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 12,
+          "resolved": 10949200
+        },
+        {
+          "offset": 835,
+          "kind": 6,
+          "symbol": "__mod_quotient",
+          "target": 10949188,
+          "addend": 0,
+          "resolved": 10949188
+        },
+        {
+          "offset": 841,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 12,
+          "resolved": 10950004
+        },
+        {
+          "offset": 847,
+          "kind": 6,
+          "symbol": "__mod_divisor",
+          "target": 10949992,
+          "addend": 0,
+          "resolved": 10949992
+        },
+        {
+          "offset": 854,
+          "kind": 6,
+          "symbol": "__reciprical_high_digit",
+          "target": 10949460,
+          "addend": 0,
+          "resolved": 10949460
+        },
+        {
+          "offset": 860,
+          "kind": 6,
+          "symbol": "__modulus_sub_precision",
+          "target": 10949180,
+          "addend": 0,
+          "resolved": 10949180
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5937248,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938128,
+      "method": "005a9bd0",
+      "body_bytes": 25,
+      "body_sha256": "4025f9d259bbbd6140d46a601a6168874182c41633a682a62be71e3fa8eb2276",
+      "padding_bytes": 7,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "fc3421d6cf7c5de48471caf0b2c8729227c70786f8e9246cda0f81b035076787",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?memrev@@YIXPADI@Z",
+      "symbol_prefix": "?memrev@@YIXPADI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938128,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938160,
+      "method": "005a9bf0",
+      "body_bytes": 20,
+      "body_sha256": "75522b39ff82c771e873ed31deab3140473b002af1cc6eb4b94a88489ba8aea3",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "7dde582819fb0f1c4f634790e4112447c2ed5e950e24f7810cc0ce6b49e678b6",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?pfunc@@YIHPBX0@Z",
+      "symbol_prefix": "?pfunc@@YIHPBX0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938160,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938192,
+      "method": "005a9c10",
+      "body_bytes": 119,
+      "body_sha256": "440af0b2816d5a8421226ca8930f88ada0e2f113cad6eeef6a0029ae8335b360",
+      "padding_bytes": 9,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "eb344b221ea04aff4959bfb9e7a0f90e6ddb55c0dbe8b0912d61490011891fdb",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Is_Small_Prime@@YI_NPBIH@Z",
+      "symbol_prefix": "?XMP_Is_Small_Prime@@YI_NPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 7020,
+          "resolved": 8279200
+        },
+        {
+          "offset": 58,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938192,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938320,
+      "method": "005a9c90",
+      "body_bytes": 74,
+      "body_sha256": "90afcb7b057e8be40708eca7d1763329a867bf17704821c830303c4f2694da85",
+      "padding_bytes": 6,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "2d18cea845bb0e28ae45b84a8beed23d84d5285d36514aef31fe65c5650928fd",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Small_Divisors_Test@@YI_NPBIH@Z",
+      "symbol_prefix": "?XMP_Small_Divisors_Test@@YI_NPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Div_Int@@YIGPAIPBIGH@Z",
+          "target": 5932352,
+          "addend": 0,
+          "resolved": 4294961294
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 7022,
+          "resolved": 8279202
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938320,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938400,
+      "method": "005a9ce0",
+      "body_bytes": 304,
+      "body_sha256": "afcd2664963782120433010d41ceed0ad9c78973bc37f3cea7e44c56219b351b",
+      "padding_bytes": 0,
+      "full_extent_bytes": 304,
+      "full_extent_sha256": "afcd2664963782120433010d41ceed0ad9c78973bc37f3cea7e44c56219b351b",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Fermat_Test@@YI_NPBIIH@Z",
+      "symbol_prefix": "?XMP_Fermat_Test@@YI_NPBIIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 118,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        },
+        {
+          "offset": 185,
+          "kind": 20,
+          "symbol": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+          "target": 5937248,
+          "addend": 0,
+          "resolved": 4294965955
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5938704,
+      "method": "005a9e10",
+      "body_bytes": 794,
+      "body_sha256": "b5c41ee0eec46aae6f5236322ccd306e0d8a0014a871e4c81b50661392b77c27",
+      "padding_bytes": 6,
+      "full_extent_bytes": 800,
+      "full_extent_sha256": "74201196c91bf1ec8ca721f343520796c8b43dcaff7fab53a5aae036939305ac",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Rabin_Miller_Test@@YI_NAAVStraw@@PBIHH@Z",
+      "symbol_prefix": "?XMP_Rabin_Miller_Test@@YI_NAAVStraw@@PBIHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 204,
+          "kind": 20,
+          "symbol": "?XMP_Shift_Right_Bits@@YIXPAIHH@Z",
+          "target": 5929408,
+          "addend": 0,
+          "resolved": 4294957792
+        },
+        {
+          "offset": 389,
+          "kind": 20,
+          "symbol": "?XMP_Count_Bits@@YIIPBIH@Z",
+          "target": 5930176,
+          "addend": 0,
+          "resolved": 4294958375
+        },
+        {
+          "offset": 409,
+          "kind": 20,
+          "symbol": "?XMP_Randomize@@YIXPAIAAVStraw@@HH@Z",
+          "target": 5939504,
+          "addend": 0,
+          "resolved": 387
+        },
+        {
+          "offset": 429,
+          "kind": 20,
+          "symbol": "?XMP_Compare@@YIHPBI0H@Z",
+          "target": 5930304,
+          "addend": 0,
+          "resolved": 4294958463
+        },
+        {
+          "offset": 463,
+          "kind": 20,
+          "symbol": "?XMP_Add@@YI_NPAIPBI1_NH@Z",
+          "target": 5930384,
+          "addend": 0,
+          "resolved": 4294958509
+        },
+        {
+          "offset": 493,
+          "kind": 20,
+          "symbol": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+          "target": 5937248,
+          "addend": 0,
+          "resolved": 4294965343
+        },
+        {
+          "offset": 635,
+          "kind": 20,
+          "symbol": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+          "target": 5937248,
+          "addend": 0,
+          "resolved": 4294965201
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5938704,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5939504,
+      "method": "005aa130",
+      "body_bytes": 103,
+      "body_sha256": "7355e96db0d432d35b10e3f2a80aac8e0e992447f15593b05b652ab4f327262e",
+      "padding_bytes": 9,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "20992752823e6f79d480b38904272ae96d115242b709e39c8bf19e4614274283",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Randomize@@YIXPAIAAVStraw@@HH@Z",
+      "symbol_prefix": "?XMP_Randomize@@YIXPAIAAVStraw@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5939504,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5939616,
+      "method": "005aa1a0",
+      "body_bytes": 471,
+      "body_sha256": "49c6b48fd744eceafc61f7ffdab2872a7f437e939e6a04c6b3b9427802c7d094",
+      "padding_bytes": 9,
+      "full_extent_bytes": 480,
+      "full_extent_sha256": "e6d8a684e2b0baa3c0f28c7a695a03fc37148bca5e599aca0c29d8dd40771e68",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Randomize@@YIXPAIAAVStraw@@PBI2H@Z",
+      "symbol_prefix": "?XMP_Randomize@@YIXPAIAAVStraw@@PBI2H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5939616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5940096,
+      "method": "005aa380",
+      "body_bytes": 427,
+      "body_sha256": "c63000850dc5eab75585b9e3e275b718e45d4c5e57e20f99a7f806723a5a8f13",
+      "padding_bytes": 5,
+      "full_extent_bytes": 432,
+      "full_extent_sha256": "7bc2545667b5d687a0e57b299bef1b581f37c855d79e68749a549fbcfb12dd66",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?XMP_Is_Prime@@YI_NPBIH@Z",
+      "symbol_prefix": "?XMP_Is_Prime@@YI_NPBIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 71,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 7020,
+          "resolved": 8279200
+        },
+        {
+          "offset": 88,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        },
+        {
+          "offset": 156,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        },
+        {
+          "offset": 175,
+          "kind": 20,
+          "symbol": "?XMP_Unsigned_Div_Int@@YIGPAIPBIGH@Z",
+          "target": 5932352,
+          "addend": 0,
+          "resolved": 4294959373
+        },
+        {
+          "offset": 193,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 7022,
+          "resolved": 8279202
+        },
+        {
+          "offset": 265,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 0,
+          "resolved": 8272180
+        },
+        {
+          "offset": 339,
+          "kind": 20,
+          "symbol": "?xmp_exponent_mod@@YIHPAIPBI11H@Z",
+          "target": 5937248,
+          "addend": 0,
+          "resolved": 4294964105
+        },
+        {
+          "offset": 404,
+          "kind": 6,
+          "symbol": "?primeTable@@3PAGA",
+          "target": 8272180,
+          "addend": 4,
+          "resolved": 8272184
+        }
+      ],
+      "source_sha256": "6f65fff82dfbf13ee9419e807041996c56d8f14b9f0df091d495e5560106572c",
+      "source": "src/mpmath.cpp",
+      "population": "rebuild-mpmath",
+      "source_order": 5940096,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "id": "rebuild-blit",
+  "population": {
+    "id": "rebuild-blit",
+    "inventory_sha256": "dfcbaa7cd2a23d9715b4c5f67c132a0881924f9e8ba74e97a74fbc8b711ecc79",
+    "gaps_sha256": "4b9dd7d97a121e1783d13a25ddba17449988926439eeae7259f11c429ebdc80c",
+    "historical_population_sha256": "11583c45ed733052e3c5689edaf727964d5582c0d6a26a293ef469346e2b066f",
+    "historical_acceptance_sha256": "9f739b6350dfd0a38e605bfd2368de4de8028700762e8a8e29b5fe29b7c28a5b"
+  },
+  "references": {
+    "_RECT_NONE": 8710760,
+    "??_7XSurface@@6B@": 7974796,
+    "??0Buffer@@QAE@PAXH@Z": 4424384,
+    "??_7BSurface@@6B@": 7974648,
+    "?Blit_From@XSurface@@UAE_NABV?$TRect@H@@ABVSurface@@0_N2@Z": 7819008,
+    "??1Buffer@@QAE@XZ": 4424720,
+    "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVBlitter@@HW4ZGradientType@@HH@Z": 4410176,
+    "?ZGradients@@3PAUZGradStruct@@A": 8184168,
+    "?Prep_For_Blit@XSurface@@SI_NAAVSurface@@ABV?$TRect@H@@AAV3@ABV2@12AA_NAAPAX5@Z": 7820208,
+    "?AlphaBuffer@@3PAVABuffer@@A": 8590772,
+    "?Get_Buffer_Offset@ABuffer@@QAEIVPoint2D@@@Z": 4264496,
+    "?DepthBuffer@@3PAVZBuffer@@A": 8625260,
+    "?Get_Buffer_Offset@ZBuffer@@QAEIVPoint2D@@@Z": 7824192,
+    "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV1@VPoint2D@@@Z": 4411584,
+    "?Blit_Clip@@YI_NAAV?$TRect@H@@ABV1@01@Z": 7819664,
+    "?Top_Left@?$TRect@H@@QBE?AV?$TPoint2D@H@@XZ": 4412768,
+    "??H?$TPoint2D@H@@QBE?BV0@ABV0@@Z": 4412736,
+    "_?_temp_buf@?1??RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV2@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV2@VPoint2D@@@Z@4PADA": 8710776,
+    "_$E3": 4409632,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "?Buffer_Size@@YIHABVSurface@@HH@Z": 4409664,
+    "?To_Buffer@@YI_NABVSurface@@ABV?$TRect@H@@AAVBuffer@@@Z": 4409696,
+    "??_GBSurface@@UAEPAXI@Z": 4264912,
+    "??_R0?AVBSurface@@@8": 8184544,
+    "?Get_Pixel_Clip@XSurface@@UBEHABVPoint2D@@ABV?$TRect@H@@@Z": 7815808,
+    "?Put_Pixel_Clip@XSurface@@UAE_NABVPoint2D@@HABV?$TRect@H@@@Z": 7815936,
+    "__purecall": 4950368,
+    "?Draw_Rect@XSurface@@UAE_NABV?$TRect@H@@H@Z": 7815424,
+    "?Draw_Rect@XSurface@@UAE_NABV?$TRect@H@@0H@Z": 7815472,
+    "?Draw_Masked_Line@XSurface@@UAE_NABVPoint2D@@0I_N@Z": 7814832,
+    "?Draw_Masked_Dashed_Line@XSurface@@UAEHABVPoint2D@@0IQA_NH_N@Z": 7814816,
+    "?Draw_Dashed_Line@XSurface@@UAEHABVPoint2D@@0IQA_NH@Z": 7814192,
+    "?Plot_Line@XSurface@@UAE_NABV?$TRect@H@@AAVPoint2D@@1P6IXABV3@@Z@Z": 7814912,
+    "?Draw_RGB_Multiplying_Line@XSurface@@UAE_NABV?$TRect@H@@ABVPoint2D@@1ABVRGBClass@@MHH@Z": 7814896,
+    "?Draw_Depth_Antialiased_Line@XSurface@@UAE_NABV?$TRect@H@@ABVPoint2D@@1AAVRGBClass@@HH_N333M@Z": 7814880,
+    "?Draw_Depth_Glow_Line@XSurface@@UAE_NABV?$TRect@H@@ABVPoint2D@@1HHH_N@Z": 7814864,
+    "?Draw_Depth_Shaded_Line@XSurface@@UAE_NABV?$TRect@H@@ABVPoint2D@@1IHH_N@Z": 7814848,
+    "?Draw_Line@XSurface@@UAE_NABVPoint2D@@0H@Z": 7813456,
+    "?Draw_Line@XSurface@@UAE_NABV?$TRect@H@@ABVPoint2D@@1H@Z": 7813504,
+    "?Get_Pixel@XSurface@@UBEHABVPoint2D@@@Z": 7815632,
+    "?Put_Pixel@XSurface@@UAE_NABVPoint2D@@H@Z": 7815712,
+    "?Draw_Ellipse@XSurface@@UAE_NVPoint2D@@HHV?$TRect@H@@H@Z": 7816896,
+    "?Fill_Rect_Trans@XSurface@@UAE_NABV?$TRect@H@@ABVRGBClass@@I@Z": 7816880,
+    "?Fill@XSurface@@UAE_NH@Z": 7818784,
+    "?Fill_Rect@XSurface@@UAE_NABV?$TRect@H@@H@Z": 7816080,
+    "?Fill_Rect@XSurface@@UAE_NABV?$TRect@H@@0H@Z": 7816128,
+    "?Blit_From@XSurface@@UAE_NABV?$TRect@H@@0ABVSurface@@00_N2@Z": 7819360,
+    "?Blit_From@XSurface@@UAE_NABVSurface@@_N1@Z": 7818848,
+    "??_GXSurface@@UAEPAXI@Z": 4264736,
+    "??_R0?AVSurface@@@8": 8184496,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVXSurface@@@8": 8184520,
+    "?Can_Lock@Surface@@UBE_NHH@Z": 4264560,
+    "?entry_64@Surface@@UBE_NVPoint2D@@@Z": 4264576,
+    "?Get_Rect@Surface@@UBE?AV?$TRect@H@@XZ": 4264592,
+    "?Get_Width@Surface@@UBEHXZ": 4264640,
+    "?Get_Height@Surface@@UBEHXZ": 4264656,
+    "?Lock@XSurface@@UBEPAXVPoint2D@@@Z": 4264672,
+    "?Unlock@XSurface@@UBE_NXZ": 4264688,
+    "?Is_Locked@XSurface@@UBE_NXZ": 4264704,
+    "?Is_Direct_Draw@XSurface@@UBE_NXZ": 4264720,
+    "??_GSurface@@UAEPAXI@Z": 4264784,
+    "??3@YAXPAX@Z": 7871803,
+    "??_7Surface@@6B@": 7974944,
+    "?Is_Direct_Draw@Surface@@UBE_NXZ": 4264768,
+    "?Lock@BSurface@@UBEPAXVPoint2D@@@Z": 4264816,
+    "?Bytes_Per_Pixel@BSurface@@UBEHXZ": 4264880,
+    "?Stride@BSurface@@UBEHXZ": 4264896,
+    "?From_Buffer@@YI_NAAVSurface@@ABV?$TRect@H@@ABVBuffer@@@Z": 4409888,
+    "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVBlitter@@HW4ZGradientType@@HH@Z": 4410080,
+    "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVRLEBlitter@@HW4ZGradientType@@HH@Z": 4411488
+  },
+  "regions": [
+    {
+      "entry": 4409632,
+      "method": "434920",
+      "body_bytes": 23,
+      "body_sha256": "765257cac0ad7355c5c31861f7d52358061db7dce7e3d09c1e7f44afe42685ca",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "417ae79c55418be0eec349aadcd95048a4d1bd05bcff184a6b907923f6232f51",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E3",
+      "symbol_prefix": "_$E3",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8710760,
+          "addend": 0,
+          "resolved": 8710760
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8710760,
+          "addend": 4,
+          "resolved": 8710764
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8710760,
+          "addend": 8,
+          "resolved": 8710768
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8710760,
+          "addend": 12,
+          "resolved": 8710772
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4409632,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-106"
+    },
+    {
+      "entry": 4409664,
+      "method": "00434940",
+      "body_bytes": 20,
+      "body_sha256": "c93b3dc18a7034ad9a7d9246481dc973853633baf8ed78816816b5631c1635a9",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c5b57edffc2c7c421c167ee0b4842d21378387570e1f80224f212003013d6336",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Buffer_Size@@YIHABVSurface@@HH@Z",
+      "symbol_prefix": "?Buffer_Size@@YIHABVSurface@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4409664,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4409696,
+      "method": "00434960",
+      "body_bytes": 178,
+      "body_sha256": "0ea46fe9c20de474b40d2d6ea587c5785112f9494b04ddfb9185ce9023b7329f",
+      "padding_bytes": 14,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "7771dea898aa407025b6a5be2b5192b4102c7432c0912bc0c1857cf27a589a64",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?To_Buffer@@YI_NABVSurface@@ABV?$TRect@H@@AAVBuffer@@@Z",
+      "symbol_prefix": "?To_Buffer@@YI_NABVSurface@@ABV?$TRect@H@@AAVBuffer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "??_7XSurface@@6B@",
+          "target": 7974796,
+          "addend": 0,
+          "resolved": 7974796
+        },
+        {
+          "offset": 94,
+          "kind": 20,
+          "symbol": "??0Buffer@@QAE@PAXH@Z",
+          "target": 4424384,
+          "addend": 0,
+          "resolved": 14590
+        },
+        {
+          "offset": 127,
+          "kind": 6,
+          "symbol": "??_7BSurface@@6B@",
+          "target": 7974648,
+          "addend": 0,
+          "resolved": 7974648
+        },
+        {
+          "offset": 152,
+          "kind": 20,
+          "symbol": "?Blit_From@XSurface@@UAE_NABV?$TRect@H@@ABVSurface@@0_N2@Z",
+          "target": 7819008,
+          "addend": 0,
+          "resolved": 3409156
+        },
+        {
+          "offset": 163,
+          "kind": 20,
+          "symbol": "??1Buffer@@QAE@XZ",
+          "target": 4424720,
+          "addend": 0,
+          "resolved": 14857
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4409696,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4409888,
+      "method": "00434a20",
+      "body_bytes": 180,
+      "body_sha256": "9e127ec1b2cce1d6af4575a8b9770792959a4579831f0a4f8530cfc840d9ae78",
+      "padding_bytes": 12,
+      "full_extent_bytes": 192,
+      "full_extent_sha256": "595d9bc1328916d1ad8b5bbe23b8b8360555cbb84051541316f1c42a72e83a4c",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?From_Buffer@@YI_NAAVSurface@@ABV?$TRect@H@@ABVBuffer@@@Z",
+      "symbol_prefix": "?From_Buffer@@YI_NAAVSurface@@ABV?$TRect@H@@ABVBuffer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "??_7XSurface@@6B@",
+          "target": 7974796,
+          "addend": 0,
+          "resolved": 7974796
+        },
+        {
+          "offset": 94,
+          "kind": 20,
+          "symbol": "??0Buffer@@QAE@PAXH@Z",
+          "target": 4424384,
+          "addend": 0,
+          "resolved": 14398
+        },
+        {
+          "offset": 135,
+          "kind": 6,
+          "symbol": "??_7BSurface@@6B@",
+          "target": 7974648,
+          "addend": 0,
+          "resolved": 7974648
+        },
+        {
+          "offset": 165,
+          "kind": 20,
+          "symbol": "??1Buffer@@QAE@XZ",
+          "target": 4424720,
+          "addend": 0,
+          "resolved": 14663
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4409888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4410080,
+      "method": "00434ae0",
+      "body_bytes": 89,
+      "body_sha256": "01f4520d0377f0174fd4af2edf8f482348369f7aebf1245f337c930288eed455",
+      "padding_bytes": 7,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "51372d3b95905a5425f4201adbca1a2384e1a502cc0cfce84aa47d849d05ed69",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVBlitter@@HW4ZGradientType@@HH@Z",
+      "symbol_prefix": "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVBlitter@@HW4ZGradientType@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVBlitter@@HW4ZGradientType@@HH@Z",
+          "target": 4410176,
+          "addend": 0,
+          "resolved": 16
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4410080,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4410176,
+      "method": "00434b40",
+      "body_bytes": 1303,
+      "body_sha256": "fac7f2274ac68b537b0ccee019f0d8bb7fdea5f3cc2316c61b92180af24d0b48",
+      "padding_bytes": 9,
+      "full_extent_bytes": 1312,
+      "full_extent_sha256": "ab66fa75d104700e933ed441c7c4126123378dbd5b6a48407e533fb73a0055f6",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVBlitter@@HW4ZGradientType@@HH@Z",
+      "symbol_prefix": "?Bit_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVBlitter@@HW4ZGradientType@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 128,
+          "kind": 6,
+          "symbol": "?ZGradients@@3PAUZGradStruct@@A",
+          "target": 8184168,
+          "addend": 0,
+          "resolved": 8184168
+        },
+        {
+          "offset": 174,
+          "kind": 20,
+          "symbol": "?Prep_For_Blit@XSurface@@SI_NAAVSurface@@ABV?$TRect@H@@AAV3@ABV2@12AA_NAAPAX5@Z",
+          "target": 7820208,
+          "addend": 0,
+          "resolved": 3409854
+        },
+        {
+          "offset": 194,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 231,
+          "kind": 20,
+          "symbol": "?Get_Buffer_Offset@ABuffer@@QAEIVPoint2D@@@Z",
+          "target": 4264496,
+          "addend": 0,
+          "resolved": 4294821381
+        },
+        {
+          "offset": 245,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 286,
+          "kind": 20,
+          "symbol": "?Get_Buffer_Offset@ZBuffer@@QAEIVPoint2D@@@Z",
+          "target": 7824192,
+          "addend": 0,
+          "resolved": 3413726
+        },
+        {
+          "offset": 326,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 374,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 636,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 657,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 769,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 827,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 862,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 985,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 1035,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 1056,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 1165,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 1219,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 1240,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4410176,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4411488,
+      "method": "00435060",
+      "body_bytes": 96,
+      "body_sha256": "a2d785bf4fc369a67f6db55c3f03e04c8bd7d64064c5d0dac187ff48365b7472",
+      "padding_bytes": 0,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "a2d785bf4fc369a67f6db55c3f03e04c8bd7d64064c5d0dac187ff48365b7472",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVRLEBlitter@@HW4ZGradientType@@HH@Z",
+      "symbol_prefix": "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@ABV1@1ABVRLEBlitter@@HW4ZGradientType@@HH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 83,
+          "kind": 20,
+          "symbol": "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV1@VPoint2D@@@Z",
+          "target": 4411584,
+          "addend": 0,
+          "resolved": 9
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4411488,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4411584,
+      "method": "004350c0",
+      "body_bytes": 1137,
+      "body_sha256": "80c7cce9f88c6d8a668a59932ff9546ab5d8c79e13046aca9ca743c7ea63f104",
+      "padding_bytes": 15,
+      "full_extent_bytes": 1152,
+      "full_extent_sha256": "b617af55b52215841d94f1b419d1ce177607cd70aa5ecc2c93aeec3dce86e124",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV1@VPoint2D@@@Z",
+      "symbol_prefix": "?RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV1@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV1@VPoint2D@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 146,
+          "kind": 6,
+          "symbol": "?ZGradients@@3PAUZGradStruct@@A",
+          "target": 8184168,
+          "addend": 0,
+          "resolved": 8184168
+        },
+        {
+          "offset": 162,
+          "kind": 20,
+          "symbol": "?Blit_Clip@@YI_NAAV?$TRect@H@@ABV1@01@Z",
+          "target": 7819664,
+          "addend": 0,
+          "resolved": 3407914
+        },
+        {
+          "offset": 218,
+          "kind": 20,
+          "symbol": "?Top_Left@?$TRect@H@@QBE?AV?$TPoint2D@H@@XZ",
+          "target": 4412768,
+          "addend": 0,
+          "resolved": 962
+        },
+        {
+          "offset": 236,
+          "kind": 20,
+          "symbol": "?Top_Left@?$TRect@H@@QBE?AV?$TPoint2D@H@@XZ",
+          "target": 4412768,
+          "addend": 0,
+          "resolved": 944
+        },
+        {
+          "offset": 243,
+          "kind": 20,
+          "symbol": "??H?$TPoint2D@H@@QBE?BV0@ABV0@@Z",
+          "target": 4412736,
+          "addend": 0,
+          "resolved": 905
+        },
+        {
+          "offset": 296,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 341,
+          "kind": 20,
+          "symbol": "?Get_Buffer_Offset@ZBuffer@@QAEIVPoint2D@@@Z",
+          "target": 7824192,
+          "addend": 0,
+          "resolved": 3412263
+        },
+        {
+          "offset": 347,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 673,
+          "kind": 6,
+          "symbol": "_?_temp_buf@?1??RLE_Blit@@YI_NAAVSurface@@ABV?$TRect@H@@1ABV2@11ABVRLEBlitter@@HW4ZGradientType@@HHPAV2@VPoint2D@@@Z@4PADA",
+          "target": 8710776,
+          "addend": 0,
+          "resolved": 8710776
+        },
+        {
+          "offset": 686,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 726,
+          "kind": 20,
+          "symbol": "?Get_Buffer_Offset@ABuffer@@QAEIVPoint2D@@@Z",
+          "target": 4264496,
+          "addend": 0,
+          "resolved": 4294819478
+        },
+        {
+          "offset": 732,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        },
+        {
+          "offset": 946,
+          "kind": 6,
+          "symbol": "?DepthBuffer@@3PAVZBuffer@@A",
+          "target": 8625260,
+          "addend": 0,
+          "resolved": 8625260
+        },
+        {
+          "offset": 1064,
+          "kind": 6,
+          "symbol": "?AlphaBuffer@@3PAVABuffer@@A",
+          "target": 8590772,
+          "addend": 0,
+          "resolved": 8590772
+        }
+      ],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4411584,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4412736,
+      "method": "00435540",
+      "body_bytes": 32,
+      "body_sha256": "9793d0b2d631283f5bb1839fc73da1deeb3ede4db11a513954bdc696e1cdd184",
+      "padding_bytes": 0,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9793d0b2d631283f5bb1839fc73da1deeb3ede4db11a513954bdc696e1cdd184",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??H?$TPoint2D@H@@QBE?BV0@ABV0@@Z",
+      "symbol_prefix": "??H?$TPoint2D@H@@QBE?BV0@ABV0@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4412736,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4412768,
+      "method": "00435560",
+      "body_bytes": 17,
+      "body_sha256": "b4326166af5f8f0cc4145b106630a42d8214a2c69a47689bfba660a943fb294a",
+      "padding_bytes": 15,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8e1077b933fede0b7ddb15675ceabd62f8781398de7b3a8ff7d3ece34cf50742",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Top_Left@?$TRect@H@@QBE?AV?$TPoint2D@H@@XZ",
+      "symbol_prefix": "?Top_Left@?$TRect@H@@QBE?AV?$TPoint2D@H@@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "14b07930a444b9299b7bd93cc36a475fb935a80bf003ce465d1ce749f2e37dc4",
+      "source": "src/blit.cpp",
+      "population": "rebuild-blit",
+      "source_order": 4412768,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "release": "RA2 1.006 Steam unsigned layout",
+  "reference_signed_sha256": "a48035e0e5532280836928cc821e45f31a648e0d644dc810d8067c45eefa9440",
+  "functions": [
+    {
+      "symbol": "CDFileClass::Set_Name",
+      "rva": 459088,
+      "length": 244,
+      "compiled_sha256": "2e217d0f4eac65356f9b05a9b0276761c68e4f6b21c52c38ff9f35d398274301",
+      "steam_sha256": "336fc31cf0564f15e80d6d388bd23cce3c05c88f422595ceb13aa6bfaefa99e3",
+      "edits": [
+        {
+          "rva": 459159,
+          "length": 1,
+          "compiled": "74",
+          "steam": "eb"
+        }
+      ],
+      "description": "The digital release takes the distribution path in the CD file-name handler.",
+      "evidence": "Complete pre-distribution linked body and corresponding signed 1.006 retail body, compared at the same RVA. SHA-256 values cover the entire function extent."
+    },
+    {
+      "symbol": "CopyProtection::CheckProtectedData",
+      "rva": 596496,
+      "length": 233,
+      "compiled_sha256": "d4350f7baead79f6ad40874edcaf095a5736163e09d644125bcc920d738d69c7",
+      "steam_sha256": "9fb883f33c13c5ec77b0bf577c3372e95d45fc4bb92c4dd99e1ec8ce7671fff1",
+      "edits": [
+        {
+          "rva": 596536,
+          "length": 2,
+          "compiled": "752b",
+          "steam": "9090"
+        },
+        {
+          "rva": 596540,
+          "length": 1,
+          "compiled": "74",
+          "steam": "eb"
+        }
+      ],
+      "description": "The digital release changes conditional paths in the protected-data check.",
+      "evidence": "Complete pre-distribution linked body and corresponding signed 1.006 retail body, compared at the same RVA. SHA-256 values cover the entire function extent."
+    },
+    {
+      "symbol": "DiskSwap::Get_Disk_ID",
+      "rva": 623584,
+      "length": 473,
+      "compiled_sha256": "de9e70a68fa873df365446d02a6138c0c0ff8de78c7dabe9cfe8a62ecc877a21",
+      "steam_sha256": "ee1c87cf2e70457e15b1f18ea0b5470672f82e4a19eb4d8064b372bef5888d9f",
+      "edits": [
+        {
+          "rva": 623584,
+          "length": 18,
+          "compiled": "81ec48010000535556578bf98bf28d4c2418",
+          "steam": "83ff017506b801000000c3b800000000c390"
+        }
+      ],
+      "description": "The distribution path returns early. The observed result depends on the incoming register state; an unconditional return of one would produce different bytes.",
+      "evidence": "Complete pre-distribution linked body and corresponding signed 1.006 retail body, compared at the same RVA. SHA-256 values cover the entire function extent."
+    }
+  ]
+}

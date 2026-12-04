@@ -1,0 +1,126 @@
+{
+  "id": "rebuild-mssfx",
+  "population": {
+    "id": "rebuild-mssfx",
+    "inventory_sha256": "f6150dab555d7f27ae4e8c333f10271885f5fc28062053b092e96b863174e243",
+    "gaps_sha256": "aa711cc35b13d2ea6f58112850d12f825aa9a4739ed90c1b25475c240129fbd6",
+    "historical_population_sha256": "21e13e43f7324e90db02f1fa7718be41a9fb21987acda42b87b0092f6c554337",
+    "historical_acceptance_sha256": "6a8874f1aedd2d41d2b50f2e60b910c2ceed5e61aeab65767c02126de9c1818e"
+  },
+  "references": {
+    "?AudioDeviceAvailable@@YIHXZ": 4222768,
+    "_strdup": 7919638,
+    "_free": 7874024,
+    "??0MSSfx@@QAE@PBD0@Z": 5990832,
+    "??1MSSfx@@QAE@XZ": 5990880,
+    "?Play@MSSfx@@QAEXH@Z": 5990896
+  },
+  "regions": [
+    {
+      "entry": 5990832,
+      "method": "005b69b0",
+      "body_bytes": 43,
+      "body_sha256": "28afa7fdb778b4a51134ff519e4b118f2c0b2c9eb95ff889b6fe2d2f54bd706c",
+      "padding_bytes": 5,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "67581e63fc5f14261ab2c482643115c53db9d3f0fc35fdbe2d0d6b06068ea84c",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0MSSfx@@QAE@PBD0@Z",
+      "symbol_prefix": "??0MSSfx@@QAE@PBD0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 20,
+          "symbol": "?AudioDeviceAvailable@@YIHXZ",
+          "target": 4222768,
+          "addend": 0,
+          "resolved": 4293199214
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "_strdup",
+          "target": 7919638,
+          "addend": 0,
+          "resolved": 1928774
+        }
+      ],
+      "source_sha256": "349ea508061c81ba7fde9b5f6338bba84d963fcd31b657ff12fe576ac7db17b1",
+      "source": "src/mssfx.cpp",
+      "population": "rebuild-mssfx",
+      "source_order": 5990832,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5990880,
+      "method": "005b69e0",
+      "body_bytes": 14,
+      "body_sha256": "495b9b5422f81fff16204a3d89ad119ee948dfedf49cb7cb2542646ca54cafe9",
+      "padding_bytes": 2,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "d9372dfaf81662d01ca4923907adbaf6495cff7cadabdfb0f0c012c6dc79d709",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1MSSfx@@QAE@XZ",
+      "symbol_prefix": "??1MSSfx@@QAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 20,
+          "symbol": "_free",
+          "target": 7874024,
+          "addend": 0,
+          "resolved": 1883132
+        }
+      ],
+      "source_sha256": "349ea508061c81ba7fde9b5f6338bba84d963fcd31b657ff12fe576ac7db17b1",
+      "source": "src/mssfx.cpp",
+      "population": "rebuild-mssfx",
+      "source_order": 5990880,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-106"
+    },
+    {
+      "entry": 5990896,
+      "method": "005b69f0",
+      "body_bytes": 3,
+      "body_sha256": "e598d0c3ba86d917b177d7adde0556aa99bc355543c57aee0a3e50b684dd7e99",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c4e48398aa494fd8abf1c3e8e6cc058bcdca3836fdfe6744b7d353c518e1c019",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Play@MSSfx@@QAEXH@Z",
+      "symbol_prefix": "?Play@MSSfx@@QAEXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "349ea508061c81ba7fde9b5f6338bba84d963fcd31b657ff12fe576ac7db17b1",
+      "source": "src/mssfx.cpp",
+      "population": "rebuild-mssfx",
+      "source_order": 5990896,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    }
+  ]
+}

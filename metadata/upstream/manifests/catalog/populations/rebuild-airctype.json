@@ -1,0 +1,2574 @@
+{
+  "id": "rebuild-airctype",
+  "population": {
+    "id": "rebuild-airctype",
+    "inventory_sha256": "e57061db39fdf3ff62757f47efef43d1269e5633cf3f92421266ea1be1aa941f",
+    "gaps_sha256": "70fc2ae6328505a45f7031ef04c70d5a722dd707fff85a35784f2f9ecb8a809a",
+    "historical_population_sha256": "2515c7a48350693fa09c54ea40ee868252551d0abe94e7bf846b974796714a6a",
+    "historical_acceptance_sha256": "17c2b9fcc425afc7c3f9c62652f022fd9311c7e2b776153d71fd58abb3f9f537"
+  },
+  "references": {
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 8635640,
+    "_ISO_TILE_SIZE": 7976504,
+    "_LEPTONS_PER_PIXEL": 8635720,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 8635704,
+    "_ONE_RAD": 7976512,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 8635696,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 8635648,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 8635608,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 8635728,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 8635656,
+    "_CELL_DIAG_SLOPE_ANGLE": 8635680,
+    "_BRIDGE_LEPTON_HEIGHT": 8635712,
+    "_CELL_NONE": 8635632,
+    "_COORD_NONE": 8635664,
+    "_RECT_NONE": 8635616,
+    "??0TechnoTypeClass@@QAE@PBDW4SpeedType@@@Z": 7183168,
+    "??_7AircraftTypeClass@@6BIPersistStream@@@": 7976568,
+    "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@": 7976540,
+    "??_7AircraftTypeClass@@6BINoticeSink@@@": 7976532,
+    "??_7AircraftTypeClass@@6BINoticeSource@@@": 7976524,
+    "?Create_ID@AbstractClass@@UAGXXZ": 4259792,
+    "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A": 10736248,
+    "??0TechnoTypeClass@@QAE@ABVNoInitClass@@@Z": 7186144,
+    "?Detach_This_From_All@@YIXPBVAbstractClass@@_N@Z": 7261072,
+    "??1TechnoTypeClass@@UAE@XZ": 7186768,
+    "_stricmp": 7872288,
+    "??_C@_0L@LPEL@LROTOR?4SHP?$AA@": 8186420,
+    "?Retrieve@MixFileClass@@SIPBXPBD@Z": 5854912,
+    "??_C@_0L@BNPA@RROTOR?4SHP?$AA@": 8186408,
+    "?LRotorData@AircraftTypeClass@@2PBXB": 8635732,
+    "?RRotorData@AircraftTypeClass@@2PBXB": 8635736,
+    "??2@YAPAXI@Z": 7872535,
+    "??0AircraftClass@@QAE@PBVAircraftTypeClass@@PAVHouseClass@@@Z": 4274752,
+    "_?$S70@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4EA": 8635676,
+    "_$E71": 4308864,
+    "_?_list@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4QBV3@B": 8635688,
+    "_atexit": 7874954,
+    "?Read_INI@TechnoTypeClass@@UAE_NABVCCINIClass@@@Z": 7188320,
+    "??_C@_08GNKA@Landable?$AA@": 8186508,
+    "?Get_Bool@INIClass@@QBE_NPBD0_N@Z": 5305360,
+    "??_C@_0N@JACB@AirportBound?$AA@": 8186492,
+    "??_C@_07IJCM@Fighter?$AA@": 8186484,
+    "??_C@_08MALB@Carryall?$AA@": 8186472,
+    "??_C@_06DLIC@Rotors?$AA@": 8186464,
+    "?ArtINI@@3VCCINIClass@@A": 8624112,
+    "??_C@_0M@NOPE@CustomRotor?$AA@": 8186452,
+    "??_C@_00A@?$AA@": 8635740,
+    "??_C@_07CAOM@Trailer?$AA@": 8186444,
+    "?Get_String@INIClass@@QBEHPBD00PADH@Z": 5302688,
+    "?Find_Or_Make@AnimTypeClass@@SIPAV1@PBD@Z": 4351136,
+    "??_C@_0L@GPCJ@SpawnDelay?$AA@": 8186432,
+    "?Get_Int@INIClass@@QBEHPBD0H@Z": 5298160,
+    "?Compute_CRC@TechnoTypeClass@@UBEXAAVCRCEngine@@@Z": 7204816,
+    "??RCRCEngine@@QAEX_N@Z": 4800128,
+    "??RCRCEngine@@QAEXH@Z": 4800304,
+    "?Load@TechnoTypeClass@@UAGJPAUIStream@@@Z": 7201376,
+    "?Swizzler@@3VSwizzleManagerClass@@A": 11262056,
+    "?Swizzle@SwizzleManagerClass@@UAGJPAPAX@Z": 6945568,
+    "?Fetch_Voxel_Image@ObjectTypeClass@@QAEXXZ": 6121264,
+    "?Fetch_Normal_Image@ObjectTypeClass@@QAEXXZ": 6125104,
+    "?Save@TechnoTypeClass@@UAGJPAUIStream@@H@Z": 7203856,
+    "_CLSID_AircraftTypeClass": 8002336,
+    "??_C@_06CPHF@?$DMnone?$DO?$AA@": 8183500,
+    "??_C@_04KIKH@none?$AA@": 8184044,
+    "??0AircraftTypeClass@@QAE@PBD@Z": 4308112,
+    "??3@YAXPAX@Z": 7871803,
+    "_$E2": 4307616,
+    "_$E5": 4307664,
+    "_$E8": 4307696,
+    "_$E11": 4307728,
+    "_$E14": 4307760,
+    "_$E17": 4307792,
+    "_$E20": 4307824,
+    "_$E23": 4307888,
+    "_$E26": 4307936,
+    "_$E29": 4307984,
+    "_$E32": 4308032,
+    "_$E35": 4308048,
+    "_$E38": 4308080,
+    "?Unknown_Virtual_0@AbstractClass@@UAEXH@Z": 4260656,
+    "?Unknown_Virtual_0@AbstractClass@@UAE_NHH@Z": 4260640,
+    "?Fetch_ID@AbstractClass@@UBGHXZ": 4259776,
+    "?What_Am_I@AbstractClass@@UBGHXZ": 4259760,
+    "?Flight_Level@TechnoTypeClass@@UBEHXZ": 7206400,
+    "?GetRefund@TechnoTypeClass@@UBEHPAVHouseClass@@_N@Z": 7187840,
+    "?Repair_Step@TechnoTypeClass@@UBEHXZ": 7188240,
+    "?Repair_Cost@TechnoTypeClass@@UBEHXZ": 7188160,
+    "?Raw_Cost@TechnoTypeClass@@UBEHXZ": 7187680,
+    "?Legal_Placement@TechnoTypeClass@@UBE_NABVCell@@PAVHouseClass@@@Z": 7200992,
+    "?Get_Cameo_Data@TechnoTypeClass@@UBEPBXXZ": 7188032,
+    "?Who_Can_Build_Me@ObjectTypeClass@@UBEPAVBuildingClass@@_N00PAVHouseClass@@@Z": 6119360,
+    "?Time_To_Build@TechnoTypeClass@@UBEHXZ": 7187728,
+    "?Cost_Of@TechnoTypeClass@@UBEHPAVHouseClass@@@Z": 7187760,
+    "?Pixel_Dimensions@ObjectTypeClass@@UBE?AV?$TPoint3D@H@@XZ": 6118672,
+    "?Max_Pips@TechnoTypeClass@@UBEHXZ": 7201312,
+    "?Get_Ownable@TechnoTypeClass@@UBEHXZ": 7187696,
+    "?Write_INI@AbstractTypeClass@@UBE_NAAVCCINIClass@@@Z": 4262160,
+    "?AI@AbstractClass@@UAEXXZ": 4260624,
+    "?As_Coord@AbstractClass@@UBE?AVCoord@@XZ": 4260576,
+    "?In_Air@AbstractClass@@UBE_NXZ": 4260560,
+    "?On_Ground@AbstractClass@@UBE_NXZ": 4260544,
+    "?Destination_Coord@AbstractClass@@UBE?AVCoord@@PAVTechnoClass@@@Z": 4260496,
+    "?Center_Coord@AbstractClass@@UBE?AVCoord@@XZ": 4260448,
+    "?Is_Inactive@AbstractClass@@UBE_NXZ": 4260320,
+    "?Owner_HouseClass@AbstractClass@@UBEPAVHouseClass@@XZ": 4260416,
+    "?Owner@AbstractClass@@UBE?AW4HousesType@@XZ": 4260400,
+    "?Detach@AbstractClass@@UAEXPBV1@_N@Z": 4260384,
+    "?Init@AbstractClass@@UAEXXZ": 4260368,
+    "??_GAircraftTypeClass@@UAEPAXI@Z": 4309824,
+    "?GetSizeMax@TechnoTypeClass@@UAGJPAT_ULARGE_INTEGER@@@Z": 7204576,
+    "?IsDirty@AbstractClass@@UAGJXZ": 4260336,
+    "?Release@AbstractClass@@UAGKXZ": 4260016,
+    "?AddRef@AbstractClass@@UAGKXZ": 4260000,
+    "?QueryInterface@AbstractClass@@UAGJABU_GUID@@PAPAX@Z": 4259840,
+    "??_R0?AVINoticeSource@@@8": 8184264,
+    "??_R0?AVINoticeSink@@@8": 8181272,
+    "??_R0?AUIRTTITypeInfo@@@8": 8184296,
+    "??_R0?AUIUnknown@@@8": 8181304,
+    "??_R0?AUIPersist@@@8": 8184328,
+    "??_R0?AUIPersistStream@@@8": 8184352,
+    "??_R0?AVAbstractClass@@@8": 8184384,
+    "??_R0?AVAbstractTypeClass@@@8": 8184416,
+    "??_R0?AVObjectTypeClass@@@8": 8186312,
+    "??_R0?AVTechnoTypeClass@@@8": 8186344,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVAircraftTypeClass@@@8": 8186376,
+    "?Init_Theater@AbstractTypeClass@@UAEXW4TheaterType@@@Z": 4262304,
+    "?Coord_Fixup@ObjectTypeClass@@UBE?BVCoord@@ABV2@@Z": 4309728,
+    "?Get_Image_Data@ObjectTypeClass@@UBEPBXXZ": 4309760,
+    "?Fetch_RTTI@AircraftTypeClass@@UBE?AW4RTTIType@@XZ": 4309776,
+    "?Fetch_Object_Size@AircraftTypeClass@@UBEHXZ": 4309792,
+    "?Fetch_Heap_ID@AircraftTypeClass@@UBEHXZ": 4309808,
+    "??0AircraftTypeClass@@QAE@ABVNoInitClass@@@Z": 4308400,
+    "??1AircraftTypeClass@@UAE@XZ": 4308448,
+    "?From_Name@AircraftTypeClass@@SI?AW4AircraftType@@PBD@Z": 4308576,
+    "?One_Time@AircraftTypeClass@@SIXXZ": 4308656,
+    "?Create_One_Of@AircraftTypeClass@@UBEPAVObjectClass@@PAVHouseClass@@@Z": 4308688,
+    "?CanUseWaypoint@AircraftTypeClass@@UBE_NXZ": 4308736,
+    "?CanAttackMove@AircraftTypeClass@@UBE_NXZ": 4308752,
+    "?Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z": 4308768,
+    "?Create_And_Place@AircraftTypeClass@@UBE_NABVCell@@PAVHouseClass@@@Z": 4308880,
+    "?Lepton_Dimensions@AircraftTypeClass@@UBE?AV?$TPoint3D@H@@XZ": 4308896,
+    "?Read_INI@AircraftTypeClass@@UAE_NABVCCINIClass@@@Z": 4308944,
+    "?Compute_CRC@AircraftTypeClass@@UBEXAAVCRCEngine@@@Z": 4309264,
+    "?Load@AircraftTypeClass@@UAGJPAUIStream@@@Z": 4309376,
+    "?Save@AircraftTypeClass@@UAGJPAUIStream@@H@Z": 4309488,
+    "?GetClassID@AircraftTypeClass@@UAGJPAU_GUID@@@Z": 4309520,
+    "?Find_Or_Make@AircraftTypeClass@@SIPAV1@PBD@Z": 4309584,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "?QueryInterface@AbstractClass@@W3AGJABU_GUID@@PAPAX@Z": 4260736,
+    "?AddRef@AbstractClass@@W3AGKXZ": 4260752,
+    "?Release@AbstractClass@@W3AGKXZ": 4260768
+  },
+  "regions": [
+    {
+      "entry": 4307616,
+      "method": "0041baa0",
+      "body_bytes": 40,
+      "body_sha256": "eddc1f7370ca649d765d0fe84c7a2b4ef00987e77e48cea6da01e609f91458c5",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "9702b9550a3d0bd126dcaae9579aa5cf4eb05004948ceec58c1a23a99d39f0b4",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 3565311
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 649554
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 8635640,
+          "addend": 0,
+          "resolved": 8635640
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307664,
+      "method": "0041bad0",
+      "body_bytes": 19,
+      "body_sha256": "77727afa60b669705339548bb60ef2d0c4bf9a91e5c7c8270a1455c9649bec1c",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c6f23f41c39327e39210eebf05a33d490616669491b165a941938fc6372c61af",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 8635640,
+          "addend": 0,
+          "resolved": 8635640
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 7976504,
+          "addend": 0,
+          "resolved": 7976504
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 8635720,
+          "addend": 0,
+          "resolved": 8635720
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307664,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307696,
+      "method": "0041baf0",
+      "body_bytes": 19,
+      "body_sha256": "b17a98dd593ee23c4b215839d02f226859e186b16802de3e7e562e8d19689d02",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "30146ff84ba58b24d16b3cef3975d658a66882dd312fe685b97c0cf666e93853",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 8635720,
+          "addend": 0,
+          "resolved": 8635720
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 8635704,
+          "addend": 0,
+          "resolved": 8635704
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307696,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307728,
+      "method": "0041bb10",
+      "body_bytes": 19,
+      "body_sha256": "5a8c03a7df535575cfa147915c07ea3319efc69664d6129a6a22d23d58c236a3",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "a87673a74ad6b6c3f0b782693fcf04495ee8c34cd979d8faee43c9fb114f475b",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 7976512,
+          "addend": 0,
+          "resolved": 7976512
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 8635696,
+          "addend": 0,
+          "resolved": 8635696
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307760,
+      "method": "0041bb30",
+      "body_bytes": 19,
+      "body_sha256": "4c81b39f3ae1a1eb9259a6782047e85e4fda0b8510dce79bf03ea4e578ff257a",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "505c0c08519fc54bb16b98ef1ed276a7c9b3b61f0aed98c4d34253d95aacb239",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 7976512,
+          "addend": 0,
+          "resolved": 7976512
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 8635648,
+          "addend": 0,
+          "resolved": 8635648
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307792,
+      "method": "0041bb50",
+      "body_bytes": 19,
+      "body_sha256": "aa733c3aba17ce96c92fb9fd5e074d7995993be8ac7f6f8ca6090c5a81b051a0",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "a23e7b199de69226652db9476d3cae515f345dee2a88fc319ac93abfd4d13c58",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 7976512,
+          "addend": 0,
+          "resolved": 7976512
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 8635608,
+          "addend": 0,
+          "resolved": 8635608
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307792,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307824,
+      "method": "0041bb70",
+      "body_bytes": 49,
+      "body_sha256": "8455ad06b39486533821997c1d8ea5aea802088c5d0ec8374e741b9de864ac9b",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "e271e25129814e332943b13661094876e2d1afd949898af2f9fe9d05bb6aa982",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 8635608,
+          "addend": 0,
+          "resolved": 8635608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 8635648,
+          "addend": 0,
+          "resolved": 8635648
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 649625
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 8635640,
+          "addend": 0,
+          "resolved": 8635640
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 3552629
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 8635728,
+          "addend": 0,
+          "resolved": 8635728
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307824,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307888,
+      "method": "0041bbb0",
+      "body_bytes": 33,
+      "body_sha256": "f21817b6ad5436db116492a0b6cf69b7ac3d4d590640c2607b1ed324b46bcd90",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "f195131fb5367811e66f4caf8720054cb0045567efe832c2389cc0a5356a4db1",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 8635728,
+          "addend": 0,
+          "resolved": 8635728
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 649705
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 8635656,
+          "addend": 0,
+          "resolved": 8635656
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307936,
+      "method": "0041bbe0",
+      "body_bytes": 44,
+      "body_sha256": "904758a1d837fc3c3c3c297d56b015284dcde692d53ef494689e0027e5bee469",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "15aedde4276d78af03eb9d55264a7e0376e40d9ead2549e9397e9c00ffa4a7f2",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 8635728,
+          "addend": 0,
+          "resolved": 8635728
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 8635640,
+          "addend": 0,
+          "resolved": 8635640
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 649646
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 8635680,
+          "addend": 0,
+          "resolved": 8635680
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307936,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4307984,
+      "method": "0041bc10",
+      "body_bytes": 39,
+      "body_sha256": "30c35a060244b419bb9c9bcbf69d85256e1a051551a238511825cf74e53e41ae",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "f9a95d02e61d88c896d17cfd9aece9921be8c1a78d5ef3aa8ad797c17777572e",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 8635728,
+          "addend": 0,
+          "resolved": 8635728
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 3552480
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 8635712,
+          "addend": 0,
+          "resolved": 8635712
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4307984,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308032,
+      "method": "0041bc40",
+      "body_bytes": 15,
+      "body_sha256": "2437d5e97f4f1e17a193c6f89b4c9beb01450b0de42f1550d5d9317e3c99beaf",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "1a70b1086775c558c22cf3fc96f72024cce257c02af14fc70e68775ba704a29e",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 8635632,
+          "addend": 0,
+          "resolved": 8635632
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 8635632,
+          "addend": 2,
+          "resolved": 8635634
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308032,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308048,
+      "method": "0041bc50",
+      "body_bytes": 18,
+      "body_sha256": "a3879fa8baa46d1d0aa220a3a75286012b9ca04e7089c4904f40fcb287c264af",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "b342c438d82dcf8d6251657f940febaa59a353e71ce0011f7cdb9a9c3f325353",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 8635664,
+          "addend": 0,
+          "resolved": 8635664
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 8635664,
+          "addend": 4,
+          "resolved": 8635668
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 8635664,
+          "addend": 8,
+          "resolved": 8635672
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308048,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308080,
+      "method": "0041bc70",
+      "body_bytes": 23,
+      "body_sha256": "011ffa2b8dbf92f66b42e30ee71363ba52d998164a20069e545a3f3bd841f22a",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "670841fb50f84183e62699156dab0e46c520581630c9501e4ad7dcd4074d0a00",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E38",
+      "symbol_prefix": "_$E38",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8635616,
+          "addend": 0,
+          "resolved": 8635616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8635616,
+          "addend": 4,
+          "resolved": 8635620
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8635616,
+          "addend": 8,
+          "resolved": 8635624
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 8635616,
+          "addend": 12,
+          "resolved": 8635628
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308080,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308112,
+      "method": "0041bc90",
+      "body_bytes": 282,
+      "body_sha256": "722965ab63a8ffe80f4af057b5855803a068c0d26c76956b6ae074c977b298ba",
+      "padding_bytes": 6,
+      "full_extent_bytes": 288,
+      "full_extent_sha256": "5f6dbdef51b8a2b73139d91011fb8e9029db52bc08c8c0554c6823416b9f6ede",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0AircraftTypeClass@@QAE@PBD@Z",
+      "symbol_prefix": "??0AircraftTypeClass@@QAE@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "??0TechnoTypeClass@@QAE@PBDW4SpeedType@@@Z",
+          "target": 7183168,
+          "addend": 0,
+          "resolved": 2875040
+        },
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIPersistStream@@@",
+          "target": 7976568,
+          "addend": 0,
+          "resolved": 7976568
+        },
+        {
+          "offset": 76,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@",
+          "target": 7976540,
+          "addend": 0,
+          "resolved": 7976540
+        },
+        {
+          "offset": 83,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSink@@@",
+          "target": 7976532,
+          "addend": 0,
+          "resolved": 7976532
+        },
+        {
+          "offset": 90,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSource@@@",
+          "target": 7976524,
+          "addend": 0,
+          "resolved": 7976524
+        },
+        {
+          "offset": 95,
+          "kind": 20,
+          "symbol": "?Create_ID@AbstractClass@@UAGXXZ",
+          "target": 4259792,
+          "addend": 0,
+          "resolved": 4294918877
+        },
+        {
+          "offset": 100,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 106,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 8,
+          "resolved": 10736256
+        },
+        {
+          "offset": 116,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 13,
+          "resolved": 10736261
+        },
+        {
+          "offset": 128,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 20,
+          "resolved": 10736268
+        },
+        {
+          "offset": 142,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 147,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 157,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 167,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 172,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        },
+        {
+          "offset": 180,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 192,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308112,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308400,
+      "method": "0041bdb0",
+      "body_bytes": 46,
+      "body_sha256": "849ffea7cc75ca7ce3d9326a1cb8da0f7d6e7fd23da338bdf789d9a925fb18bf",
+      "padding_bytes": 2,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "754f9a5278dcd9c612853eec11eda269cba9fe9f9e20b71014e5fae733578b83",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0AircraftTypeClass@@QAE@ABVNoInitClass@@@Z",
+      "symbol_prefix": "??0AircraftTypeClass@@QAE@ABVNoInitClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 20,
+          "symbol": "??0TechnoTypeClass@@QAE@ABVNoInitClass@@@Z",
+          "target": 7186144,
+          "addend": 0,
+          "resolved": 2877731
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIPersistStream@@@",
+          "target": 7976568,
+          "addend": 0,
+          "resolved": 7976568
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@",
+          "target": 7976540,
+          "addend": 0,
+          "resolved": 7976540
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSink@@@",
+          "target": 7976532,
+          "addend": 0,
+          "resolved": 7976532
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSource@@@",
+          "target": 7976524,
+          "addend": 0,
+          "resolved": 7976524
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308448,
+      "method": "0041bde0",
+      "body_bytes": 121,
+      "body_sha256": "4eafebb5261c3cbee2c82280e4e4610a331ceeb0bf3870df9ec0a843133adf20",
+      "padding_bytes": 7,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "b8fbea8db8c5cb962873b58466f7d3ac46c4b828eff3dc57403294dd96b79a74",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1AircraftTypeClass@@UAE@XZ",
+      "symbol_prefix": "??1AircraftTypeClass@@UAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIPersistStream@@@",
+          "target": 7976568,
+          "addend": 0,
+          "resolved": 7976568
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@",
+          "target": 7976540,
+          "addend": 0,
+          "resolved": 7976540
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSink@@@",
+          "target": 7976532,
+          "addend": 0,
+          "resolved": 7976532
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSource@@@",
+          "target": 7976524,
+          "addend": 0,
+          "resolved": 7976524
+        },
+        {
+          "offset": 34,
+          "kind": 20,
+          "symbol": "?Detach_This_From_All@@YIXPBVAbstractClass@@_N@Z",
+          "target": 7261072,
+          "addend": 0,
+          "resolved": 2952586
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 81,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 89,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        },
+        {
+          "offset": 103,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 114,
+          "kind": 20,
+          "symbol": "??1TechnoTypeClass@@UAE@XZ",
+          "target": 7186768,
+          "addend": 0,
+          "resolved": 2878202
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308448,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308576,
+      "method": "0041be60",
+      "body_bytes": 65,
+      "body_sha256": "ea5a803f2d096349528461b6edc50d880871ea4426654d4de0c46e0431bf9071",
+      "padding_bytes": 15,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "b0648cc49b3842178ffa7cf9973bffabdfadd5d140ddf54b563f4d352a658597",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?From_Name@AircraftTypeClass@@SI?AW4AircraftType@@PBD@Z",
+      "symbol_prefix": "?From_Name@AircraftTypeClass@@SI?AW4AircraftType@@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 20,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        },
+        {
+          "offset": 33,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 3563675
+        },
+        {
+          "offset": 45,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308576,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308656,
+      "method": "0041beb0",
+      "body_bytes": 31,
+      "body_sha256": "7dd9f1d0111852511f48c78902fe098f2a9498fd0818723d07b37dd3ade08060",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "3e97ba889e1e710757eb137e5bd99e1957a9d8d532199b7834bc02e25661ffcf",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?One_Time@AircraftTypeClass@@SIXXZ",
+      "symbol_prefix": "?One_Time@AircraftTypeClass@@SIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "??_C@_0L@LPEL@LROTOR?4SHP?$AA@",
+          "target": 8186420,
+          "addend": 0,
+          "resolved": 8186420
+        },
+        {
+          "offset": 6,
+          "kind": 20,
+          "symbol": "?Retrieve@MixFileClass@@SIPBXPBD@Z",
+          "target": 5854912,
+          "addend": 0,
+          "resolved": 1546246
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "??_C@_0L@BNPA@RROTOR?4SHP?$AA@",
+          "target": 8186408,
+          "addend": 0,
+          "resolved": 8186408
+        },
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "?LRotorData@AircraftTypeClass@@2PBXB",
+          "target": 8635732,
+          "addend": 0,
+          "resolved": 8635732
+        },
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "?Retrieve@MixFileClass@@SIPBXPBD@Z",
+          "target": 5854912,
+          "addend": 0,
+          "resolved": 1546231
+        },
+        {
+          "offset": 26,
+          "kind": 6,
+          "symbol": "?RRotorData@AircraftTypeClass@@2PBXB",
+          "target": 8635736,
+          "addend": 0,
+          "resolved": 8635736
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308688,
+      "method": "0041bed0",
+      "body_bytes": 43,
+      "body_sha256": "b3aa8c8f1920598c3f2b00b9864c9425ff64e5d45e17fcf88dfe9ac11015e9cf",
+      "padding_bytes": 5,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "7d328fb948d65031ece70e79ec9deea646b78852fc13a52426ab4b6b4a69d5d0",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Create_One_Of@AircraftTypeClass@@UBEPAVObjectClass@@PAVHouseClass@@@Z",
+      "symbol_prefix": "?Create_One_Of@AircraftTypeClass@@UBEPAVObjectClass@@PAVHouseClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3563834
+        },
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "??0AircraftClass@@QAE@PBVAircraftTypeClass@@PAVHouseClass@@@Z",
+          "target": 4274752,
+          "addend": 0,
+          "resolved": 4294933327
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308688,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308736,
+      "method": "0041bf00",
+      "body_bytes": 3,
+      "body_sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "1c93847ee0f29c8102c08f41566abe2ae27a71ab314eec709e90e3a28353e543",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?CanUseWaypoint@AircraftTypeClass@@UBE_NXZ",
+      "symbol_prefix": "?CanUseWaypoint@AircraftTypeClass@@UBE_NXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308736,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308752,
+      "method": "0041bf10",
+      "body_bytes": 3,
+      "body_sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "1c93847ee0f29c8102c08f41566abe2ae27a71ab314eec709e90e3a28353e543",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?CanAttackMove@AircraftTypeClass@@UBE_NXZ",
+      "symbol_prefix": "?CanAttackMove@AircraftTypeClass@@UBE_NXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308752,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308768,
+      "method": "0041bf20",
+      "body_bytes": 91,
+      "body_sha256": "fbc0435572b03e0003d041556253f0294a01cb0c573ce48a7c40c2599fb184ce",
+      "padding_bytes": 5,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "f5325b99072f4a9d6cf2701c586a301911b44f00c8e7d1c261209fcc5f326372",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z",
+      "symbol_prefix": "?Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_?$S70@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4EA",
+          "target": 8635676,
+          "addend": 0,
+          "resolved": 8635676
+        },
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "_$E71",
+          "target": 4308864,
+          "addend": 0,
+          "resolved": 4308864
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "_?$S70@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4EA",
+          "target": 8635676,
+          "addend": 0,
+          "resolved": 8635676
+        },
+        {
+          "offset": 45,
+          "kind": 6,
+          "symbol": "_?_list@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4QBV3@B",
+          "target": 8635688,
+          "addend": 0,
+          "resolved": 8635688
+        },
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "_?_list@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4QBV3@B",
+          "target": 8635688,
+          "addend": 4,
+          "resolved": 8635692
+        },
+        {
+          "offset": 75,
+          "kind": 20,
+          "symbol": "_atexit",
+          "target": 7874954,
+          "addend": 0,
+          "resolved": 3566107
+        },
+        {
+          "offset": 83,
+          "kind": 6,
+          "symbol": "_?_list@?1??Occupy_List@AircraftTypeClass@@UBEPBVCell@@_N@Z@4QBV3@B",
+          "target": 8635688,
+          "addend": 0,
+          "resolved": 8635688
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308768,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308864,
+      "method": "0041bf80",
+      "body_bytes": 1,
+      "body_sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+      "padding_bytes": 15,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "499f1f307c1cb989f968a6b7fcaec591e1828877223d0b0e7e8e8b76cde8c9ca",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E71",
+      "symbol_prefix": "_$E71",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308864,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308880,
+      "method": "0041bf90",
+      "body_bytes": 5,
+      "body_sha256": "8cad4061f7462df3586af0942fd0de860c94376587768a065839209dcaf67fd5",
+      "padding_bytes": 11,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "6f48bfedca167197485f2452c60da9c2d7baf8ea803e13aa163eaf2cfdfba19d",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Create_And_Place@AircraftTypeClass@@UBE_NABVCell@@PAVHouseClass@@@Z",
+      "symbol_prefix": "?Create_And_Place@AircraftTypeClass@@UBE_NABVCell@@PAVHouseClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308880,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308896,
+      "method": "0041bfa0",
+      "body_bytes": 36,
+      "body_sha256": "d29e20abf2077eb7a96e5edf6492a84fcbeee41ceff1469adaa5f527ded8ce77",
+      "padding_bytes": 12,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "a87606bf21cb0aa91ddf052f05ceda5a11843984efbd502666b803005da3720c",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Lepton_Dimensions@AircraftTypeClass@@UBE?AV?$TPoint3D@H@@XZ",
+      "symbol_prefix": "?Lepton_Dimensions@AircraftTypeClass@@UBE?AV?$TPoint3D@H@@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 8635728,
+          "addend": 0,
+          "resolved": 8635728
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308896,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4308944,
+      "method": "0041bfd0",
+      "body_bytes": 319,
+      "body_sha256": "ddf186fbbcd2f00032f01f2a367c8dc2d7140f34ec39e382596c43561ba8792a",
+      "padding_bytes": 1,
+      "full_extent_bytes": 320,
+      "full_extent_sha256": "2ac83957ee737922991d3725256ca3362357262e8ad9615bd510a2d01d8037f5",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Read_INI@AircraftTypeClass@@UAE_NABVCCINIClass@@@Z",
+      "symbol_prefix": "?Read_INI@AircraftTypeClass@@UAE_NABVCCINIClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?Read_INI@TechnoTypeClass@@UAE_NABVCCINIClass@@@Z",
+          "target": 7188320,
+          "addend": 0,
+          "resolved": 2879353
+        },
+        {
+          "offset": 43,
+          "kind": 6,
+          "symbol": "??_C@_08GNKA@Landable?$AA@",
+          "target": 8186508,
+          "addend": 0,
+          "resolved": 8186508
+        },
+        {
+          "offset": 51,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996361
+        },
+        {
+          "offset": 69,
+          "kind": 6,
+          "symbol": "??_C@_0N@JACB@AirportBound?$AA@",
+          "target": 8186492,
+          "addend": 0,
+          "resolved": 8186492
+        },
+        {
+          "offset": 77,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996335
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "??_C@_07IJCM@Fighter?$AA@",
+          "target": 8186484,
+          "addend": 0,
+          "resolved": 8186484
+        },
+        {
+          "offset": 103,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996309
+        },
+        {
+          "offset": 121,
+          "kind": 6,
+          "symbol": "??_C@_08MALB@Carryall?$AA@",
+          "target": 8186472,
+          "addend": 0,
+          "resolved": 8186472
+        },
+        {
+          "offset": 129,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996283
+        },
+        {
+          "offset": 147,
+          "kind": 6,
+          "symbol": "??_C@_06DLIC@Rotors?$AA@",
+          "target": 8186464,
+          "addend": 0,
+          "resolved": 8186464
+        },
+        {
+          "offset": 153,
+          "kind": 6,
+          "symbol": "?ArtINI@@3VCCINIClass@@A",
+          "target": 8624112,
+          "addend": 0,
+          "resolved": 8624112
+        },
+        {
+          "offset": 164,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996248
+        },
+        {
+          "offset": 175,
+          "kind": 6,
+          "symbol": "?ArtINI@@3VCCINIClass@@A",
+          "target": 8624112,
+          "addend": 0,
+          "resolved": 8624112
+        },
+        {
+          "offset": 181,
+          "kind": 6,
+          "symbol": "??_C@_0M@NOPE@CustomRotor?$AA@",
+          "target": 8186452,
+          "addend": 0,
+          "resolved": 8186452
+        },
+        {
+          "offset": 193,
+          "kind": 20,
+          "symbol": "?Get_Bool@INIClass@@QBE_NPBD0_N@Z",
+          "target": 5305360,
+          "addend": 0,
+          "resolved": 996219
+        },
+        {
+          "offset": 220,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 225,
+          "kind": 6,
+          "symbol": "??_C@_07CAOM@Trailer?$AA@",
+          "target": 8186444,
+          "addend": 0,
+          "resolved": 8186444
+        },
+        {
+          "offset": 231,
+          "kind": 6,
+          "symbol": "?ArtINI@@3VCCINIClass@@A",
+          "target": 8624112,
+          "addend": 0,
+          "resolved": 8624112
+        },
+        {
+          "offset": 236,
+          "kind": 20,
+          "symbol": "?Get_String@INIClass@@QBEHPBD00PADH@Z",
+          "target": 5302688,
+          "addend": 0,
+          "resolved": 993504
+        },
+        {
+          "offset": 249,
+          "kind": 20,
+          "symbol": "?Find_Or_Make@AnimTypeClass@@SIPAV1@PBD@Z",
+          "target": 4351136,
+          "addend": 0,
+          "resolved": 41939
+        },
+        {
+          "offset": 271,
+          "kind": 6,
+          "symbol": "??_C@_0L@GPCJ@SpawnDelay?$AA@",
+          "target": 8186432,
+          "addend": 0,
+          "resolved": 8186432
+        },
+        {
+          "offset": 277,
+          "kind": 6,
+          "symbol": "?ArtINI@@3VCCINIClass@@A",
+          "target": 8624112,
+          "addend": 0,
+          "resolved": 8624112
+        },
+        {
+          "offset": 282,
+          "kind": 20,
+          "symbol": "?Get_Int@INIClass@@QBEHPBD0H@Z",
+          "target": 5298160,
+          "addend": 0,
+          "resolved": 988930
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4308944,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309264,
+      "method": "0041c110",
+      "body_bytes": 103,
+      "body_sha256": "8eabe184fb2901dcaef762d7c37cef826729047aeb7fa0f00858489b82b1a6c2",
+      "padding_bytes": 9,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "7ca7c27d3f55a2f970aedec5637e59663c83a2aef2d5b6a0b3b5d3c0ad02626e",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Compute_CRC@AircraftTypeClass@@UBEXAAVCRCEngine@@@Z",
+      "symbol_prefix": "?Compute_CRC@AircraftTypeClass@@UBEXAAVCRCEngine@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 20,
+          "symbol": "?Compute_CRC@TechnoTypeClass@@UBEXAAVCRCEngine@@@Z",
+          "target": 7204816,
+          "addend": 0,
+          "resolved": 2895538
+        },
+        {
+          "offset": 24,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEX_N@Z",
+          "target": 4800128,
+          "addend": 0,
+          "resolved": 490836
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEX_N@Z",
+          "target": 4800128,
+          "addend": 0,
+          "resolved": 490822
+        },
+        {
+          "offset": 52,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEX_N@Z",
+          "target": 4800128,
+          "addend": 0,
+          "resolved": 490808
+        },
+        {
+          "offset": 66,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEX_N@Z",
+          "target": 4800128,
+          "addend": 0,
+          "resolved": 490794
+        },
+        {
+          "offset": 80,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEX_N@Z",
+          "target": 4800128,
+          "addend": 0,
+          "resolved": 490780
+        },
+        {
+          "offset": 94,
+          "kind": 20,
+          "symbol": "??RCRCEngine@@QAEXH@Z",
+          "target": 4800304,
+          "addend": 0,
+          "resolved": 490942
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309376,
+      "method": "0041c180",
+      "body_bytes": 100,
+      "body_sha256": "3571dcbf550e8ed36ea80155f3cbe694e5daea7c3820231d9954bfe9e2ce1891",
+      "padding_bytes": 12,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "9765c2ffe8dac5f2c13862b1940882e2d16a22a53f431c1f955904a757fae78e",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Load@AircraftTypeClass@@UAGJPAUIStream@@@Z",
+      "symbol_prefix": "?Load@AircraftTypeClass@@UAGJPAUIStream@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?Load@TechnoTypeClass@@UAGJPAUIStream@@@Z",
+          "target": 7201376,
+          "addend": 0,
+          "resolved": 2891984
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "??0TechnoTypeClass@@QAE@ABVNoInitClass@@@Z",
+          "target": 7186144,
+          "addend": 0,
+          "resolved": 2876732
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIPersistStream@@@",
+          "target": 7976568,
+          "addend": 0,
+          "resolved": 7976568
+        },
+        {
+          "offset": 45,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@",
+          "target": 7976540,
+          "addend": 0,
+          "resolved": 7976540
+        },
+        {
+          "offset": 52,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSink@@@",
+          "target": 7976532,
+          "addend": 0,
+          "resolved": 7976532
+        },
+        {
+          "offset": 59,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSource@@@",
+          "target": 7976524,
+          "addend": 0,
+          "resolved": 7976524
+        },
+        {
+          "offset": 71,
+          "kind": 6,
+          "symbol": "?Swizzler@@3VSwizzleManagerClass@@A",
+          "target": 11262056,
+          "addend": 0,
+          "resolved": 11262056
+        },
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "?Swizzle@SwizzleManagerClass@@UAGJPAPAX@Z",
+          "target": 6945568,
+          "addend": 0,
+          "resolved": 2636112
+        },
+        {
+          "offset": 83,
+          "kind": 20,
+          "symbol": "?Fetch_Voxel_Image@ObjectTypeClass@@QAEXXZ",
+          "target": 6121264,
+          "addend": 0,
+          "resolved": 1811801
+        },
+        {
+          "offset": 90,
+          "kind": 20,
+          "symbol": "?Fetch_Normal_Image@ObjectTypeClass@@QAEXXZ",
+          "target": 6125104,
+          "addend": 0,
+          "resolved": 1815634
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309376,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309488,
+      "method": "0041c1f0",
+      "body_bytes": 29,
+      "body_sha256": "0693f35e3402d66b931bd702fcaf5a9f5563baa4fd2c8db26955ac55c41f8037",
+      "padding_bytes": 3,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9b972ae68201df8ab276a7a97cdc426a89d2d4fa9d2e449801beb8a34ac440af",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Save@AircraftTypeClass@@UAGJPAUIStream@@H@Z",
+      "symbol_prefix": "?Save@AircraftTypeClass@@UAGJPAUIStream@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?Save@TechnoTypeClass@@UAGJPAUIStream@@H@Z",
+          "target": 7203856,
+          "addend": 0,
+          "resolved": 2894348
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309488,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309520,
+      "method": "0041c210",
+      "body_bytes": 56,
+      "body_sha256": "de66cc293a77553100ba0992c144cf7b2f833d6182b958e45d9194a4783c7e44",
+      "padding_bytes": 8,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "f7bf790134337b91a4d2a15bcb0035aca97714ebd6fbe801e4ccbff4071f64cd",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?GetClassID@AircraftTypeClass@@UAGJPAU_GUID@@@Z",
+      "symbol_prefix": "?GetClassID@AircraftTypeClass@@UAGJPAU_GUID@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_CLSID_AircraftTypeClass",
+          "target": 8002336,
+          "addend": 0,
+          "resolved": 8002336
+        },
+        {
+          "offset": 26,
+          "kind": 6,
+          "symbol": "_CLSID_AircraftTypeClass",
+          "target": 8002336,
+          "addend": 4,
+          "resolved": 8002340
+        },
+        {
+          "offset": 35,
+          "kind": 6,
+          "symbol": "_CLSID_AircraftTypeClass",
+          "target": 8002336,
+          "addend": 8,
+          "resolved": 8002344
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_CLSID_AircraftTypeClass",
+          "target": 8002336,
+          "addend": 12,
+          "resolved": 8002348
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309520,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309584,
+      "method": "0041c250",
+      "body_bytes": 131,
+      "body_sha256": "135e11dc674201a167791996f6577cf74b183261e5427dac8a9cf590aeb91e30",
+      "padding_bytes": 13,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "fb86431383b5cd566d1b0a0eae76284835181a957919dc3f2da19e9c265daf5c",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Find_Or_Make@AircraftTypeClass@@SIPAV1@PBD@Z",
+      "symbol_prefix": "?Find_Or_Make@AircraftTypeClass@@SIPAV1@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 6,
+          "symbol": "??_C@_06CPHF@?$DMnone?$DO?$AA@",
+          "target": 8183500,
+          "addend": 0,
+          "resolved": 8183500
+        },
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 3562689
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "??_C@_04KIKH@none?$AA@",
+          "target": 8184044,
+          "addend": 0,
+          "resolved": 8184044
+        },
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 3562671
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 52,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        },
+        {
+          "offset": 65,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 3562635
+        },
+        {
+          "offset": 77,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 92,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3562855
+        },
+        {
+          "offset": 107,
+          "kind": 20,
+          "symbol": "??0AircraftTypeClass@@QAE@PBD@Z",
+          "target": 4308112,
+          "addend": 0,
+          "resolved": 4294965713
+        },
+        {
+          "offset": 116,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309584,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309728,
+      "method": "0041c2e0",
+      "body_bytes": 31,
+      "body_sha256": "13b700be700a666041e73973d356e14c6810f540e7eb82c64f54f09da5f6f2a5",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "ca3c1205798bf634a8e881dc9db24ff3fb7f20dd9dc683989c92525bd043a67c",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Coord_Fixup@ObjectTypeClass@@UBE?BVCoord@@ABV2@@Z",
+      "symbol_prefix": "?Coord_Fixup@ObjectTypeClass@@UBE?BVCoord@@ABV2@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309728,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309760,
+      "method": "0041c300",
+      "body_bytes": 7,
+      "body_sha256": "aabd205c59f5a2ae488fe7441a532856f43654015b0bf5af7c8432912465f8b7",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "ccfa6f2d194026a603aa28a1326bf975a37d20f6795fbab094a1ebf9fae26e97",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Image_Data@ObjectTypeClass@@UBEPBXXZ",
+      "symbol_prefix": "?Get_Image_Data@ObjectTypeClass@@UBEPBXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309776,
+      "method": "0041c310",
+      "body_bytes": 6,
+      "body_sha256": "7adb2a5467d3718ab3b55c6851599af573d4fbeadcd90dd961cfd69d4f94cc9f",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "4e5a4d15a037f4b61cd89c9a7340ac78aebe6ffd6fb3a271865f643c9fc4d6fc",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Fetch_RTTI@AircraftTypeClass@@UBE?AW4RTTIType@@XZ",
+      "symbol_prefix": "?Fetch_RTTI@AircraftTypeClass@@UBE?AW4RTTIType@@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309776,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309792,
+      "method": "0041c320",
+      "body_bytes": 6,
+      "body_sha256": "5fc63630d13d7492bcce48053da7679b0df50b1e6d8f9f447d8fcf0b65c00219",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "1441d142157d5ab9e9cf256607ae323fefd7d77bf7f798afb2d944eabed2e28e",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Fetch_Object_Size@AircraftTypeClass@@UBEHXZ",
+      "symbol_prefix": "?Fetch_Object_Size@AircraftTypeClass@@UBEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309792,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309808,
+      "method": "0041c330",
+      "body_bytes": 7,
+      "body_sha256": "259a4b6c11334b2deb9dc01b03ffe446a7c1f96ce28a9511ebbadbbf420b8b3b",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "b8b88e4d01f9158dc7efa5419646774960ecbcc4cd47bf4c2ab12f90e2acd90c",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Fetch_Heap_ID@AircraftTypeClass@@UBEHXZ",
+      "symbol_prefix": "?Fetch_Heap_ID@AircraftTypeClass@@UBEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309808,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4309824,
+      "method": "0041c340",
+      "body_bytes": 141,
+      "body_sha256": "46cd2c341c69bc2596f626b036b39d604cf849b83a816d3263f01bc05b054599",
+      "padding_bytes": 3,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "c29b7f72b53aa6f898fbbc7d382808620d028fcc11cf8087438151745863667a",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GAircraftTypeClass@@UAEPAXI@Z",
+      "symbol_prefix": "??_GAircraftTypeClass@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIPersistStream@@@",
+          "target": 7976568,
+          "addend": 0,
+          "resolved": 7976568
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BIRTTITypeInfo@@@",
+          "target": 7976540,
+          "addend": 0,
+          "resolved": 7976540
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSink@@@",
+          "target": 7976532,
+          "addend": 0,
+          "resolved": 7976532
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "??_7AircraftTypeClass@@6BINoticeSource@@@",
+          "target": 7976524,
+          "addend": 0,
+          "resolved": 7976524
+        },
+        {
+          "offset": 34,
+          "kind": 20,
+          "symbol": "?Detach_This_From_All@@YIXPBVAbstractClass@@_N@Z",
+          "target": 7261072,
+          "addend": 0,
+          "resolved": 2951210
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 0,
+          "resolved": 10736248
+        },
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 81,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 89,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 4,
+          "resolved": 10736252
+        },
+        {
+          "offset": 103,
+          "kind": 6,
+          "symbol": "?AircraftTypes@@3V?$DynamicVectorClass@PAVAircraftTypeClass@@@@A",
+          "target": 10736248,
+          "addend": 16,
+          "resolved": 10736264
+        },
+        {
+          "offset": 114,
+          "kind": 20,
+          "symbol": "??1TechnoTypeClass@@UAE@XZ",
+          "target": 7186768,
+          "addend": 0,
+          "resolved": 2876826
+        },
+        {
+          "offset": 127,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3561848
+        }
+      ],
+      "source_sha256": "885ef68c0cab2b682cacb452741210ea7477ed91ef829b7eca3486bb447fbb93",
+      "source": "src/airctype.cpp",
+      "population": "rebuild-airctype",
+      "source_order": 4309824,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

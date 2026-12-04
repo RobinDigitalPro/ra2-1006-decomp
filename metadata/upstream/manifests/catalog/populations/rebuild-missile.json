@@ -1,0 +1,1824 @@
+{
+  "id": "rebuild-missile",
+  "population": {
+    "id": "rebuild-missile",
+    "inventory_sha256": "3ef54957ead29a46e6eea750cf77b51ffc34d00fd9f92cbc8d84610084a29092",
+    "gaps_sha256": "b308050a46b7cf6e70bfe0e590d67bf26b9b9ffdf6333c695e3d171b36a26c95",
+    "historical_population_sha256": "049468079aedb57815ea518b6e5704d2962cafd85acfbfd338a8f7ed769409ad",
+    "historical_acceptance_sha256": "049468079aedb57815ea518b6e5704d2962cafd85acfbfd338a8f7ed769409ad"
+  },
+  "references": {
+    "_RECT_NONE": 10947544,
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 10947568,
+    "_ISO_TILE_SIZE": 8020400,
+    "_LEPTONS_PER_PIXEL": 10947640,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 10947624,
+    "_ONE_RAD": 8020408,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 10947616,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 10947576,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 10947536,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 10947648,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 10947584,
+    "_CELL_DIAG_SLOPE_ANGLE": 10947608,
+    "_BRIDGE_LEPTON_HEIGHT": 10947632,
+    "_CELL_NONE": 10947560,
+    "_COORD_NONE": 10947592,
+    "?Horizontal_Speed@?$TVelocity3D@N@@QBENXZ": 4306768,
+    "?atan2@fastmath@@YANNN@Z": 4957696,
+    "__real@8@3fffc90fdaa22168c000": 7976496,
+    "__real@8@c00ca2f83d7b47677800": 7976488,
+    "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z": 5849360,
+    "??GDirType@@QBE?AV0@ABV0@@Z": 5849296,
+    "?Get_Pitch@?$TVelocity3D@N@@QBE?AVDirType@@XZ": 4306656,
+    "__real@8@bff1c9116cc4faf2b800": 7976480,
+    "?Speed@?$TVelocity3D@N@@QBENXZ": 4306880,
+    "__real@8@00000000000000000000": 7976464,
+    "?cos@fastmath@@YANN@Z": 4957392,
+    "?sin@fastmath@@YANN@Z": 4957312,
+    "??0?$TPoint3D@H@@QAE@HHH@Z": 4306480,
+    "??G?$TPoint3D@H@@QBE?BV0@ABV0@@Z": 4409584,
+    "?Length@?$TPoint3D@H@@QBEHXZ": 4306816,
+    "??G?$TPoint2D@H@@QBE?BV0@ABV0@@Z": 4706368,
+    "?Length@?$TPoint2D@H@@QBEHXZ": 4706400,
+    "?Nonzero_Check@?$TVelocity2D@N@@QAEXXZ": 4307040,
+    "?Speed@?$TVelocity2D@N@@QBENXZ": 4306992,
+    "?Map@@3VMouseClass@@A": 8594656,
+    "?Get_Height_GL@MapClass@@QAEHABVCoord@@@Z": 5612160,
+    "??AMapClass@@QBEAAVCellClass@@ABVCoord@@@Z": 5537792,
+    "??HDirType@@QBE?AV0@ABV0@@Z": 5849264,
+    "??KDirType@@QBE?AV0@H@Z": 5849328,
+    "?Turn@DirType@@QAE_NABV1@0@Z": 5849408,
+    "?Set_Pitch@?$TVelocity3D@N@@QAEXABVDirType@@@Z": 5849520,
+    "_$E2": 5846656,
+    "_$E5": 5846688,
+    "_$E8": 5846736,
+    "_$E11": 5846768,
+    "_$E14": 5846800,
+    "_$E17": 5846832,
+    "_$E20": 5846864,
+    "_$E23": 5846896,
+    "_$E26": 5846960,
+    "_$E29": 5847008,
+    "_$E32": 5847056,
+    "_$E35": 5847104,
+    "_$E38": 5847120,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "??_I@YGXPAXIHP6EX0@Z@Z": 4239104,
+    "?Projectile_Motion@@YIHAAVCoord@@AAV?$TVelocity3D@N@@ABV1@ABVDirType@@_N444@Z": 5847152,
+    "??_ESubzoneTrackingStruct@@QAEPAXI@Z": 4239264,
+    "??_G?$VectorClass@USubzoneConnectionStruct@@@@UAEPAXI@Z": 4239920,
+    "??_7type_info@@6B@": 8066532,
+    "??3@YAXPAX@Z": 7871803,
+    "??_7?$VectorClass@USubzoneConnectionStruct@@@@6B@": 7972716,
+    "?GetItem@?$VectorClass@USubzoneConnectionStruct@@@@UBE?AUSubzoneConnectionStruct@@H@Z": 4239440,
+    "??8?$VectorClass@USubzoneConnectionStruct@@@@UBE_NABV0@@Z": 4239472,
+    "?Resize@?$VectorClass@USubzoneConnectionStruct@@@@UAE_NHPBUSubzoneConnectionStruct@@@Z": 4239536,
+    "??2@YAPAXI@Z": 7872535,
+    "?Clear@?$VectorClass@USubzoneConnectionStruct@@@@UAEXXZ": 4239776,
+    "?ID@?$VectorClass@USubzoneConnectionStruct@@@@UAEHABUSubzoneConnectionStruct@@@Z": 4239824,
+    "?ID@?$VectorClass@USubzoneConnectionStruct@@@@UAEHPBUSubzoneConnectionStruct@@@Z": 4239888
+  },
+  "regions": [
+    {
+      "entry": 5846656,
+      "method": "00593680",
+      "body_bytes": 23,
+      "body_sha256": "4c3d50a4a14717d530623630a60c556f61ebc8727a4fffaa47f97df0e5bc3cc6",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "e7d0ae0da525e31f517993a21322cb6031778c3afd2b16e9efe8981d8928cf85",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947544,
+          "addend": 0,
+          "resolved": 10947544
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947544,
+          "addend": 4,
+          "resolved": 10947548
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947544,
+          "addend": 8,
+          "resolved": 10947552
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947544,
+          "addend": 12,
+          "resolved": 10947556
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846656,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846688,
+      "method": "005936a0",
+      "body_bytes": 40,
+      "body_sha256": "4dd827f7ce175b00bf721a2fde85c16216b4ab7f33a201791e79b57879ae317c",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "231172e673fe53540896178f25ab2d083b34fd31049ad2388e6dc9e65688fd41",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 2026239
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294077778
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947568,
+          "addend": 0,
+          "resolved": 10947568
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846688,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846736,
+      "method": "005936d0",
+      "body_bytes": 19,
+      "body_sha256": "3a56b4b93383fa50582f5833da189e463d6858acfcac3448b59bd97a002920a6",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8c7cfe04efab02c9826ba339a46d68f61553a52947a0e7d8886ac5334510fa91",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947568,
+          "addend": 0,
+          "resolved": 10947568
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 8020400,
+          "addend": 0,
+          "resolved": 8020400
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10947640,
+          "addend": 0,
+          "resolved": 10947640
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846736,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846768,
+      "method": "005936f0",
+      "body_bytes": 19,
+      "body_sha256": "3148ae0f0c851ec15d0d02a4628f5c5396de96dbd4fdfd260b5859f4648d67fd",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "879a35d63eb138e124868abd9d7cea6bd98b713523541ba97863780cb1c55e87",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10947640,
+          "addend": 0,
+          "resolved": 10947640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 10947624,
+          "addend": 0,
+          "resolved": 10947624
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846768,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846800,
+      "method": "00593710",
+      "body_bytes": 19,
+      "body_sha256": "ba6b1d55a1c899d0f1f3e8ebcfefc48c765927abe9eedd3d572910352d641176",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "2f3f4fc0a422662ac01ddec9c2ad3f20b9189032207e4513172ff3c471e49cbe",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020408,
+          "addend": 0,
+          "resolved": 8020408
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 10947616,
+          "addend": 0,
+          "resolved": 10947616
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846800,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846832,
+      "method": "00593730",
+      "body_bytes": 19,
+      "body_sha256": "380b584ce9acf0a68669a533b78f4b70cd3e6953a6373665a00656694e44e326",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "e3131208b0e49ee956ec7cf9db6cdd32786326a9e264383b36b94cdd0646e5fc",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020408,
+          "addend": 0,
+          "resolved": 8020408
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10947576,
+          "addend": 0,
+          "resolved": 10947576
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846832,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846864,
+      "method": "00593750",
+      "body_bytes": 19,
+      "body_sha256": "4fa6c53f42beb9c92551dfb416a4cafc03dad952d32f9267cf9781d8cd8a6282",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "84acbf1c651080fab37b606170454d73c6a354b4f2b9c355c42465eb55eccd46",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020408,
+          "addend": 0,
+          "resolved": 8020408
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10947536,
+          "addend": 0,
+          "resolved": 10947536
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846864,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846896,
+      "method": "00593770",
+      "body_bytes": 49,
+      "body_sha256": "8fd84ceb4d528899813f6d9ab2b662b646181c55b3fb4fce80abde9accf92490",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "1d8f4544c38bfe573392688e0e3a74171aac46caba53b8fdd32a8c5fd94f4cd5",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10947536,
+          "addend": 0,
+          "resolved": 10947536
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10947576,
+          "addend": 0,
+          "resolved": 10947576
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 4294077849
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947568,
+          "addend": 0,
+          "resolved": 10947568
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2013557
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846896,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5846960,
+      "method": "005937b0",
+      "body_bytes": 33,
+      "body_sha256": "a0cca88c50917c008ca8af069c856b47cdb1e45b7ac30f91d43b897d2b38f705",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "83b72a4137bccce7ae3be6d20e342dd79c45cfc66a02d3e98c072db519418412",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294077929
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 10947584,
+          "addend": 0,
+          "resolved": 10947584
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5846960,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5847008,
+      "method": "005937e0",
+      "body_bytes": 44,
+      "body_sha256": "04f3a4b989c7eedf23424d37d349471fd53c36a1e15cbfb620630ce90d238ef7",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "6ac391c3d118d0cd5286a6ebeb1548c524c557e450f365a8accd60c1dd7235bc",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947568,
+          "addend": 0,
+          "resolved": 10947568
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294077870
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 10947608,
+          "addend": 0,
+          "resolved": 10947608
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5847008,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5847056,
+      "method": "00593810",
+      "body_bytes": 39,
+      "body_sha256": "1dfc2c9745dbbab55219c7454fb7d27e1d2595ed9674854332e860d2255ae659",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "9912ffae9eee42fa01b8e447c644ece20eacadb30dafc157e12ab18a218966cb",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2013408
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 10947632,
+          "addend": 0,
+          "resolved": 10947632
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5847056,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5847104,
+      "method": "00593840",
+      "body_bytes": 15,
+      "body_sha256": "1da49558e72a8af78127e002144478ec42697c42064b6ca01525dcaa74ce3406",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "52e3e944076a94e9a89e05b652d92655cea3d1b80fd95e845f8a15ed85eb67bc",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10947560,
+          "addend": 0,
+          "resolved": 10947560
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10947560,
+          "addend": 2,
+          "resolved": 10947562
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5847104,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5847120,
+      "method": "00593850",
+      "body_bytes": 18,
+      "body_sha256": "7d0487184c76158b141c3e92f0de1acfe88954e2d0b938fa3e9f74a1cb016ce3",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "5aea9d1d22e7451aa8bfdd67277c5e73f1a7f7f5772885ad98d94551b3e79872",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E38",
+      "symbol_prefix": "_$E38",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 0,
+          "resolved": 10947592
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 4,
+          "resolved": 10947596
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 8,
+          "resolved": 10947600
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5847120,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5847152,
+      "method": "00593870",
+      "body_bytes": 2101,
+      "body_sha256": "6510812bb850cab8d58fd11f880a928fa9db8082512f61755a6b1a431053c77e",
+      "padding_bytes": 11,
+      "full_extent_bytes": 2112,
+      "full_extent_sha256": "07f64f41c20d4a5d4313484276af2cde33c45ad936404a01f80f1c5045277ba6",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Image-derived bound (manifests/image_bounds.csv, image_bounds.py; start call@0045fd2d, end bound row)",
+      "padding_provenance": null,
+      "bound": "image-derived",
+      "symbol": "?Projectile_Motion@@YIHAAVCoord@@AAV?$TVelocity3D@N@@ABV1@ABVDirType@@_N444@Z",
+      "symbol_prefix": "?Projectile_Motion@@YIHAAVCoord@@AAV?$TVelocity3D@N@@ABV1@ABVDirType@@_N444@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 26,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 0,
+          "resolved": 10947592
+        },
+        {
+          "offset": 46,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 4,
+          "resolved": 10947596
+        },
+        {
+          "offset": 62,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947592,
+          "addend": 8,
+          "resolved": 10947600
+        },
+        {
+          "offset": 77,
+          "kind": 20,
+          "symbol": "?Horizontal_Speed@?$TVelocity3D@N@@QBENXZ",
+          "target": 4306768,
+          "addend": 0,
+          "resolved": 4293426831
+        },
+        {
+          "offset": 96,
+          "kind": 20,
+          "symbol": "?atan2@fastmath@@YANNN@Z",
+          "target": 4957696,
+          "addend": 0,
+          "resolved": 4294077740
+        },
+        {
+          "offset": 102,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa22168c000",
+          "target": 7976496,
+          "addend": 0,
+          "resolved": 7976496
+        },
+        {
+          "offset": 111,
+          "kind": 6,
+          "symbol": "__real@8@c00ca2f83d7b47677800",
+          "target": 7976488,
+          "addend": 0,
+          "resolved": 7976488
+        },
+        {
+          "offset": 116,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2013224
+        },
+        {
+          "offset": 154,
+          "kind": 20,
+          "symbol": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+          "target": 5849360,
+          "addend": 0,
+          "resolved": 2050
+        },
+        {
+          "offset": 189,
+          "kind": 20,
+          "symbol": "??GDirType@@QBE?AV0@ABV0@@Z",
+          "target": 5849296,
+          "addend": 0,
+          "resolved": 1951
+        },
+        {
+          "offset": 225,
+          "kind": 20,
+          "symbol": "?Get_Pitch@?$TVelocity3D@N@@QBE?AVDirType@@XZ",
+          "target": 4306656,
+          "addend": 0,
+          "resolved": 4293426571
+        },
+        {
+          "offset": 250,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 259,
+          "kind": 20,
+          "symbol": "?Speed@?$TVelocity3D@N@@QBENXZ",
+          "target": 4306880,
+          "addend": 0,
+          "resolved": 4293426761
+        },
+        {
+          "offset": 273,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 295,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294077237
+        },
+        {
+          "offset": 310,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294077222
+        },
+        {
+          "offset": 347,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 355,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294077177
+        },
+        {
+          "offset": 384,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 392,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294077140
+        },
+        {
+          "offset": 422,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 430,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4294077022
+        },
+        {
+          "offset": 478,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012862
+        },
+        {
+          "offset": 489,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012851
+        },
+        {
+          "offset": 498,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012842
+        },
+        {
+          "offset": 528,
+          "kind": 20,
+          "symbol": "??0?$TPoint3D@H@@QAE@HHH@Z",
+          "target": 4306480,
+          "addend": 0,
+          "resolved": 4293426092
+        },
+        {
+          "offset": 587,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294076753
+        },
+        {
+          "offset": 595,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012745
+        },
+        {
+          "offset": 645,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012695
+        },
+        {
+          "offset": 656,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012684
+        },
+        {
+          "offset": 665,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012675
+        },
+        {
+          "offset": 695,
+          "kind": 20,
+          "symbol": "??0?$TPoint3D@H@@QAE@HHH@Z",
+          "target": 4306480,
+          "addend": 0,
+          "resolved": 4293425925
+        },
+        {
+          "offset": 728,
+          "kind": 20,
+          "symbol": "??G?$TPoint3D@H@@QBE?BV0@ABV0@@Z",
+          "target": 4409584,
+          "addend": 0,
+          "resolved": 4293528996
+        },
+        {
+          "offset": 735,
+          "kind": 20,
+          "symbol": "?Length@?$TPoint3D@H@@QBEHXZ",
+          "target": 4306816,
+          "addend": 0,
+          "resolved": 4293426221
+        },
+        {
+          "offset": 784,
+          "kind": 20,
+          "symbol": "??G?$TPoint2D@H@@QBE?BV0@ABV0@@Z",
+          "target": 4706368,
+          "addend": 0,
+          "resolved": 4293825724
+        },
+        {
+          "offset": 791,
+          "kind": 20,
+          "symbol": "?Length@?$TPoint2D@H@@QBEHXZ",
+          "target": 4706400,
+          "addend": 0,
+          "resolved": 4293825749
+        },
+        {
+          "offset": 829,
+          "kind": 20,
+          "symbol": "??0?$TPoint3D@H@@QAE@HHH@Z",
+          "target": 4306480,
+          "addend": 0,
+          "resolved": 4293425791
+        },
+        {
+          "offset": 950,
+          "kind": 20,
+          "symbol": "?atan2@fastmath@@YANNN@Z",
+          "target": 4957696,
+          "addend": 0,
+          "resolved": 4294076886
+        },
+        {
+          "offset": 956,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa22168c000",
+          "target": 7976496,
+          "addend": 0,
+          "resolved": 7976496
+        },
+        {
+          "offset": 965,
+          "kind": 6,
+          "symbol": "__real@8@c00ca2f83d7b47677800",
+          "target": 7976488,
+          "addend": 0,
+          "resolved": 7976488
+        },
+        {
+          "offset": 970,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012370
+        },
+        {
+          "offset": 1019,
+          "kind": 20,
+          "symbol": "?atan2@fastmath@@YANNN@Z",
+          "target": 4957696,
+          "addend": 0,
+          "resolved": 4294076817
+        },
+        {
+          "offset": 1025,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa22168c000",
+          "target": 7976496,
+          "addend": 0,
+          "resolved": 7976496
+        },
+        {
+          "offset": 1034,
+          "kind": 6,
+          "symbol": "__real@8@c00ca2f83d7b47677800",
+          "target": 7976488,
+          "addend": 0,
+          "resolved": 7976488
+        },
+        {
+          "offset": 1039,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012301
+        },
+        {
+          "offset": 1062,
+          "kind": 20,
+          "symbol": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+          "target": 5849360,
+          "addend": 0,
+          "resolved": 1142
+        },
+        {
+          "offset": 1097,
+          "kind": 20,
+          "symbol": "??GDirType@@QBE?AV0@ABV0@@Z",
+          "target": 5849296,
+          "addend": 0,
+          "resolved": 1043
+        },
+        {
+          "offset": 1128,
+          "kind": 20,
+          "symbol": "?Nonzero_Check@?$TVelocity2D@N@@QAEXXZ",
+          "target": 4307040,
+          "addend": 0,
+          "resolved": 4293426052
+        },
+        {
+          "offset": 1135,
+          "kind": 20,
+          "symbol": "?Speed@?$TVelocity2D@N@@QBENXZ",
+          "target": 4306992,
+          "addend": 0,
+          "resolved": 4293425997
+        },
+        {
+          "offset": 1167,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 1175,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294076357
+        },
+        {
+          "offset": 1206,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 1214,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4294076238
+        },
+        {
+          "offset": 1233,
+          "kind": 20,
+          "symbol": "?Horizontal_Speed@?$TVelocity3D@N@@QBENXZ",
+          "target": 4306768,
+          "addend": 0,
+          "resolved": 4293425675
+        },
+        {
+          "offset": 1252,
+          "kind": 20,
+          "symbol": "?atan2@fastmath@@YANNN@Z",
+          "target": 4957696,
+          "addend": 0,
+          "resolved": 4294076584
+        },
+        {
+          "offset": 1258,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa22168c000",
+          "target": 7976496,
+          "addend": 0,
+          "resolved": 7976496
+        },
+        {
+          "offset": 1267,
+          "kind": 6,
+          "symbol": "__real@8@c00ca2f83d7b47677800",
+          "target": 7976488,
+          "addend": 0,
+          "resolved": 7976488
+        },
+        {
+          "offset": 1272,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2012068
+        },
+        {
+          "offset": 1395,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2011945
+        },
+        {
+          "offset": 1406,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2011934
+        },
+        {
+          "offset": 1415,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2011925
+        },
+        {
+          "offset": 1446,
+          "kind": 20,
+          "symbol": "??0?$TPoint3D@H@@QAE@HHH@Z",
+          "target": 4306480,
+          "addend": 0,
+          "resolved": 4293425174
+        },
+        {
+          "offset": 1482,
+          "kind": 20,
+          "symbol": "??0?$TPoint3D@H@@QAE@HHH@Z",
+          "target": 4306480,
+          "addend": 0,
+          "resolved": 4293425138
+        },
+        {
+          "offset": 1505,
+          "kind": 6,
+          "symbol": "?Map@@3VMouseClass@@A",
+          "target": 8594656,
+          "addend": 0,
+          "resolved": 8594656
+        },
+        {
+          "offset": 1517,
+          "kind": 20,
+          "symbol": "?Get_Height_GL@MapClass@@QAEHABVCoord@@@Z",
+          "target": 5612160,
+          "addend": 0,
+          "resolved": 4294730783
+        },
+        {
+          "offset": 1526,
+          "kind": 6,
+          "symbol": "?Map@@3VMouseClass@@A",
+          "target": 8594656,
+          "addend": 0,
+          "resolved": 8594656
+        },
+        {
+          "offset": 1534,
+          "kind": 20,
+          "symbol": "??AMapClass@@QBEAAVCellClass@@ABVCoord@@@Z",
+          "target": 5537792,
+          "addend": 0,
+          "resolved": 4294656398
+        },
+        {
+          "offset": 1551,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 10947632,
+          "addend": 0,
+          "resolved": 10947632
+        },
+        {
+          "offset": 1616,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        },
+        {
+          "offset": 1652,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947648,
+          "addend": 0,
+          "resolved": 10947648
+        },
+        {
+          "offset": 1715,
+          "kind": 20,
+          "symbol": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+          "target": 5849360,
+          "addend": 0,
+          "resolved": 489
+        },
+        {
+          "offset": 1753,
+          "kind": 20,
+          "symbol": "??GDirType@@QBE?AV0@ABV0@@Z",
+          "target": 5849296,
+          "addend": 0,
+          "resolved": 387
+        },
+        {
+          "offset": 1850,
+          "kind": 20,
+          "symbol": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+          "target": 5849360,
+          "addend": 0,
+          "resolved": 354
+        },
+        {
+          "offset": 1888,
+          "kind": 20,
+          "symbol": "??GDirType@@QBE?AV0@ABV0@@Z",
+          "target": 5849296,
+          "addend": 0,
+          "resolved": 252
+        },
+        {
+          "offset": 1998,
+          "kind": 20,
+          "symbol": "??HDirType@@QBE?AV0@ABV0@@Z",
+          "target": 5849264,
+          "addend": 0,
+          "resolved": 110
+        },
+        {
+          "offset": 2005,
+          "kind": 20,
+          "symbol": "??KDirType@@QBE?AV0@H@Z",
+          "target": 5849328,
+          "addend": 0,
+          "resolved": 167
+        },
+        {
+          "offset": 2023,
+          "kind": 20,
+          "symbol": "?Get_Pitch@?$TVelocity3D@N@@QBE?AVDirType@@XZ",
+          "target": 4306656,
+          "addend": 0,
+          "resolved": 4293424773
+        },
+        {
+          "offset": 2033,
+          "kind": 20,
+          "symbol": "?Turn@DirType@@QAE_NABV1@0@Z",
+          "target": 5849408,
+          "addend": 0,
+          "resolved": 219
+        },
+        {
+          "offset": 2045,
+          "kind": 20,
+          "symbol": "?Set_Pitch@?$TVelocity3D@N@@QAEXABVDirType@@@Z",
+          "target": 5849520,
+          "addend": 0,
+          "resolved": 319
+        },
+        {
+          "offset": 2088,
+          "kind": 20,
+          "symbol": "?Length@?$TPoint3D@H@@QBEHXZ",
+          "target": 4306816,
+          "addend": 0,
+          "resolved": 4293424868
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5847152,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5849264,
+      "method": "005940b0",
+      "body_bytes": 28,
+      "body_sha256": "c1a4fd093b1806335a858af96a646502d7bce5d6c7c54b4e815f87274fb0bc62",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "bfdd1a9a0998926cbf80e923ada51b939ca7006b32f5180c2237f847d73078a8",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??HDirType@@QBE?AV0@ABV0@@Z",
+      "symbol_prefix": "??HDirType@@QBE?AV0@ABV0@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849264,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5849296,
+      "method": "005940d0",
+      "body_bytes": 28,
+      "body_sha256": "1d298be86314b120d0eccae79b431460abf62d4a3ad3ef1e11c7bf9f07764d7b",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "61f8ff39c6c7c89b40c4e5043929c4066ed77732ad664d04c2c5b25cf58f3323",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??GDirType@@QBE?AV0@ABV0@@Z",
+      "symbol_prefix": "??GDirType@@QBE?AV0@ABV0@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849296,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5849328,
+      "method": "005940f0",
+      "body_bytes": 26,
+      "body_sha256": "7b7670ff5f6710bff787b714b9e32ac5f0ce95a866ec1ac120702a35728e934e",
+      "padding_bytes": 6,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "6ceeb059c33953c9a758c4f5de1a368cf26375f90011b507a21dce2e5f87aae8",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??KDirType@@QBE?AV0@H@Z",
+      "symbol_prefix": "??KDirType@@QBE?AV0@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849328,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5849360,
+      "method": "00594110",
+      "body_bytes": 42,
+      "body_sha256": "b26aa1a515e00244b16031d2edf4fc664e312041a2a94b2f452067782eb24d9b",
+      "padding_bytes": 6,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "8a62b616bf85e29436373491f17e6f9517eeb8d30b7cf64ec32a4a1494dd6c22",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+      "symbol_prefix": "?Is_Complete_Turn@DirType@@QAE_NABV1@0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849360,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5849408,
+      "method": "00594140",
+      "body_bytes": 100,
+      "body_sha256": "9d7ae9fa6bb6a6062da69cec30282a243f79984775819ce64ea14256bcb87822",
+      "padding_bytes": 12,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "5c1c40cd63802c999d521592e2afe3176149b8857e503da32046377a4a7527b6",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Turn@DirType@@QAE_NABV1@0@Z",
+      "symbol_prefix": "?Turn@DirType@@QAE_NABV1@0@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849408,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    },
+    {
+      "entry": 5849520,
+      "method": "005941b0",
+      "body_bytes": 342,
+      "body_sha256": "877b467e06a57523a3385072a8c6bf26f3c4b31600fbef068c433adb6e025199",
+      "padding_bytes": 10,
+      "full_extent_bytes": 352,
+      "full_extent_sha256": "4ba47032813d75bbc3770b99850b94656781a8805f01ea7471e20a0aa74f659a",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Pitch@?$TVelocity3D@N@@QAEXABVDirType@@@Z",
+      "symbol_prefix": "?Set_Pitch@?$TVelocity3D@N@@QAEXABVDirType@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 40,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294074932
+        },
+        {
+          "offset": 67,
+          "kind": 20,
+          "symbol": "?atan2@fastmath@@YANNN@Z",
+          "target": 4957696,
+          "addend": 0,
+          "resolved": 4294075401
+        },
+        {
+          "offset": 73,
+          "kind": 6,
+          "symbol": "__real@8@3fffc90fdaa22168c000",
+          "target": 7976496,
+          "addend": 0,
+          "resolved": 7976496
+        },
+        {
+          "offset": 79,
+          "kind": 6,
+          "symbol": "__real@8@c00ca2f83d7b47677800",
+          "target": 7976488,
+          "addend": 0,
+          "resolved": 7976488
+        },
+        {
+          "offset": 84,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2010888
+        },
+        {
+          "offset": 110,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 152,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294074820
+        },
+        {
+          "offset": 166,
+          "kind": 6,
+          "symbol": "__real@8@00000000000000000000",
+          "target": 7976464,
+          "addend": 0,
+          "resolved": 7976464
+        },
+        {
+          "offset": 191,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294074973
+        },
+        {
+          "offset": 202,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294074962
+        },
+        {
+          "offset": 240,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 248,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294074916
+        },
+        {
+          "offset": 274,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 282,
+          "kind": 20,
+          "symbol": "?cos@fastmath@@YANN@Z",
+          "target": 4957392,
+          "addend": 0,
+          "resolved": 4294074882
+        },
+        {
+          "offset": 311,
+          "kind": 6,
+          "symbol": "__real@8@bff1c9116cc4faf2b800",
+          "target": 7976480,
+          "addend": 0,
+          "resolved": 7976480
+        },
+        {
+          "offset": 319,
+          "kind": 20,
+          "symbol": "?sin@fastmath@@YANN@Z",
+          "target": 4957312,
+          "addend": 0,
+          "resolved": 4294074765
+        }
+      ],
+      "source_sha256": "3054abb57d935daa5ad2e268ab530e55a6a48bddca3ea22369052caefb415c67",
+      "source": "src/missile.cpp",
+      "population": "rebuild-missile",
+      "source_order": 5849520,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3928"
+    }
+  ]
+}

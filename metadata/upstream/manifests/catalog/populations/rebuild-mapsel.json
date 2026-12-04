@@ -1,0 +1,2392 @@
+{
+  "id": "rebuild-mapsel",
+  "population": {
+    "id": "rebuild-mapsel",
+    "inventory_sha256": "e40c783bc09f6d5eba5f36cb6cd5a013c6a087c8b5eaad809918255a60a7b022",
+    "gaps_sha256": "5fa89f0401f7477fa5984aaefcd14a1315e6a9c0ecade75d95bf4beadba3404d",
+    "historical_population_sha256": "cdee7619a8da670f41aa1bdd757e1f59d52470e38dd404cc879b26f329cecf56",
+    "historical_acceptance_sha256": "a5cea4f3915aef97add518d7cd9c25d8bdac78347805b8921a6aaa8c561a4df9"
+  },
+  "references": {
+    "_RECT_NONE": 10947184,
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 10947208,
+    "_ISO_TILE_SIZE": 8020088,
+    "_LEPTONS_PER_PIXEL": 10947280,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 10947264,
+    "_ONE_RAD": 8020096,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 10947256,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 10947216,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 10947176,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 10947288,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 10947224,
+    "_CELL_DIAG_SLOPE_ANGLE": 10947248,
+    "_BRIDGE_LEPTON_HEIGHT": 10947272,
+    "_CELL_NONE": 10947200,
+    "_COORD_NONE": 10947232,
+    "??0MSEngine@@QAE@XZ": 5975008,
+    "??0MapChoice@@QAE@XZ": 5963536,
+    "??0Wstring@@QAE@XZ": 7788816,
+    "??RSystemTimerClass@@QBEHXZ": 6923312,
+    "??_7MapSelect@@6B@": 8020108,
+    "?Set_Next_Scenario@MapSelect@@QAE_NPAVScenarioClass@@@Z": 5830912,
+    "??1Wstring@@QAE@XZ": 7789024,
+    "??1MapChoice@@QAE@XZ": 5963680,
+    "??1MSEngine@@UAE@XZ": 5975152,
+    "??_C@_0BC@PAMP@D?3?2Ra2?2MapSel?4CPP?$AA@": 8264660,
+    "??_C@_06DN@TXT_OK?$AA@": 8239348,
+    "??_C@_13ECNF@?$AA?5?$AA?$AA@": 8217844,
+    "?LoadString@StringTable@@SIPBGPBDPAPAD0H@Z": 7315136,
+    "??_C@_0BE@MEDD@MSG?3UnableMapSelect?$AA@": 8264640,
+    "?Process@WWMessageBox@@QAEHPBG000_N@Z": 5981872,
+    "??_C@_0CH@CDBG@MapSelect?3?5Scenario?5?9?5?$CFs?0?5Stage?5@": 8264600,
+    "?DebugString@@YAXPBDZZ": 4221168,
+    "??0Wstring@@QAE@PBD@Z": 7788832,
+    "?Advance_Progression@MapSelect@@QAE_NPAVScenarioClass@@ABVWstring@@@Z": 5830432,
+    "??8Wstring@@QBE_NPBD@Z": 7789056,
+    "?HouseTypes@@3V?$DynamicVectorClass@PAVHouseTypeClass@@@@A": 10706184,
+    "?Sides@@3V?$DynamicVectorClass@PAVSideClass@@@@A": 8806832,
+    "??_C@_0BK@IJFD@MapSelect?3?5Invalid?5side?$CB?6?$AA@": 8264772,
+    "??_C@_0BE@FOP@MapSelect?3?5Side?5?$CFs?6?$AA@": 8264752,
+    "?Initialize@MapChoice@@QAE_NABVWstring@@@Z": 5963824,
+    "?Deinit@MapChoice@@QAEXXZ": 5965616,
+    "??_C@_0CK@OJAI@MapSelect?3?5Unable?5to?5initialize?5@": 8264708,
+    "?Find_Stage_By_ID@MapChoice@@QAEPAVMapStage@@G@Z": 5966160,
+    "??_C@_0BL@LGCB@MapSelect?3?5Invalid?5stage?$CB?6?$AA@": 8264680,
+    "??_C@_00A@?$AA@": 8635740,
+    "?Set_Scenario_Name@ScenarioClass@@QAEXPBD@Z": 6678320,
+    "?Find_Stage_By_Name@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z": 5965808,
+    "??0Wstring@@QAE@ABV0@@Z": 7788928,
+    "?toLower@Wstring@@QAEXXZ": 7794208,
+    "??8Wstring@@QBE_NABV0@@Z": 7789168,
+    "?text@Wstring@@QBEPADXZ": 7792432,
+    "?Get_Stage_ID@MapChoice@@QAEFPAVMapStage@@@Z": 5966192,
+    "?Init@MapSelect@@AAE_NPAVScenarioClass@@@Z": 5831200,
+    "?ScenarioSaveNameSet@@3_NA": 10939344,
+    "?Find_Stage_By_Scenario@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z": 5965984,
+    "??_C@_0BG@CNCJ@MapSelect?3?5Stage?3?5?$CFs?6?$AA@": 8264824,
+    "??9Wstring@@QBE_NPBD@Z": 7789280,
+    "??_C@_07PBGF@LOADING?$AA@": 8264816,
+    "?Theme@@3VThemeClass@@A": 10706296,
+    "?From_Name@ThemeClass@@QBE?AW4ThemeType@@PBD@Z": 7243024,
+    "?Play_Song@ThemeClass@@QAEHW4ThemeType@@@Z": 7241392,
+    "??_C@_0N@EEFE@Selected?5?$CFs?6?$AA@": 8264800,
+    "?length@Wstring@@QBEIXZ": 7792544,
+    "?get@Wstring@@QBEPADXZ": 7792368,
+    "?Deinit@MapSelect@@AAEXXZ": 5831776,
+    "??_C@_0CG@KML@MapSelect?3?5Invalid?5Scenario?5poin@": 8264884,
+    "??2@YAPAXI@Z": 7872535,
+    "??0MSFont@@QAE@_N@Z": 5979968,
+    "??_C@_0CD@KLOA@MapSelect?3?5Unable?5to?5create?5font@": 8264848,
+    "?HiddenSurface@@3PAVSurface@@A": 8624468,
+    "??0WideWstring@@QAE@ABV0@@Z": 7797264,
+    "?Word_Wrap@MSPrintAnim@@SIHAAVWideWstring@@PAVMSFont@@H@Z": 5958048,
+    "??1WideWstring@@QAE@XZ": 7797328,
+    "??4Wstring@@QAEAAV0@PBD@Z": 7789504,
+    "?Find_Sound@MapChoice@@QAEPAVMSSfxEntry@@ABVWstring@@@Z": 5966208,
+    "?Play@MSSfxEntry@@QAEXXZ": 5969616,
+    "??4Wstring@@QAEAAV0@ABV0@@Z": 7789616,
+    "??3@YAXPAX@Z": 7871803,
+    "_$E5": 5829408,
+    "_$E8": 5829440,
+    "_$E11": 5829488,
+    "_$E14": 5829520,
+    "_$E17": 5829552,
+    "_$E20": 5829584,
+    "_$E23": 5829616,
+    "_$E26": 5829648,
+    "_$E29": 5829712,
+    "_$E32": 5829760,
+    "_$E35": 5829808,
+    "_$E38": 5829856,
+    "_$E41": 5829872,
+    "?Map_Selection@@YIPBDPAVScenarioClass@@@Z": 5829904,
+    "??_GMapSelect@@UAEPAXI@Z": 5832096,
+    "??_R0?AVMSEngine@@@8": 8264552,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVMapSelect@@@8": 8264576,
+    "?Do_Custom_Draw@MSEngine@@UAEXPAVSurface@@@Z": 5832080,
+    "?Map_Select_Advance@@YIPBDPAVScenarioClass@@PBD@Z": 5830176,
+    "?Process_Idle@MapSelect@@EAEXXZ": 5831872,
+    "?Process_Input@MapSelect@@AAEPBDPAVMapStage@@@Z": 5831920,
+    "?Play_Sound@MapSelect@@AAEXABVWstring@@@Z": 5831936,
+    "?Queue_Voice@MapSelect@@AAEXABVWstring@@H@Z": 5831984,
+    "?Start_Voice@MapSelect@@AAEXABVWstring@@@Z": 5832048,
+    "?Stop_Voice@MapSelect@@AAEX_N@Z": 5832064,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056
+  },
+  "regions": [
+    {
+      "entry": 5829408,
+      "method": "0058f320",
+      "body_bytes": 23,
+      "body_sha256": "75517acfde243a104768c2896985063d0d76d31562a5346a790d34afcfc10456",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "459e7bd62ae0025e5f192ad47db8d2789406b6ec56c8686cbe6cf39236c998cc",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947184,
+          "addend": 0,
+          "resolved": 10947184
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947184,
+          "addend": 4,
+          "resolved": 10947188
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947184,
+          "addend": 8,
+          "resolved": 10947192
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10947184,
+          "addend": 12,
+          "resolved": 10947196
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829408,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829440,
+      "method": "0058f340",
+      "body_bytes": 40,
+      "body_sha256": "05e4882d1d8127b242de664b49a514122584560f90c3c714428d56428e7079d0",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "2d264694bb898e493437fedee4ec6d43728bc89455e126d19e92a8de586cf849",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 2043487
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294095026
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947208,
+          "addend": 0,
+          "resolved": 10947208
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829440,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829488,
+      "method": "0058f370",
+      "body_bytes": 19,
+      "body_sha256": "dc3aed895b39a006bc1d16db082d966597fb221179f79d64104e7a2f188fe4a6",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "6b056b269e949bf6f34fb64c2dde126574b673a59b43b117020c019160295aef",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947208,
+          "addend": 0,
+          "resolved": 10947208
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 8020088,
+          "addend": 0,
+          "resolved": 8020088
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10947280,
+          "addend": 0,
+          "resolved": 10947280
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829488,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829520,
+      "method": "0058f390",
+      "body_bytes": 19,
+      "body_sha256": "fc0dcc8a0a382f478be0c7e8eef9700dc2ad38d5c1389f1958151209880fc7e8",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8d88ad0f9314b1ec71f9c14c3600f6e3e89c05122daa9e7e18fc7b801eb36629",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10947280,
+          "addend": 0,
+          "resolved": 10947280
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 10947264,
+          "addend": 0,
+          "resolved": 10947264
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829520,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829552,
+      "method": "0058f3b0",
+      "body_bytes": 19,
+      "body_sha256": "fca19bd72b7e19fa267b2f7a5569f13958202e1489132c4746b376c72df729d6",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "7eea67c58f03b10c6a270224672b263bdb8ba40a820ae4c13824a50500dde67a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020096,
+          "addend": 0,
+          "resolved": 8020096
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 10947256,
+          "addend": 0,
+          "resolved": 10947256
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829552,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829584,
+      "method": "0058f3d0",
+      "body_bytes": 19,
+      "body_sha256": "aa9bbfe4756801e7d66c39e73295520f18997baff93a95fdc1fbf1617dbe4ef9",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9480436f3f9b5ef334178ef03adaeaaecd860d3bb609bac57e58fd19d411797e",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020096,
+          "addend": 0,
+          "resolved": 8020096
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10947216,
+          "addend": 0,
+          "resolved": 10947216
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829584,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829616,
+      "method": "0058f3f0",
+      "body_bytes": 19,
+      "body_sha256": "6a71285788c367ac286a018981644a323afc566d6cbecf76306f55c4f3bb3654",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "0502c4cbe2cea11820f48f5d46abf7b2271e5b8f5fa8e08beb5a4fb12b8df8ab",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8020096,
+          "addend": 0,
+          "resolved": 8020096
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10947176,
+          "addend": 0,
+          "resolved": 10947176
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829648,
+      "method": "0058f410",
+      "body_bytes": 49,
+      "body_sha256": "8dde889d0fb5820fbf38e6a03989a2e6a185990cad266456898771d25f69e9e8",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "38c33861bf168dc305310ee9dfea532aa3254ce5bca135322b815c01e760de81",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10947176,
+          "addend": 0,
+          "resolved": 10947176
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10947216,
+          "addend": 0,
+          "resolved": 10947216
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 4294095097
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947208,
+          "addend": 0,
+          "resolved": 10947208
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2030805
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947288,
+          "addend": 0,
+          "resolved": 10947288
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829712,
+      "method": "0058f450",
+      "body_bytes": 33,
+      "body_sha256": "cdf50171d843e94db86a01a0687d6d084b13e04a9e33e580e00cced8b3616594",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "c5803355f27d566ce1d371b064062db8dbb5433d1352d5e12874be55066af314",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947288,
+          "addend": 0,
+          "resolved": 10947288
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294095177
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 10947224,
+          "addend": 0,
+          "resolved": 10947224
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829712,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829760,
+      "method": "0058f480",
+      "body_bytes": 44,
+      "body_sha256": "678ba4e91c72e7190ac98332a49aff04121795a41d482e13235332ddede0ef84",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "9d6931ae93a49677146f1ad6cb96aa1e7aa2776bf2b3e7b38e9bd2bf06ed1387",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947288,
+          "addend": 0,
+          "resolved": 10947288
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10947208,
+          "addend": 0,
+          "resolved": 10947208
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294095118
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 10947248,
+          "addend": 0,
+          "resolved": 10947248
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829808,
+      "method": "0058f4b0",
+      "body_bytes": 39,
+      "body_sha256": "ed5e25c8b0124907c6f640e4a28a852164e5e0079e624b5b4edb7f5bfa52d6da",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "3e1fe4eda7206a0106160d8d236c63695f3e0fcc0224f299f08dbb15c35385dd",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10947288,
+          "addend": 0,
+          "resolved": 10947288
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2030656
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 10947272,
+          "addend": 0,
+          "resolved": 10947272
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829808,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829856,
+      "method": "0058f4e0",
+      "body_bytes": 15,
+      "body_sha256": "741bbd1416db558a5a67099a9090c9538881d2a09c2d4bf90db919c623366fab",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "82d8c9a24a84ea33ace6778f36e680c26e35f20a3519687cdab4a00df8f8c577",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E38",
+      "symbol_prefix": "_$E38",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10947200,
+          "addend": 0,
+          "resolved": 10947200
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10947200,
+          "addend": 2,
+          "resolved": 10947202
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829856,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829872,
+      "method": "0058f4f0",
+      "body_bytes": 18,
+      "body_sha256": "1e6bd2b8cece42604f07851fb273cee1b90da5d643715b5d8b31807367379a99",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "4e851c3c23ac8cee92c3649907df339f63604fa85e20ee3c2b971bf965b56478",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E41",
+      "symbol_prefix": "_$E41",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947232,
+          "addend": 0,
+          "resolved": 10947232
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947232,
+          "addend": 4,
+          "resolved": 10947236
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10947232,
+          "addend": 8,
+          "resolved": 10947240
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829872,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5829904,
+      "method": "0058f510",
+      "body_bytes": 268,
+      "body_sha256": "25081e976ae4ccfe5249dfcd05993664c19cc163834b7f8ee6bb65b194a77bf7",
+      "padding_bytes": 4,
+      "full_extent_bytes": 272,
+      "full_extent_sha256": "1fc82092f723c326dbbd7d84f304475fe49279a68fc1be133f2a2789e7a02cb3",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Map_Selection@@YIPBDPAVScenarioClass@@@Z",
+      "symbol_prefix": "?Map_Selection@@YIPBDPAVScenarioClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "??0MSEngine@@QAE@XZ",
+          "target": 5975008,
+          "addend": 0,
+          "resolved": 145085
+        },
+        {
+          "offset": 24,
+          "kind": 20,
+          "symbol": "??0MapChoice@@QAE@XZ",
+          "target": 5963536,
+          "addend": 0,
+          "resolved": 133604
+        },
+        {
+          "offset": 36,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@XZ",
+          "target": 7788816,
+          "addend": 0,
+          "resolved": 1958872
+        },
+        {
+          "offset": 48,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1093356
+        },
+        {
+          "offset": 79,
+          "kind": 6,
+          "symbol": "??_7MapSelect@@6B@",
+          "target": 8020108,
+          "addend": 0,
+          "resolved": 8020108
+        },
+        {
+          "offset": 84,
+          "kind": 20,
+          "symbol": "?Set_Next_Scenario@MapSelect@@QAE_NPAVScenarioClass@@@Z",
+          "target": 5830912,
+          "addend": 0,
+          "resolved": 920
+        },
+        {
+          "offset": 101,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1959015
+        },
+        {
+          "offset": 110,
+          "kind": 20,
+          "symbol": "??1MapChoice@@QAE@XZ",
+          "target": 5963680,
+          "addend": 0,
+          "resolved": 133662
+        },
+        {
+          "offset": 119,
+          "kind": 20,
+          "symbol": "??1MSEngine@@UAE@XZ",
+          "target": 5975152,
+          "addend": 0,
+          "resolved": 145125
+        },
+        {
+          "offset": 139,
+          "kind": 6,
+          "symbol": "??_C@_0BC@PAMP@D?3?2Ra2?2MapSel?4CPP?$AA@",
+          "target": 8264660,
+          "addend": 0,
+          "resolved": 8264660
+        },
+        {
+          "offset": 146,
+          "kind": 6,
+          "symbol": "??_C@_06DN@TXT_OK?$AA@",
+          "target": 8239348,
+          "addend": 0,
+          "resolved": 8239348
+        },
+        {
+          "offset": 154,
+          "kind": 6,
+          "symbol": "??_C@_13ECNF@?$AA?5?$AA?$AA@",
+          "target": 8217844,
+          "addend": 0,
+          "resolved": 8217844
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?LoadString@StringTable@@SIPBGPBDPAPAD0H@Z",
+          "target": 7315136,
+          "addend": 0,
+          "resolved": 1485069
+        },
+        {
+          "offset": 166,
+          "kind": 6,
+          "symbol": "??_C@_0BE@MEDD@MSG?3UnableMapSelect?$AA@",
+          "target": 8264640,
+          "addend": 0,
+          "resolved": 8264640
+        },
+        {
+          "offset": 177,
+          "kind": 6,
+          "symbol": "??_C@_0BC@PAMP@D?3?2Ra2?2MapSel?4CPP?$AA@",
+          "target": 8264660,
+          "addend": 0,
+          "resolved": 8264660
+        },
+        {
+          "offset": 182,
+          "kind": 20,
+          "symbol": "?LoadString@StringTable@@SIPBGPBDPAPAD0H@Z",
+          "target": 7315136,
+          "addend": 0,
+          "resolved": 1485046
+        },
+        {
+          "offset": 192,
+          "kind": 20,
+          "symbol": "?Process@WWMessageBox@@QAEHPBG000_N@Z",
+          "target": 5981872,
+          "addend": 0,
+          "resolved": 151772
+        },
+        {
+          "offset": 226,
+          "kind": 6,
+          "symbol": "??_C@_0CH@CDBG@MapSelect?3?5Scenario?5?9?5?$CFs?0?5Stage?5@",
+          "target": 8264600,
+          "addend": 0,
+          "resolved": 8264600
+        },
+        {
+          "offset": 231,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293358325
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5829904,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5830176,
+      "method": "0058f620",
+      "body_bytes": 247,
+      "body_sha256": "c76dc3e7bc43845ba6f5939c26964e529b0df411e03e38d5b4474487cb7730ac",
+      "padding_bytes": 9,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "6af8771aced29848a8a1d22007d001c190631d71b84bbb9ee98839d0365da10d",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Map_Select_Advance@@YIPBDPAVScenarioClass@@PBD@Z",
+      "symbol_prefix": "?Map_Select_Advance@@YIPBDPAVScenarioClass@@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1958633
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "??0MSEngine@@QAE@XZ",
+          "target": 5975008,
+          "addend": 0,
+          "resolved": 144800
+        },
+        {
+          "offset": 37,
+          "kind": 20,
+          "symbol": "??0MapChoice@@QAE@XZ",
+          "target": 5963536,
+          "addend": 0,
+          "resolved": 133319
+        },
+        {
+          "offset": 49,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@XZ",
+          "target": 7788816,
+          "addend": 0,
+          "resolved": 1958587
+        },
+        {
+          "offset": 61,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1093071
+        },
+        {
+          "offset": 97,
+          "kind": 6,
+          "symbol": "??_7MapSelect@@6B@",
+          "target": 8020108,
+          "addend": 0,
+          "resolved": 8020108
+        },
+        {
+          "offset": 102,
+          "kind": 20,
+          "symbol": "?Advance_Progression@MapSelect@@QAE_NPAVScenarioClass@@ABVWstring@@@Z",
+          "target": 5830432,
+          "addend": 0,
+          "resolved": 150
+        },
+        {
+          "offset": 119,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958725
+        },
+        {
+          "offset": 128,
+          "kind": 20,
+          "symbol": "??1MapChoice@@QAE@XZ",
+          "target": 5963680,
+          "addend": 0,
+          "resolved": 133372
+        },
+        {
+          "offset": 137,
+          "kind": 20,
+          "symbol": "??1MSEngine@@UAE@XZ",
+          "target": 5975152,
+          "addend": 0,
+          "resolved": 144835
+        },
+        {
+          "offset": 146,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958698
+        },
+        {
+          "offset": 166,
+          "kind": 6,
+          "symbol": "??_C@_0BC@PAMP@D?3?2Ra2?2MapSel?4CPP?$AA@",
+          "target": 8264660,
+          "addend": 0,
+          "resolved": 8264660
+        },
+        {
+          "offset": 173,
+          "kind": 6,
+          "symbol": "??_C@_06DN@TXT_OK?$AA@",
+          "target": 8239348,
+          "addend": 0,
+          "resolved": 8239348
+        },
+        {
+          "offset": 181,
+          "kind": 6,
+          "symbol": "??_C@_13ECNF@?$AA?5?$AA?$AA@",
+          "target": 8217844,
+          "addend": 0,
+          "resolved": 8217844
+        },
+        {
+          "offset": 186,
+          "kind": 20,
+          "symbol": "?LoadString@StringTable@@SIPBGPBDPAPAD0H@Z",
+          "target": 7315136,
+          "addend": 0,
+          "resolved": 1484770
+        },
+        {
+          "offset": 193,
+          "kind": 6,
+          "symbol": "??_C@_0BE@MEDD@MSG?3UnableMapSelect?$AA@",
+          "target": 8264640,
+          "addend": 0,
+          "resolved": 8264640
+        },
+        {
+          "offset": 204,
+          "kind": 6,
+          "symbol": "??_C@_0BC@PAMP@D?3?2Ra2?2MapSel?4CPP?$AA@",
+          "target": 8264660,
+          "addend": 0,
+          "resolved": 8264660
+        },
+        {
+          "offset": 209,
+          "kind": 20,
+          "symbol": "?LoadString@StringTable@@SIPBGPBDPAPAD0H@Z",
+          "target": 7315136,
+          "addend": 0,
+          "resolved": 1484747
+        },
+        {
+          "offset": 219,
+          "kind": 20,
+          "symbol": "?Process@WWMessageBox@@QAEHPBG000_N@Z",
+          "target": 5981872,
+          "addend": 0,
+          "resolved": 151473
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5830176,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5830432,
+      "method": "0058f720",
+      "body_bytes": 472,
+      "body_sha256": "0b9122b0dc9296af84b47698a34e654fc53e7e945eccf101b4827bf9f0f3294e",
+      "padding_bytes": 8,
+      "full_extent_bytes": 480,
+      "full_extent_sha256": "88f9adeea49e93e563661522715f717112d9aa3dc0098ecc9fc79a80b1502633",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Advance_Progression@MapSelect@@QAE_NPAVScenarioClass@@ABVWstring@@@Z",
+      "symbol_prefix": "?Advance_Progression@MapSelect@@QAE_NPAVScenarioClass@@ABVWstring@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 24,
+          "kind": 20,
+          "symbol": "??8Wstring@@QBE_NPBD@Z",
+          "target": 7789056,
+          "addend": 0,
+          "resolved": 1958596
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "?HouseTypes@@3V?$DynamicVectorClass@PAVHouseTypeClass@@@@A",
+          "target": 10706184,
+          "addend": 4,
+          "resolved": 10706188
+        },
+        {
+          "offset": 49,
+          "kind": 6,
+          "symbol": "?Sides@@3V?$DynamicVectorClass@PAVSideClass@@@@A",
+          "target": 8806832,
+          "addend": 4,
+          "resolved": 8806836
+        },
+        {
+          "offset": 67,
+          "kind": 6,
+          "symbol": "??_C@_0BK@IJFD@MapSelect?3?5Invalid?5side?$CB?6?$AA@",
+          "target": 8264772,
+          "addend": 0,
+          "resolved": 8264772
+        },
+        {
+          "offset": 72,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357956
+        },
+        {
+          "offset": 96,
+          "kind": 6,
+          "symbol": "??_C@_0BE@FOP@MapSelect?3?5Side?5?$CFs?6?$AA@",
+          "target": 8264752,
+          "addend": 0,
+          "resolved": 8264752
+        },
+        {
+          "offset": 101,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357927
+        },
+        {
+          "offset": 114,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1958282
+        },
+        {
+          "offset": 129,
+          "kind": 20,
+          "symbol": "?Initialize@MapChoice@@QAE_NABVWstring@@@Z",
+          "target": 5963824,
+          "addend": 0,
+          "resolved": 133259
+        },
+        {
+          "offset": 143,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958445
+        },
+        {
+          "offset": 154,
+          "kind": 20,
+          "symbol": "?Deinit@MapChoice@@QAEXXZ",
+          "target": 5965616,
+          "addend": 0,
+          "resolved": 135026
+        },
+        {
+          "offset": 159,
+          "kind": 6,
+          "symbol": "??_C@_0CK@OJAI@MapSelect?3?5Unable?5to?5initialize?5@",
+          "target": 8264708,
+          "addend": 0,
+          "resolved": 8264708
+        },
+        {
+          "offset": 164,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357864
+        },
+        {
+          "offset": 194,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_ID@MapChoice@@QAEPAVMapStage@@G@Z",
+          "target": 5966160,
+          "addend": 0,
+          "resolved": 135530
+        },
+        {
+          "offset": 207,
+          "kind": 20,
+          "symbol": "?Deinit@MapChoice@@QAEXXZ",
+          "target": 5965616,
+          "addend": 0,
+          "resolved": 134973
+        },
+        {
+          "offset": 212,
+          "kind": 6,
+          "symbol": "??_C@_0BL@LGCB@MapSelect?3?5Invalid?5stage?$CB?6?$AA@",
+          "target": 8264680,
+          "addend": 0,
+          "resolved": 8264680
+        },
+        {
+          "offset": 217,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357811
+        },
+        {
+          "offset": 237,
+          "kind": 6,
+          "symbol": "??_C@_00A@?$AA@",
+          "target": 8635740,
+          "addend": 0,
+          "resolved": 8635740
+        },
+        {
+          "offset": 244,
+          "kind": 20,
+          "symbol": "?Set_Scenario_Name@ScenarioClass@@QAEXPBD@Z",
+          "target": 6678320,
+          "addend": 0,
+          "resolved": 847640
+        },
+        {
+          "offset": 275,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_Name@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z",
+          "target": 5965808,
+          "addend": 0,
+          "resolved": 135097
+        },
+        {
+          "offset": 290,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@ABV0@@Z",
+          "target": 7788928,
+          "addend": 0,
+          "resolved": 1958202
+        },
+        {
+          "offset": 299,
+          "kind": 20,
+          "symbol": "?toLower@Wstring@@QAEXXZ",
+          "target": 7794208,
+          "addend": 0,
+          "resolved": 1963473
+        },
+        {
+          "offset": 313,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@ABV0@@Z",
+          "target": 7788928,
+          "addend": 0,
+          "resolved": 1958179
+        },
+        {
+          "offset": 322,
+          "kind": 20,
+          "symbol": "?toLower@Wstring@@QAEXXZ",
+          "target": 7794208,
+          "addend": 0,
+          "resolved": 1963450
+        },
+        {
+          "offset": 340,
+          "kind": 20,
+          "symbol": "??8Wstring@@QBE_NABV0@@Z",
+          "target": 7789168,
+          "addend": 0,
+          "resolved": 1958392
+        },
+        {
+          "offset": 353,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958235
+        },
+        {
+          "offset": 362,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958226
+        },
+        {
+          "offset": 380,
+          "kind": 20,
+          "symbol": "?text@Wstring@@QBEPADXZ",
+          "target": 7792432,
+          "addend": 0,
+          "resolved": 1961616
+        },
+        {
+          "offset": 392,
+          "kind": 20,
+          "symbol": "?Set_Scenario_Name@ScenarioClass@@QAEXPBD@Z",
+          "target": 6678320,
+          "addend": 0,
+          "resolved": 847492
+        },
+        {
+          "offset": 400,
+          "kind": 20,
+          "symbol": "?Get_Stage_ID@MapChoice@@QAEFPAVMapStage@@@Z",
+          "target": 5966192,
+          "addend": 0,
+          "resolved": 135356
+        },
+        {
+          "offset": 416,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958172
+        },
+        {
+          "offset": 425,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958163
+        },
+        {
+          "offset": 432,
+          "kind": 20,
+          "symbol": "?Deinit@MapChoice@@QAEXXZ",
+          "target": 5965616,
+          "addend": 0,
+          "resolved": 134748
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5830432,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5830912,
+      "method": "0058f900",
+      "body_bytes": 283,
+      "body_sha256": "0c7c7d6c09b3bd2ef3a6eec699c311c33be6ad96a876221680246c754925a7ff",
+      "padding_bytes": 5,
+      "full_extent_bytes": 288,
+      "full_extent_sha256": "7a5713685e0f42cb67d47335b0f2ba1bfad23d691efa618ff4eade5198b6acc3",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Next_Scenario@MapSelect@@QAE_NPAVScenarioClass@@@Z",
+      "symbol_prefix": "?Set_Next_Scenario@MapSelect@@QAE_NPAVScenarioClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?Init@MapSelect@@AAE_NPAVScenarioClass@@@Z",
+          "target": 5831200,
+          "addend": 0,
+          "resolved": 273
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "?ScenarioSaveNameSet@@3_NA",
+          "target": 10939344,
+          "addend": 0,
+          "resolved": 10939344
+        },
+        {
+          "offset": 46,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1957870
+        },
+        {
+          "offset": 61,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_Scenario@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z",
+          "target": 5965984,
+          "addend": 0,
+          "resolved": 135007
+        },
+        {
+          "offset": 72,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1958036
+        },
+        {
+          "offset": 80,
+          "kind": 6,
+          "symbol": "??_C@_0BG@CNCJ@MapSelect?3?5Stage?3?5?$CFs?6?$AA@",
+          "target": 8264824,
+          "addend": 0,
+          "resolved": 8264824
+        },
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357463
+        },
+        {
+          "offset": 98,
+          "kind": 20,
+          "symbol": "??9Wstring@@QBE_NPBD@Z",
+          "target": 7789280,
+          "addend": 0,
+          "resolved": 1958266
+        },
+        {
+          "offset": 111,
+          "kind": 6,
+          "symbol": "??_C@_07PBGF@LOADING?$AA@",
+          "target": 8264816,
+          "addend": 0,
+          "resolved": 8264816
+        },
+        {
+          "offset": 116,
+          "kind": 6,
+          "symbol": "?Theme@@3VThemeClass@@A",
+          "target": 10706296,
+          "addend": 0,
+          "resolved": 10706296
+        },
+        {
+          "offset": 121,
+          "kind": 20,
+          "symbol": "?From_Name@ThemeClass@@QBE?AW4ThemeType@@PBD@Z",
+          "target": 7243024,
+          "addend": 0,
+          "resolved": 1411987
+        },
+        {
+          "offset": 127,
+          "kind": 6,
+          "symbol": "?Theme@@3VThemeClass@@A",
+          "target": 10706296,
+          "addend": 0,
+          "resolved": 10706296
+        },
+        {
+          "offset": 132,
+          "kind": 20,
+          "symbol": "?Play_Song@ThemeClass@@QAEHW4ThemeType@@@Z",
+          "target": 7241392,
+          "addend": 0,
+          "resolved": 1410344
+        },
+        {
+          "offset": 142,
+          "kind": 20,
+          "symbol": "?text@Wstring@@QBEPADXZ",
+          "target": 7792432,
+          "addend": 0,
+          "resolved": 1961374
+        },
+        {
+          "offset": 154,
+          "kind": 6,
+          "symbol": "??_C@_0N@EEFE@Selected?5?$CFs?6?$AA@",
+          "target": 8264800,
+          "addend": 0,
+          "resolved": 8264800
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357389
+        },
+        {
+          "offset": 172,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1957744
+        },
+        {
+          "offset": 184,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_Name@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z",
+          "target": 5965808,
+          "addend": 0,
+          "resolved": 134708
+        },
+        {
+          "offset": 195,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1957913
+        },
+        {
+          "offset": 208,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@ABV0@@Z",
+          "target": 7788928,
+          "addend": 0,
+          "resolved": 1957804
+        },
+        {
+          "offset": 217,
+          "kind": 20,
+          "symbol": "?length@Wstring@@QBEIXZ",
+          "target": 7792544,
+          "addend": 0,
+          "resolved": 1961411
+        },
+        {
+          "offset": 230,
+          "kind": 20,
+          "symbol": "?get@Wstring@@QBEPADXZ",
+          "target": 7792368,
+          "addend": 0,
+          "resolved": 1961222
+        },
+        {
+          "offset": 238,
+          "kind": 20,
+          "symbol": "?Set_Scenario_Name@ScenarioClass@@QAEXPBD@Z",
+          "target": 6678320,
+          "addend": 0,
+          "resolved": 847166
+        },
+        {
+          "offset": 246,
+          "kind": 20,
+          "symbol": "?Get_Stage_ID@MapChoice@@QAEFPAVMapStage@@@Z",
+          "target": 5966192,
+          "addend": 0,
+          "resolved": 135030
+        },
+        {
+          "offset": 262,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1957846
+        },
+        {
+          "offset": 269,
+          "kind": 20,
+          "symbol": "?Deinit@MapSelect@@AAEXXZ",
+          "target": 5831776,
+          "addend": 0,
+          "resolved": 591
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5830912,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5831200,
+      "method": "0058fa20",
+      "body_bytes": 564,
+      "body_sha256": "e47d8c0b486412bd21cca6c3ee605bf7d5f50e09068d0621076f27ae0cdbfbd6",
+      "padding_bytes": 12,
+      "full_extent_bytes": 576,
+      "full_extent_sha256": "ce4ebc1cd2a457865f9eaf110f2d3300affc6fd842660331699f98a1902f301b",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init@MapSelect@@AAE_NPAVScenarioClass@@@Z",
+      "symbol_prefix": "?Init@MapSelect@@AAE_NPAVScenarioClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "??_C@_0CG@KML@MapSelect?3?5Invalid?5Scenario?5poin@",
+          "target": 8264884,
+          "addend": 0,
+          "resolved": 8264884
+        },
+        {
+          "offset": 43,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357217
+        },
+        {
+          "offset": 70,
+          "kind": 6,
+          "symbol": "?HouseTypes@@3V?$DynamicVectorClass@PAVHouseTypeClass@@@@A",
+          "target": 10706184,
+          "addend": 4,
+          "resolved": 10706188
+        },
+        {
+          "offset": 85,
+          "kind": 6,
+          "symbol": "?Sides@@3V?$DynamicVectorClass@PAVSideClass@@@@A",
+          "target": 8806832,
+          "addend": 4,
+          "resolved": 8806836
+        },
+        {
+          "offset": 97,
+          "kind": 6,
+          "symbol": "??_C@_0BK@IJFD@MapSelect?3?5Invalid?5side?$CB?6?$AA@",
+          "target": 8264772,
+          "addend": 0,
+          "resolved": 8264772
+        },
+        {
+          "offset": 102,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357158
+        },
+        {
+          "offset": 126,
+          "kind": 6,
+          "symbol": "??_C@_0BE@FOP@MapSelect?3?5Side?5?$CFs?6?$AA@",
+          "target": 8264752,
+          "addend": 0,
+          "resolved": 8264752
+        },
+        {
+          "offset": 131,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357129
+        },
+        {
+          "offset": 144,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1957484
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?Initialize@MapChoice@@QAE_NABVWstring@@@Z",
+          "target": 5963824,
+          "addend": 0,
+          "resolved": 132461
+        },
+        {
+          "offset": 173,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1957647
+        },
+        {
+          "offset": 184,
+          "kind": 20,
+          "symbol": "?Deinit@MapChoice@@QAEXXZ",
+          "target": 5965616,
+          "addend": 0,
+          "resolved": 134228
+        },
+        {
+          "offset": 189,
+          "kind": 6,
+          "symbol": "??_C@_0CK@OJAI@MapSelect?3?5Unable?5to?5initialize?5@",
+          "target": 8264708,
+          "addend": 0,
+          "resolved": 8264708
+        },
+        {
+          "offset": 194,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293357066
+        },
+        {
+          "offset": 225,
+          "kind": 20,
+          "symbol": "??0Wstring@@QAE@PBD@Z",
+          "target": 7788832,
+          "addend": 0,
+          "resolved": 1957403
+        },
+        {
+          "offset": 237,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_Scenario@MapChoice@@QAEPAVMapStage@@ABVWstring@@@Z",
+          "target": 5965984,
+          "addend": 0,
+          "resolved": 134543
+        },
+        {
+          "offset": 248,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1957572
+        },
+        {
+          "offset": 257,
+          "kind": 6,
+          "symbol": "??_C@_0BL@LGCB@MapSelect?3?5Invalid?5stage?$CB?6?$AA@",
+          "target": 8264680,
+          "addend": 0,
+          "resolved": 8264680
+        },
+        {
+          "offset": 266,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2041065
+        },
+        {
+          "offset": 282,
+          "kind": 20,
+          "symbol": "??0MSFont@@QAE@_N@Z",
+          "target": 5979968,
+          "addend": 0,
+          "resolved": 148482
+        },
+        {
+          "offset": 301,
+          "kind": 6,
+          "symbol": "??_C@_0CD@KLOA@MapSelect?3?5Unable?5to?5create?5font@",
+          "target": 8264848,
+          "addend": 0,
+          "resolved": 8264848
+        },
+        {
+          "offset": 306,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293356954
+        },
+        {
+          "offset": 316,
+          "kind": 20,
+          "symbol": "?Deinit@MapSelect@@AAEXXZ",
+          "target": 5831776,
+          "addend": 0,
+          "resolved": 256
+        },
+        {
+          "offset": 334,
+          "kind": 6,
+          "symbol": "?HiddenSurface@@3PAVSurface@@A",
+          "target": 8624468,
+          "addend": 0,
+          "resolved": 8624468
+        },
+        {
+          "offset": 358,
+          "kind": 6,
+          "symbol": "?HiddenSurface@@3PAVSurface@@A",
+          "target": 8624468,
+          "addend": 0,
+          "resolved": 8624468
+        },
+        {
+          "offset": 450,
+          "kind": 20,
+          "symbol": "??0WideWstring@@QAE@ABV0@@Z",
+          "target": 7797264,
+          "addend": 0,
+          "resolved": 1965610
+        },
+        {
+          "offset": 472,
+          "kind": 20,
+          "symbol": "?Word_Wrap@MSPrintAnim@@SIHAAVWideWstring@@PAVMSFont@@H@Z",
+          "target": 5958048,
+          "addend": 0,
+          "resolved": 126372
+        },
+        {
+          "offset": 482,
+          "kind": 20,
+          "symbol": "?Find_Stage_By_ID@MapChoice@@QAEPAVMapStage@@G@Z",
+          "target": 5966160,
+          "addend": 0,
+          "resolved": 134474
+        },
+        {
+          "offset": 493,
+          "kind": 20,
+          "symbol": "??1WideWstring@@QAE@XZ",
+          "target": 7797328,
+          "addend": 0,
+          "resolved": 1965631
+        },
+        {
+          "offset": 509,
+          "kind": 20,
+          "symbol": "??4Wstring@@QAEAAV0@PBD@Z",
+          "target": 7789504,
+          "addend": 0,
+          "resolved": 1957791
+        },
+        {
+          "offset": 518,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1091590
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831200,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5831776,
+      "method": "0058fc60",
+      "body_bytes": 91,
+      "body_sha256": "d48f13fdeba88e1a9bdad908bc7514b8d8dd3b2fc68676fc7e44b3f057eae951",
+      "padding_bytes": 5,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "d58959baffd196c28e78e10f3bd28fa156bc7b13c12dba32abc86d5c25c31672",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Deinit@MapSelect@@AAEXXZ",
+      "symbol_prefix": "?Deinit@MapSelect@@AAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "?Deinit@MapChoice@@QAEXXZ",
+          "target": 5965616,
+          "addend": 0,
+          "resolved": 133751
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831776,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5831872,
+      "method": "0058fcc0",
+      "body_bytes": 42,
+      "body_sha256": "bc3973b61bfcd5c3df3b1a78ac894b79b42088b1512d2e43e0934a3a37fe3d81",
+      "padding_bytes": 6,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "0935e183db2e4df6dae5a9332d7cce9c17af2b5f1d8c67b2ec861d9df35e08fe",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Process_Idle@MapSelect@@EAEXXZ",
+      "symbol_prefix": "?Process_Idle@MapSelect@@EAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "??9Wstring@@QBE_NPBD@Z",
+          "target": 7789280,
+          "addend": 0,
+          "resolved": 1957392
+        },
+        {
+          "offset": 36,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1091400
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831872,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5831920,
+      "method": "0058fcf0",
+      "body_bytes": 5,
+      "body_sha256": "5fed5afb29946811bf02359627a94bc01d08d31b779528feaadde3866af9c855",
+      "padding_bytes": 11,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "3004f92f58d17d5816db8b502d475d818e57c2ba54e31a90c4f95edece32ad1b",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Process_Input@MapSelect@@AAEPBDPAVMapStage@@@Z",
+      "symbol_prefix": "?Process_Input@MapSelect@@AAEPBDPAVMapStage@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831920,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    },
+    {
+      "entry": 5831936,
+      "method": "0058fd00",
+      "body_bytes": 46,
+      "body_sha256": "da0f8debed0203e47350f1d06b0a6054efe603ce576ac1272024fc7355123eff",
+      "padding_bytes": 2,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "53067ad8ca6b253a0cda4ac5fae26f7a065131aa81827216b927531128308179",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Play_Sound@MapSelect@@AAEXABVWstring@@@Z",
+      "symbol_prefix": "?Play_Sound@MapSelect@@AAEXABVWstring@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "??9Wstring@@QBE_NPBD@Z",
+          "target": 7789280,
+          "addend": 0,
+          "resolved": 1957327
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?Find_Sound@MapChoice@@QAEPAVMSSfxEntry@@ABVWstring@@@Z",
+          "target": 5966208,
+          "addend": 0,
+          "resolved": 134242
+        },
+        {
+          "offset": 37,
+          "kind": 20,
+          "symbol": "?Play@MSSfxEntry@@QAEXXZ",
+          "target": 5969616,
+          "addend": 0,
+          "resolved": 137639
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831936,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5831984,
+      "method": "0058fd30",
+      "body_bytes": 60,
+      "body_sha256": "851df4b363d33ddbdab15cf61e94441ef618a7af6e8be17659b5534daf89c256",
+      "padding_bytes": 4,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "d49c6c284083c781e9b4b20ee89fd5597fd65be313e77a5cf2a5cd5efa8418a6",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Queue_Voice@MapSelect@@AAEXABVWstring@@H@Z",
+      "symbol_prefix": "?Queue_Voice@MapSelect@@AAEXABVWstring@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 18,
+          "kind": 20,
+          "symbol": "??4Wstring@@QAEAAV0@ABV0@@Z",
+          "target": 7789616,
+          "addend": 0,
+          "resolved": 1957610
+        },
+        {
+          "offset": 27,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1091297
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5831984,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5832048,
+      "method": "0058fd70",
+      "body_bytes": 3,
+      "body_sha256": "e598d0c3ba86d917b177d7adde0556aa99bc355543c57aee0a3e50b684dd7e99",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c4e48398aa494fd8abf1c3e8e6cc058bcdca3836fdfe6744b7d353c518e1c019",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Start_Voice@MapSelect@@AAEXABVWstring@@@Z",
+      "symbol_prefix": "?Start_Voice@MapSelect@@AAEXABVWstring@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5832048,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    },
+    {
+      "entry": 5832064,
+      "method": "0058fd80",
+      "body_bytes": 3,
+      "body_sha256": "e598d0c3ba86d917b177d7adde0556aa99bc355543c57aee0a3e50b684dd7e99",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c4e48398aa494fd8abf1c3e8e6cc058bcdca3836fdfe6744b7d353c518e1c019",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Stop_Voice@MapSelect@@AAEX_N@Z",
+      "symbol_prefix": "?Stop_Voice@MapSelect@@AAEX_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5832064,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    },
+    {
+      "entry": 5832080,
+      "method": "58fd90",
+      "body_bytes": 3,
+      "body_sha256": "e598d0c3ba86d917b177d7adde0556aa99bc355543c57aee0a3e50b684dd7e99",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c4e48398aa494fd8abf1c3e8e6cc058bcdca3836fdfe6744b7d353c518e1c019",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Do_Custom_Draw@MSEngine@@UAEXPAVSurface@@@Z",
+      "symbol_prefix": "?Do_Custom_Draw@MSEngine@@UAEXPAVSurface@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5832080,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-09"
+    },
+    {
+      "entry": 5832096,
+      "method": "0058fda0",
+      "body_bytes": 51,
+      "body_sha256": "ab661cacf947c59f475543f8b5bbc713a39bb93c5b613485ebf0bb9a0198a110",
+      "padding_bytes": 13,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "7af5eab8a6cc5786829ddd054302bc657e1c5c4a21084898047b665b41322e6a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GMapSelect@@UAEPAXI@Z",
+      "symbol_prefix": "??_GMapSelect@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 20,
+          "symbol": "??1Wstring@@QAE@XZ",
+          "target": 7789024,
+          "addend": 0,
+          "resolved": 1956914
+        },
+        {
+          "offset": 18,
+          "kind": 20,
+          "symbol": "??1MapChoice@@QAE@XZ",
+          "target": 5963680,
+          "addend": 0,
+          "resolved": 131562
+        },
+        {
+          "offset": 25,
+          "kind": 20,
+          "symbol": "??1MSEngine@@UAE@XZ",
+          "target": 5975152,
+          "addend": 0,
+          "resolved": 143027
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 2039665
+        }
+      ],
+      "source_sha256": "4339ccc8bff0a67222d2dad0578a1542e07d14a00dc6d2a6c5ad4a61b0c98baa",
+      "source": "src/mapsel.cpp",
+      "population": "rebuild-mapsel",
+      "source_order": 5832096,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

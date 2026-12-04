@@ -1,0 +1,707 @@
+{
+  "id": "rebuild-vqalib-drawer",
+  "population": {
+    "id": "rebuild-vqalib-drawer",
+    "inventory_sha256": "f6150dab555d7f27ae4e8c333f10271885f5fc28062053b092e96b863174e243",
+    "gaps_sha256": "aa711cc35b13d2ea6f58112850d12f825aa9a4739ed90c1b25475c240129fbd6",
+    "historical_population_sha256": "f265bdca8968106be7ebfac0291941db3c71f636b1acb19f05c02d39022aaaa1",
+    "historical_acceptance_sha256": "57926ce1b8a141cf3f39944a10f41d8be136a21fd639ed29ebfcc1d1d98894c0"
+  },
+  "references": {
+    "?UnVQ_Nop@@YAXPAE00KKK@Z": 7832624,
+    "?PageFlip_Nop@@YIJPAU_VQAHandle@@@Z": 7832640,
+    "?DrawFrame_MCGA@@YIJPAU_VQAHandle@@@Z": 7830608,
+    "?PageFlip_MCGA@@YIJPAU_VQAHandle@@@Z": 7832256,
+    "?DrawFrame_MCGABuf@@YIJPAU_VQAHandle@@@Z": 7832400,
+    "?PageFlip_MCGABuf@@YIJPAU_VQAHandle@@@Z": 7832480,
+    "?UnVQ1_C4_4x4@@YAXPAE00KKK@Z": 7851888,
+    "?UnVQ2_C4_4x4@@YAXPAE00KKK@Z": 7852224,
+    "_ASM_UnVQ1_C1_4x4": 7864792,
+    "?UnVQ2_C1_4x4@@YAXPAE00KKK@Z": 7850960,
+    "_ASM_UnVQ_4x4": 7864294,
+    "?UnVQ2_C0_4x4_KEY@@YAXPAE00KKK@Z": 7855504,
+    "?UnVQ2_C0_4x4_TRANS_HALF@@YAXPAE00KKK@Z": 7856544,
+    "?UnVQ2_C0_4x4_TRANS@@YAXPAE00KKK@Z": 7854400,
+    "_ASM_UnVQ_4x4_HALF": 7864484,
+    "?UnVQ1_C4_4x2@@YAXPAE00KKK@Z": 7853168,
+    "?UnVQ2_C4_4x2@@YAXPAE00KKK@Z": 7853488,
+    "_ASM_UnVQ_4x2": 7864144,
+    "?UnVQ2_C0_4x2_KEY@@YAXPAE00KKK@Z": 7858656,
+    "?UnVQ2_C0_4x2_TRANS@@YAXPAE00KKK@Z": 7857584,
+    "?Select_Frame@@YIJPAU_VQAHandleP@@@Z": 7830672,
+    "?Prepare_Frame@@YIXPAU_VQAHandleP@@@Z": 7832048,
+    "?VQA_SetTimer@@YIXPAU_VQAHandleP@@J@Z": 7850784,
+    "?VQA_GetTime@@YIKPAU_VQAHandleP@@@Z": 7850864,
+    "?VQA_ComputeDesiredFrame@@YIJPAU_VQAHandleP@@PAU_VQAConfig@@PAU_VQADrawer@@PAU_VQAFrameNode@@K@Z": 7831600,
+    "_VQA_LCW_Uncompress": 7869419,
+    "?VQA_DispatchFrameChunks@@YIXPAU_VQAHandleP@@J@Z": 7830080,
+    "?VQA_StepTimer@@YIXPAU_VQAHandleP@@J@Z": 7850848,
+    "?VQA_UnVQFrame@@YIXPAU_VQAHandleP@@PAU_VQAFrameNode@@@Z": 7830352,
+    "?VQA_ResetLastFrameNum@@YIJPAU_VQAHandle@@@Z": 7829616,
+    "?VQA_Configure_Drawer@@YIJPAU_VQAHandleP@@@Z": 7829632
+  },
+  "regions": [
+    {
+      "entry": 7829616,
+      "method": "00777870",
+      "body_bytes": 10,
+      "body_sha256": "d5f8937e1ba7c498a25b6ae490ccb34bd7fcefddaf3a8aa1e7f2be18aea63ed3",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "2e85b35b025ef20eed3820b46fcefae8d94961eff471728bf59302c4375660a8",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VQA_ResetLastFrameNum@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?VQA_ResetLastFrameNum@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7829616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7829632,
+      "method": "00777880",
+      "body_bytes": 447,
+      "body_sha256": "5ac9116d9025c1a0e206590690d9c3b22c10dc03a4255005997b96d54e010869",
+      "padding_bytes": 1,
+      "full_extent_bytes": 448,
+      "full_extent_sha256": "c58ac1657f74df9500c7d9acea89000bc807f0f7dc1010eca07a2218023b5d23",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VQA_Configure_Drawer@@YIJPAU_VQAHandleP@@@Z",
+      "symbol_prefix": "?VQA_Configure_Drawer@@YIJPAU_VQAHandleP@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 79,
+          "kind": 6,
+          "symbol": "?UnVQ_Nop@@YAXPAE00KKK@Z",
+          "target": 7832624,
+          "addend": 0,
+          "resolved": 7832624
+        },
+        {
+          "offset": 115,
+          "kind": 6,
+          "symbol": "?PageFlip_Nop@@YIJPAU_VQAHandle@@@Z",
+          "target": 7832640,
+          "addend": 0,
+          "resolved": 7832640
+        },
+        {
+          "offset": 127,
+          "kind": 6,
+          "symbol": "?DrawFrame_MCGA@@YIJPAU_VQAHandle@@@Z",
+          "target": 7830608,
+          "addend": 0,
+          "resolved": 7830608
+        },
+        {
+          "offset": 137,
+          "kind": 6,
+          "symbol": "?PageFlip_MCGA@@YIJPAU_VQAHandle@@@Z",
+          "target": 7832256,
+          "addend": 0,
+          "resolved": 7832256
+        },
+        {
+          "offset": 149,
+          "kind": 6,
+          "symbol": "?DrawFrame_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+          "target": 7832400,
+          "addend": 0,
+          "resolved": 7832400
+        },
+        {
+          "offset": 159,
+          "kind": 6,
+          "symbol": "?PageFlip_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+          "target": 7832480,
+          "addend": 0,
+          "resolved": 7832480
+        },
+        {
+          "offset": 215,
+          "kind": 6,
+          "symbol": "?UnVQ1_C4_4x4@@YAXPAE00KKK@Z",
+          "target": 7851888,
+          "addend": 0,
+          "resolved": 7851888
+        },
+        {
+          "offset": 225,
+          "kind": 6,
+          "symbol": "?UnVQ2_C4_4x4@@YAXPAE00KKK@Z",
+          "target": 7852224,
+          "addend": 0,
+          "resolved": 7852224
+        },
+        {
+          "offset": 240,
+          "kind": 6,
+          "symbol": "_ASM_UnVQ1_C1_4x4",
+          "target": 7864792,
+          "addend": 0,
+          "resolved": 7864792
+        },
+        {
+          "offset": 250,
+          "kind": 6,
+          "symbol": "?UnVQ2_C1_4x4@@YAXPAE00KKK@Z",
+          "target": 7850960,
+          "addend": 0,
+          "resolved": 7850960
+        },
+        {
+          "offset": 265,
+          "kind": 6,
+          "symbol": "_ASM_UnVQ_4x4",
+          "target": 7864294,
+          "addend": 0,
+          "resolved": 7864294
+        },
+        {
+          "offset": 290,
+          "kind": 6,
+          "symbol": "?UnVQ2_C0_4x4_KEY@@YAXPAE00KKK@Z",
+          "target": 7855504,
+          "addend": 0,
+          "resolved": 7855504
+        },
+        {
+          "offset": 309,
+          "kind": 6,
+          "symbol": "?UnVQ2_C0_4x4_TRANS_HALF@@YAXPAE00KKK@Z",
+          "target": 7856544,
+          "addend": 0,
+          "resolved": 7856544
+        },
+        {
+          "offset": 324,
+          "kind": 6,
+          "symbol": "?UnVQ2_C0_4x4_TRANS@@YAXPAE00KKK@Z",
+          "target": 7854400,
+          "addend": 0,
+          "resolved": 7854400
+        },
+        {
+          "offset": 343,
+          "kind": 6,
+          "symbol": "_ASM_UnVQ_4x4_HALF",
+          "target": 7864484,
+          "addend": 0,
+          "resolved": 7864484
+        },
+        {
+          "offset": 373,
+          "kind": 6,
+          "symbol": "?UnVQ1_C4_4x2@@YAXPAE00KKK@Z",
+          "target": 7853168,
+          "addend": 0,
+          "resolved": 7853168
+        },
+        {
+          "offset": 383,
+          "kind": 6,
+          "symbol": "?UnVQ2_C4_4x2@@YAXPAE00KKK@Z",
+          "target": 7853488,
+          "addend": 0,
+          "resolved": 7853488
+        },
+        {
+          "offset": 398,
+          "kind": 6,
+          "symbol": "_ASM_UnVQ_4x2",
+          "target": 7864144,
+          "addend": 0,
+          "resolved": 7864144
+        },
+        {
+          "offset": 423,
+          "kind": 6,
+          "symbol": "?UnVQ2_C0_4x2_KEY@@YAXPAE00KKK@Z",
+          "target": 7858656,
+          "addend": 0,
+          "resolved": 7858656
+        },
+        {
+          "offset": 438,
+          "kind": 6,
+          "symbol": "?UnVQ2_C0_4x2_TRANS@@YAXPAE00KKK@Z",
+          "target": 7857584,
+          "addend": 0,
+          "resolved": 7857584
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7829632,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7830080,
+      "method": "00777a40",
+      "body_bytes": 269,
+      "body_sha256": "5ac397ae6b975547bcbe99e22f0b828d03b042b0bde87775a6935723ab2dda89",
+      "padding_bytes": 3,
+      "full_extent_bytes": 272,
+      "full_extent_sha256": "4f9fc02af6f1cc2046f5ddbe981bbf246c3b65c9588ec9dd811a19d4f4f23f44",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VQA_DispatchFrameChunks@@YIXPAU_VQAHandleP@@J@Z",
+      "symbol_prefix": "?VQA_DispatchFrameChunks@@YIXPAU_VQAHandleP@@J@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7830080,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7830352,
+      "method": "00777b50",
+      "body_bytes": 243,
+      "body_sha256": "a4adbd5b2b256ad7a80e3fd6651c9a3272e53ef59daff121caaefdcea28b5a07",
+      "padding_bytes": 13,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "4bf5a07d3d14dcf6f28a4eb69c75cb3bcc20a5585776baaa110283a84966b304",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VQA_UnVQFrame@@YIXPAU_VQAHandleP@@PAU_VQAFrameNode@@@Z",
+      "symbol_prefix": "?VQA_UnVQFrame@@YIXPAU_VQAHandleP@@PAU_VQAFrameNode@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7830352,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7830608,
+      "method": "00777c50",
+      "body_bytes": 57,
+      "body_sha256": "741173f28348e54bc0f7d9a9eae1ae7faae553acbb0b14185af88beef8f80e74",
+      "padding_bytes": 7,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "d934e882b5bc7443d32292bb2b9b232f8af6bd8e7d12d12375ae8d2ef743246d",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?DrawFrame_MCGA@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?DrawFrame_MCGA@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "?Select_Frame@@YIJPAU_VQAHandleP@@@Z",
+          "target": 7830672,
+          "addend": 0,
+          "resolved": 56
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?Prepare_Frame@@YIXPAU_VQAHandleP@@@Z",
+          "target": 7832048,
+          "addend": 0,
+          "resolved": 1420
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7830608,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7830672,
+      "method": "00777c90",
+      "body_bytes": 921,
+      "body_sha256": "3414f7419dfe13ef2617d8b1ad1fa493ccbc9b7a8c909d16ecea27cb1ed81da4",
+      "padding_bytes": 7,
+      "full_extent_bytes": 928,
+      "full_extent_sha256": "4d03b0d659ab0d32b20b1a859a789ed7ee334d491604409867659e73fc11f065",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Select_Frame@@YIJPAU_VQAHandleP@@@Z",
+      "symbol_prefix": "?Select_Frame@@YIJPAU_VQAHandleP@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 201,
+          "kind": 20,
+          "symbol": "?VQA_SetTimer@@YIXPAU_VQAHandleP@@J@Z",
+          "target": 7850784,
+          "addend": 0,
+          "resolved": 19907
+        },
+        {
+          "offset": 219,
+          "kind": 20,
+          "symbol": "?VQA_GetTime@@YIKPAU_VQAHandleP@@@Z",
+          "target": 7850864,
+          "addend": 0,
+          "resolved": 19969
+        },
+        {
+          "offset": 275,
+          "kind": 20,
+          "symbol": "?VQA_ComputeDesiredFrame@@YIJPAU_VQAHandleP@@PAU_VQAConfig@@PAU_VQADrawer@@PAU_VQAFrameNode@@K@Z",
+          "target": 7831600,
+          "addend": 0,
+          "resolved": 649
+        },
+        {
+          "offset": 377,
+          "kind": 20,
+          "symbol": "?VQA_ComputeDesiredFrame@@YIJPAU_VQAHandleP@@PAU_VQAConfig@@PAU_VQADrawer@@PAU_VQAFrameNode@@K@Z",
+          "target": 7831600,
+          "addend": 0,
+          "resolved": 547
+        },
+        {
+          "offset": 585,
+          "kind": 20,
+          "symbol": "_VQA_LCW_Uncompress",
+          "target": 7869419,
+          "addend": 0,
+          "resolved": 38158
+        },
+        {
+          "offset": 738,
+          "kind": 20,
+          "symbol": "?VQA_DispatchFrameChunks@@YIXPAU_VQAHandleP@@J@Z",
+          "target": 7830080,
+          "addend": 0,
+          "resolved": 4294965962
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7830672,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7831600,
+      "method": "00778030",
+      "body_bytes": 436,
+      "body_sha256": "57cced5920a96c13fb4f14c191c7ad3bf110ee5f600be1625cd19e174d5f5f19",
+      "padding_bytes": 12,
+      "full_extent_bytes": 448,
+      "full_extent_sha256": "9c2446de414f8bf924945de6f1b8710a2bf046e90e7e93f6356e39875156cb5c",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?VQA_ComputeDesiredFrame@@YIJPAU_VQAHandleP@@PAU_VQAConfig@@PAU_VQADrawer@@PAU_VQAFrameNode@@K@Z",
+      "symbol_prefix": "?VQA_ComputeDesiredFrame@@YIJPAU_VQAHandleP@@PAU_VQAConfig@@PAU_VQADrawer@@PAU_VQAFrameNode@@K@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 161,
+          "kind": 20,
+          "symbol": "?VQA_StepTimer@@YIXPAU_VQAHandleP@@J@Z",
+          "target": 7850848,
+          "addend": 0,
+          "resolved": 19083
+        },
+        {
+          "offset": 168,
+          "kind": 20,
+          "symbol": "?VQA_GetTime@@YIKPAU_VQAHandleP@@@Z",
+          "target": 7850864,
+          "addend": 0,
+          "resolved": 19092
+        },
+        {
+          "offset": 259,
+          "kind": 20,
+          "symbol": "?VQA_StepTimer@@YIXPAU_VQAHandleP@@J@Z",
+          "target": 7850848,
+          "addend": 0,
+          "resolved": 18985
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7831600,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832048,
+      "method": "007781f0",
+      "body_bytes": 203,
+      "body_sha256": "643f5741c4b2a0c59b224fa6df8a609244f783107705376ff6b8e1dd15b20426",
+      "padding_bytes": 5,
+      "full_extent_bytes": 208,
+      "full_extent_sha256": "52238dcafd2d0c924d380bf43f53aeeff270eaa13c4573d5acf87a089dd96ab4",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Prepare_Frame@@YIXPAU_VQAHandleP@@@Z",
+      "symbol_prefix": "?Prepare_Frame@@YIXPAU_VQAHandleP@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "_VQA_LCW_Uncompress",
+          "target": 7869419,
+          "addend": 0,
+          "resolved": 37291
+        },
+        {
+          "offset": 118,
+          "kind": 20,
+          "symbol": "_VQA_LCW_Uncompress",
+          "target": 7869419,
+          "addend": 0,
+          "resolved": 37249
+        },
+        {
+          "offset": 184,
+          "kind": 20,
+          "symbol": "_VQA_LCW_Uncompress",
+          "target": 7869419,
+          "addend": 0,
+          "resolved": 37183
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832048,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832256,
+      "method": "007782c0",
+      "body_bytes": 138,
+      "body_sha256": "b68e6b61bb9b31db1a660f13b7fc634a4e9f7dad98bfef20c9005b2c33c4a219",
+      "padding_bytes": 6,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "9dcccc7f8539d06028f3196eb2dfe9884d53e04dd302b140c9c5981cf8b432e0",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PageFlip_MCGA@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?PageFlip_MCGA@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 99,
+          "kind": 20,
+          "symbol": "?VQA_UnVQFrame@@YIXPAU_VQAHandleP@@PAU_VQAFrameNode@@@Z",
+          "target": 7830352,
+          "addend": 0,
+          "resolved": 4294965289
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832256,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832400,
+      "method": "00778350",
+      "body_bytes": 67,
+      "body_sha256": "aebdc493cabcfcd0220f3c2f1313c6678a6996d19f46617d959c3de38141db27",
+      "padding_bytes": 13,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "9c649094471e8b27704be6e1e02125ad8d630dab458992b82d36504671b058e4",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?DrawFrame_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?DrawFrame_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "?Select_Frame@@YIJPAU_VQAHandleP@@@Z",
+          "target": 7830672,
+          "addend": 0,
+          "resolved": 4294965560
+        },
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "?Prepare_Frame@@YIXPAU_VQAHandleP@@@Z",
+          "target": 7832048,
+          "addend": 0,
+          "resolved": 4294966923
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "?VQA_UnVQFrame@@YIXPAU_VQAHandleP@@PAU_VQAFrameNode@@@Z",
+          "target": 7830352,
+          "addend": 0,
+          "resolved": 4294965212
+        }
+      ],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832480,
+      "method": "007783a0",
+      "body_bytes": 129,
+      "body_sha256": "6d1cf0777a87f58c536015fb227e7f8a2d5719afb6a68e35eaeefb28742240ea",
+      "padding_bytes": 15,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "e54d4f93018845c202af01884f6144e6e2336af4bb86f83c9de1258bb1c9d1f3",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PageFlip_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?PageFlip_MCGABuf@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832480,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832624,
+      "method": "00778430",
+      "body_bytes": 1,
+      "body_sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+      "padding_bytes": 15,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "499f1f307c1cb989f968a6b7fcaec591e1828877223d0b0e7e8e8b76cde8c9ca",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?UnVQ_Nop@@YAXPAE00KKK@Z",
+      "symbol_prefix": "?UnVQ_Nop@@YAXPAE00KKK@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832624,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 7832640,
+      "method": "00778440",
+      "body_bytes": 4,
+      "body_sha256": "031a1d90a8a2c46993613c8b2828efd0c52f20f2852d5f2ff930bc6acc0090c8",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "ca7ecff8f03519160102a6cef35737c8af874a9bea7748eb56fc710a9fb329f3",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?PageFlip_Nop@@YIJPAU_VQAHandle@@@Z",
+      "symbol_prefix": "?PageFlip_Nop@@YIJPAU_VQAHandle@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "975e08ad8985810b8b697ec43d2d1ef6a50b72c6e3cac53ce6a913841657915b",
+      "source": "src/vqalib_drawer.cpp",
+      "population": "rebuild-vqalib-drawer",
+      "source_order": 7832640,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

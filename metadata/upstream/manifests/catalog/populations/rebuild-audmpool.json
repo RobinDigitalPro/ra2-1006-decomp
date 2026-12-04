@@ -1,0 +1,178 @@
+{
+  "id": "rebuild-audmpool",
+  "population": {
+    "id": "rebuild-audmpool",
+    "inventory_sha256": "36f101c96c46f88801aeb5dc7ebf8ad6e4cb1643b4a7c5e835cc2f0c9935d81e",
+    "gaps_sha256": "fc3b536b2a6d157652bf870c67fd647e802a8f1d88a28e67d44faad8175d0acd",
+    "historical_population_sha256": "8cf107eb5638faef72795209da4db7bee52de301cf162943768fedb3cdb3d11d",
+    "historical_acceptance_sha256": "ccb40d429c3867520017d9477ac50c57f4018ee2e6bb91fcdde8bb4d935a2a85"
+  },
+  "references": {
+    "??2@YAPAXI@Z": 7872535,
+    "??3@YAXPAX@Z": 7871803,
+    "?MemoryPoolCreate@@YIPAUAudioMemoryPool@@II@Z": 4224000,
+    "?MemoryPoolDestroy@@YIXPAUAudioMemoryPool@@@Z": 4224064,
+    "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z": 4224080,
+    "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z": 4224096,
+    "?MemoryPoolCount@@YIHPAUAudioMemoryPool@@@Z": 4224112
+  },
+  "regions": [
+    {
+      "entry": 4224000,
+      "method": "00407400",
+      "body_bytes": 61,
+      "body_sha256": "08815fff8f5347d1c991e654c2ca121a9154a3b24a652ca241e4a15c51f6a80c",
+      "padding_bytes": 3,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "c06457083c31695cd527f0f04a8462d33288b0f538decae6c44ea6f2adbea8e6",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?MemoryPoolCreate@@YIPAUAudioMemoryPool@@II@Z",
+      "symbol_prefix": "?MemoryPoolCreate@@YIPAUAudioMemoryPool@@II@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3648514
+        }
+      ],
+      "source_sha256": "646822877eea0d052570625e2e9455e99cb36daae3823f40091769f98317c4f0",
+      "source": "src/audmpool.cpp",
+      "population": "rebuild-audmpool",
+      "source_order": 4224000,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4224064,
+      "method": "00407440",
+      "body_bytes": 8,
+      "body_sha256": "ea7b8a541b5c87d433b27f4e142b7d168e331034ffc3e2c49614cddcdc26b899",
+      "padding_bytes": 8,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "2f71e18988ba01d5f3cc9acd570d3cb00f08b9244e42070d741f06e8fb6352ed",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?MemoryPoolDestroy@@YIXPAUAudioMemoryPool@@@Z",
+      "symbol_prefix": "?MemoryPoolDestroy@@YIXPAUAudioMemoryPool@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3647733
+        }
+      ],
+      "source_sha256": "646822877eea0d052570625e2e9455e99cb36daae3823f40091769f98317c4f0",
+      "source": "src/audmpool.cpp",
+      "population": "rebuild-audmpool",
+      "source_order": 4224064,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3431"
+    },
+    {
+      "entry": 4224080,
+      "method": "00407450",
+      "body_bytes": 15,
+      "body_sha256": "de7d29d755d5741d67d6d76419dcb0e14689beaf7aef2fbcd60fdd9cca8c58d5",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "790e2175d050923834cd417aff72e9157cd43d9c0888856f3dbc6aa06757591d",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z",
+      "symbol_prefix": "?MemoryPoolGetItem@@YIPAXPAUAudioMemoryPool@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "646822877eea0d052570625e2e9455e99cb36daae3823f40091769f98317c4f0",
+      "source": "src/audmpool.cpp",
+      "population": "rebuild-audmpool",
+      "source_order": 4224080,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3431"
+    },
+    {
+      "entry": 4224096,
+      "method": "00407460",
+      "body_bytes": 10,
+      "body_sha256": "929a01e334efdc1811ab235d3adade995ad30b2a1c501f1fc5ff7e7135546f38",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "cdee284d013ce79b78bd88aed3216f6293ca46cce9f75b92e2fdb1dd08ae318a",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+      "symbol_prefix": "?MemoryPoolReturnItem@@YIXPAUAudioMemoryPool@@PAX@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "646822877eea0d052570625e2e9455e99cb36daae3823f40091769f98317c4f0",
+      "source": "src/audmpool.cpp",
+      "population": "rebuild-audmpool",
+      "source_order": 4224096,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3431"
+    },
+    {
+      "entry": 4224112,
+      "method": "00407470",
+      "body_bytes": 16,
+      "body_sha256": "72e35d3826044b8ba9e37cd38bd4f2a644931062170b9ccb8991b82f827d63e3",
+      "padding_bytes": 0,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "72e35d3826044b8ba9e37cd38bd4f2a644931062170b9ccb8991b82f827d63e3",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?MemoryPoolCount@@YIHPAUAudioMemoryPool@@@Z",
+      "symbol_prefix": "?MemoryPoolCount@@YIHPAUAudioMemoryPool@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "646822877eea0d052570625e2e9455e99cb36daae3823f40091769f98317c4f0",
+      "source": "src/audmpool.cpp",
+      "population": "rebuild-audmpool",
+      "source_order": 4224112,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3431"
+    }
+  ]
+}

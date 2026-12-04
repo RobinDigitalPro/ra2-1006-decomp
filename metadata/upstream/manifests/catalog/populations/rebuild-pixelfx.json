@@ -1,0 +1,345 @@
+{
+  "id": "rebuild-pixelfx",
+  "population": {
+    "id": "rebuild-pixelfx",
+    "inventory_sha256": "f6150dab555d7f27ae4e8c333f10271885f5fc28062053b092e96b863174e243",
+    "gaps_sha256": "aa711cc35b13d2ea6f58112850d12f825aa9a4739ed90c1b25475c240129fbd6",
+    "historical_population_sha256": "b30e57bcb5d413c3067b322ca3b6069097e40414670d6514bf11f8edcd4a2622",
+    "historical_acceptance_sha256": "f292635466921a5dbbbe01f23b9cb6db4c558e660ce3e15c25dff92e17766061"
+  },
+  "references": {
+    "?PixelFXTypes@@3PAUPixelFXTypeStruct@@A": 8304960,
+    "_rand": 7882410,
+    "??_7PixelFXClass@@6B@": 8028540,
+    "?Init@PixelFXClass@@QAEXH@Z": 6351648,
+    "??3@YAXPAX@Z": 7871803,
+    "??0PixelFXClass@@QAE@XZ": 6351856,
+    "??_GPixelFXClass@@UAEPAXI@Z": 6352160,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVPixelFXClass@@@8": 8305040,
+    "??0PixelFXClass@@QAE@H@Z": 6351888,
+    "?Update@PixelFXClass@@QAEXH@Z": 6351920,
+    "?Expire@PixelFXClass@@QAE_NH@Z": 6352064,
+    "?Set_Offset@PixelFXClass@@QAEXHH@Z": 6352112,
+    "??1PixelFXClass@@UAE@XZ": 6352144
+  },
+  "regions": [
+    {
+      "entry": 6351648,
+      "method": "0060eb20",
+      "body_bytes": 205,
+      "body_sha256": "585094d9363eb3a2f85ad212ebc46fd4fe8c6cc788a9ec7345a010fdad6560cb",
+      "padding_bytes": 3,
+      "full_extent_bytes": 208,
+      "full_extent_sha256": "1c4e1fd876a6de9945a8302f4289adcdf36a757701577db87feaf6f4e69b65d1",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init@PixelFXClass@@QAEXH@Z",
+      "symbol_prefix": "?Init@PixelFXClass@@QAEXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "?PixelFXTypes@@3PAUPixelFXTypeStruct@@A",
+          "target": 8304960,
+          "addend": 0,
+          "resolved": 8304960
+        },
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "_rand",
+          "target": 7882410,
+          "addend": 0,
+          "resolved": 1530738
+        },
+        {
+          "offset": 80,
+          "kind": 20,
+          "symbol": "_rand",
+          "target": 7882410,
+          "addend": 0,
+          "resolved": 1530678
+        },
+        {
+          "offset": 172,
+          "kind": 20,
+          "symbol": "_rand",
+          "target": 7882410,
+          "addend": 0,
+          "resolved": 1530586
+        },
+        {
+          "offset": 187,
+          "kind": 20,
+          "symbol": "_rand",
+          "target": 7882410,
+          "addend": 0,
+          "resolved": 1530571
+        }
+      ],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6351648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6351856,
+      "method": "0060ebf0",
+      "body_bytes": 20,
+      "body_sha256": "05696f0b7752d02d4667f8f650fb40094ac83de1994c98637430c490bd155ab3",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "41aa20dbc3ebb997e31c9b771d1be3d9f4dea9733249c7586118c1089fa9f373",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0PixelFXClass@@QAE@XZ",
+      "symbol_prefix": "??0PixelFXClass@@QAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 7,
+          "kind": 6,
+          "symbol": "??_7PixelFXClass@@6B@",
+          "target": 8028540,
+          "addend": 0,
+          "resolved": 8028540
+        },
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?Init@PixelFXClass@@QAEXH@Z",
+          "target": 6351648,
+          "addend": 0,
+          "resolved": 4294967072
+        }
+      ],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6351856,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6351888,
+      "method": "0060ec10",
+      "body_bytes": 25,
+      "body_sha256": "fc13d47a6e193a19dc116f6a796f9eced04ead40716b0f7045a0a3d58bec9b1e",
+      "padding_bytes": 7,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "2365ae4d4e365fca7534952f9e99d9b781ba4c9f078eacb7f357b029937f0385",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0PixelFXClass@@QAE@H@Z",
+      "symbol_prefix": "??0PixelFXClass@@QAE@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "??_7PixelFXClass@@6B@",
+          "target": 8028540,
+          "addend": 0,
+          "resolved": 8028540
+        },
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "?Init@PixelFXClass@@QAEXH@Z",
+          "target": 6351648,
+          "addend": 0,
+          "resolved": 4294967037
+        }
+      ],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6351888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6351920,
+      "method": "0060ec30",
+      "body_bytes": 130,
+      "body_sha256": "3baa1b522eedacd5c4f37aeaaf7405dcd3e7684edef31d22d903a8447422a316",
+      "padding_bytes": 14,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "4cce6e6b6030137716a8c305d50792b95eaddd2646a573254f93a58c0e1da2fc",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Update@PixelFXClass@@QAEXH@Z",
+      "symbol_prefix": "?Update@PixelFXClass@@QAEXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6351920,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6352064,
+      "method": "0060ecc0",
+      "body_bytes": 35,
+      "body_sha256": "357eba2d5b1ea9bbe1908f4621cfb02beaf131665cf2b00a5d8d87ac34f2cac9",
+      "padding_bytes": 13,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "cc318fd12e73c05d47db3a6ab1776501a28f2f0fe47689ab301676d41242daae",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Expire@PixelFXClass@@QAE_NH@Z",
+      "symbol_prefix": "?Expire@PixelFXClass@@QAE_NH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6352064,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6352112,
+      "method": "0060ecf0",
+      "body_bytes": 17,
+      "body_sha256": "7d9190204aa8cf7b6ac9844cd86d302181930bdc3da581fa8797824e1fde3674",
+      "padding_bytes": 15,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "49e92e81d270e757c066cd9919ed5fd40b8b186bb414fa419e80f2d3cc62fdfd",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Offset@PixelFXClass@@QAEXHH@Z",
+      "symbol_prefix": "?Set_Offset@PixelFXClass@@QAEXHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6352112,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6352144,
+      "method": "0060ed10",
+      "body_bytes": 7,
+      "body_sha256": "25785f4931df9542146f9f286319971e0a235cf4627f93e4ef822774985227e2",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "26c4f4a49809a6113031882ff8e7ae687f950470c7c113a714b0a3033778abce",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1PixelFXClass@@UAE@XZ",
+      "symbol_prefix": "??1PixelFXClass@@UAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "??_7PixelFXClass@@6B@",
+          "target": 8028540,
+          "addend": 0,
+          "resolved": 8028540
+        }
+      ],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6352144,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6352160,
+      "method": "0060ed20",
+      "body_bytes": 32,
+      "body_sha256": "8a11e2d32e96977582d3fbd5cdf5ed730c3842bba34559e6722a9abd91f325d2",
+      "padding_bytes": 0,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8a11e2d32e96977582d3fbd5cdf5ed730c3842bba34559e6722a9abd91f325d2",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GPixelFXClass@@UAEPAXI@Z",
+      "symbol_prefix": "??_GPixelFXClass@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "??_7PixelFXClass@@6B@",
+          "target": 8028540,
+          "addend": 0,
+          "resolved": 8028540
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1519620
+        }
+      ],
+      "source_sha256": "1301f9112b2196a308a27a9cd617ef7fac404ea16f2e34d84f4f9d40c04229aa",
+      "source": "src/pixelfx.cpp",
+      "population": "rebuild-pixelfx",
+      "source_order": 6352160,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

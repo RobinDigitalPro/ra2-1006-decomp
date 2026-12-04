@@ -1,0 +1,2900 @@
+{
+  "id": "rebuild-audplay",
+  "population": {
+    "id": "rebuild-audplay",
+    "inventory_sha256": "7d02d0b527e6c0e97444df8c8d92e399737bfb12f871c53a03717dbe2fc08d25",
+    "gaps_sha256": "d0e5cbd9ade4007230d3f9c696ed0982cb12bfdc498a7d83e5e6635c7b0acf66",
+    "historical_population_sha256": "168e265655a4a1f2c0288770d26004f7aea683ae01789f6883033f0034c58acc",
+    "historical_acceptance_sha256": "2dc75b56157e1601f93b917f7a6f5cd1f39cc02fb273808641ef674ad81caf00"
+  },
+  "references": {
+    "_streams": 8590624,
+    "?ListInit@@YIXPAUListNode@@@Z": 4223472,
+    "_streamLock": 8590600,
+    "__imp__InitializeCriticalSection@4": 7971304,
+    "_thread": 8590464,
+    "?AudioServiceInfoInit@@YIXPAUAudioServiceInfo@@@Z": 4208672,
+    "?AudioServiceSetInterval@@YIXPAUAudioServiceInfo@@_K@Z": 4208752,
+    "__allmul": 7872704,
+    "?AudioServiceSetMustServiceInterval@@YIXPAUAudioServiceInfo@@_K@Z": 4208800,
+    "?AudioServiceSetResetInterval@@YIXPAUAudioServiceInfo@@_K@Z": 4208832,
+    "_threadId": 8590596,
+    "?streamerThread@@YGKPAX@Z": 4224432,
+    "__imp__CreateThread@24": 7971308,
+    "_threadHandle": 8590592,
+    "__imp__SetThreadPriority@8": 7971312,
+    "__imp__GetLastError@0": 7971316,
+    "__imp__FormatMessageA@28": 7971320,
+    "??_C@_0DL@CKCP@Unable?5to?5change?5the?5priority?5of@": 8179024,
+    "?DebugString@@YAXPBDZZ": 4221168,
+    "_threadCreated": 8590640,
+    "_initialized": 8590636,
+    "__imp__EnterCriticalSection@4": 7971292,
+    "?AudioGetTime@@YI_KXZ": 4231888,
+    "?AudioServicePerform@@YIXPAUAudioServiceInfo@@_K@Z": 4208928,
+    "?ListFirstItem@@YIPAUListNode@@PAU1@@Z": 4223728,
+    "?IsReadingAudioFile@@3_NA": 11232828,
+    "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z": 4230816,
+    "__imp__LeaveCriticalSection@4": 7971296,
+    "?ListNextItem@@YIPAUListNode@@PAU1@@Z": 4223760,
+    "__imp__Sleep@4": 7971300,
+    "__imp__WaitForSingleObject@8": 7971280,
+    "__imp__CloseHandle@4": 7971284,
+    "?AudioChannelStop@@YIXPAUAudioChannel@@@Z": 4203952,
+    "?AudioStreamerDestroy@@YIXPAUAudioStreamer@@@Z": 4225472,
+    "__imp__DeleteCriticalSection@4": 7971288,
+    "??2@YAPAXI@Z": 7872535,
+    "?ListNodeInit@@YIXPAUListNode@@@Z": 4223488,
+    "?AudioDeviceReserveChannel@@YIPAUAudioChannel@@PAUAudioDevice@@H@Z": 4208320,
+    "?AudioSampleInit@@YIXPAUAudioSample@@@Z": 4228096,
+    "?AudioFormatInit@@YIXPAUAudioFormat@@@Z": 4228288,
+    "??_C@_0N@KBAM@Audio?5Stream?$AA@": 8179084,
+    "?streamNextFrame@@YIHPAUAudioChannel@@@Z": 4225264,
+    "?streamSampleDone@@YIHPAUAudioChannel@@@Z": 4225376,
+    "?streamStop@@YIHPAUAudioChannel@@@Z": 4225424,
+    "?STM_StreamCreate@@YIPAUSTM_STREAM@@XZ": 4228880,
+    "?ListNodeAppend@@YIXPAUListNode@@0@Z": 4223856,
+    "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z": 4231392,
+    "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z": 4231728,
+    "?ListNodeRemove@@YIXPAUListNode@@@Z": 4223872,
+    "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z": 4230544,
+    "?STM_StreamDestroy@@YIXPAUSTM_STREAM@@@Z": 4228960,
+    "?AudioChannelRelease@@YIXPAUAudioChannel@@@Z": 4203680,
+    "??3@YAXPAX@Z": 7871803,
+    "??0RawFileClass@@QAE@PBD@Z": 6523712,
+    "??0CCFileClass@@QAE@PBD@Z": 4624208,
+    "?AudioFormatReadWaveFile@@YIHPAVFileClass@@PAUAudioFormat@@PAH@Z": 4228400,
+    "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z": 4228192,
+    "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z": 4230256,
+    "?STM_StreamDestroyBuffers@@YIXPAUSTM_STREAM@@@Z": 4229264,
+    "?STM_SBufferCreate@@YIPAUSTM_SBUFFER@@HH@Z": 4230304,
+    "?STM_StreamAddSBuffer@@YIXPAUSTM_STREAM@@PAUSTM_SBUFFER@@@Z": 4229680,
+    "?STM_StreamReset@@YIXPAUSTM_STREAM@@@Z": 4229520,
+    "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z": 4229968,
+    "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z": 4223104,
+    "?AudioChannelSetSample@@YIXPAUAudioChannel@@PAUAudioSample@@@Z": 4204432,
+    "?AudioChannelStart@@YIHPAUAudioChannel@@@Z": 4204320,
+    "?AudioChannelPause@@YIXPAUAudioChannel@@@Z": 4204032,
+    "?AudioChannelResume@@YIXPAUAudioChannel@@@Z": 4204112,
+    "_strncpy": 7873488,
+    "?AudioLevelAdjust@@YIXPAUAudioLevel@@H@Z": 4223136,
+    "?Call_Back@@YIXXZ": 4726704,
+    "?AudioStreamerInit@@YIHXZ": 4224128,
+    "?AudioStreamerDeinit@@YIXXZ": 4224688,
+    "?AudioStreamerCreate@@YIPAUAudioStreamer@@PAUAudioDevice@@_K@Z": 4224912,
+    "?AudioStreamerSetAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z": 4225648,
+    "?AudioStreamerSetFadeAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z": 4225664,
+    "?AudioStreamerPlayWAV@@YIHPAUAudioStreamer@@PBDH@Z": 4225680,
+    "?AudioStreamerStop@@YIXPAUAudioStreamer@@@Z": 4226656,
+    "?AudioStreamerLock@@YIXPAUAudioStreamer@@@Z": 4226720,
+    "?AudioStreamerUnlock@@YIXPAUAudioStreamer@@@Z": 4226736,
+    "?AudioStreamerPause@@YIXPAUAudioStreamer@@@Z": 4226768,
+    "?AudioStreamerResume@@YIXPAUAudioStreamer@@@Z": 4226848,
+    "?AudioStreamerIsPlaying@@YIHPAUAudioStreamer@@@Z": 4226960,
+    "?AudioStreamerSetName@@YIXPAUAudioStreamer@@PBD@Z": 4226976,
+    "?AudioStreamerName@@YIPBDPAUAudioStreamer@@@Z": 4227008,
+    "?AudioStreamerFadeIn@@YIXPAUAudioStreamer@@@Z": 4227024,
+    "?AudioStreamerFadeOut@@YIXPAUAudioStreamer@@@Z": 4227040,
+    "?AudioStreamerIsFading@@YIHPAUAudioStreamer@@@Z": 4227056,
+    "?AudioStreamerWaitForFade@@YIXPAUAudioStreamer@@@Z": 4227088,
+    "?AudioStreamerEndTimeStamp@@YI_KPAUAudioStreamer@@@Z": 4227168,
+    "?AudioStreamerStarve@@YIXXZ": 4227184,
+    "?AudioStreamerStopAllStreams@@YIXXZ": 4227264,
+    "?AudioStreamerLockAllStreams@@YIXXZ": 4227360,
+    "?AudioStreamerUnlockAllStreams@@YIXXZ": 4227408,
+    "?AudioStreamerPauseAllStreams@@YIXXZ": 4227472,
+    "?AudioStreamerResumeAllStreams@@YIXXZ": 4227600,
+    "?AudioStreamerFadeOutAllStreams@@YIXXZ": 4227760,
+    "?AudioStreamerFadeInAllStreams@@YIXXZ": 4227824,
+    "?AudioStreamerAllFaded@@YIHXZ": 4227888
+  },
+  "regions": [
+    {
+      "entry": 4224128,
+      "method": "00407480",
+      "body_bytes": 302,
+      "body_sha256": "b512a82e496d0671d0344617f507d8f8d25ee2e986222a955c6e73f7f4be5814",
+      "padding_bytes": 2,
+      "full_extent_bytes": 304,
+      "full_extent_sha256": "d9143e78b3ff501f81b2fedf5315e0dd027f3f8142a72853efff6b27014263c0",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerInit@@YIHXZ",
+      "symbol_prefix": "?AudioStreamerInit@@YIHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 7,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "?ListInit@@YIXPAUListNode@@@Z",
+          "target": 4223472,
+          "addend": 0,
+          "resolved": 4294966623
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "__imp__InitializeCriticalSection@4",
+          "target": 7971304,
+          "addend": 0,
+          "resolved": 7971304
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 0,
+          "resolved": 8590464
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 8,
+          "resolved": 8590472
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 24,
+          "resolved": 8590488
+        },
+        {
+          "offset": 50,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 66,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 4,
+          "resolved": 8590468
+        },
+        {
+          "offset": 71,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 32,
+          "resolved": 8590496
+        },
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "?AudioServiceInfoInit@@YIXPAUAudioServiceInfo@@@Z",
+          "target": 4208672,
+          "addend": 0,
+          "resolved": 4294951760
+        },
+        {
+          "offset": 81,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 94,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 32,
+          "resolved": 8590496
+        },
+        {
+          "offset": 99,
+          "kind": 20,
+          "symbol": "?AudioServiceSetInterval@@YIXPAUAudioServiceInfo@@_K@Z",
+          "target": 4208752,
+          "addend": 0,
+          "resolved": 4294951817
+        },
+        {
+          "offset": 105,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 110,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 120,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3648452
+        },
+        {
+          "offset": 125,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 32,
+          "resolved": 8590496
+        },
+        {
+          "offset": 132,
+          "kind": 20,
+          "symbol": "?AudioServiceSetMustServiceInterval@@YIXPAUAudioServiceInfo@@_K@Z",
+          "target": 4208800,
+          "addend": 0,
+          "resolved": 4294951832
+        },
+        {
+          "offset": 138,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 144,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 154,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3648418
+        },
+        {
+          "offset": 159,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 32,
+          "resolved": 8590496
+        },
+        {
+          "offset": 166,
+          "kind": 20,
+          "symbol": "?AudioServiceSetResetInterval@@YIXPAUAudioServiceInfo@@_K@Z",
+          "target": 4208832,
+          "addend": 0,
+          "resolved": 4294951830
+        },
+        {
+          "offset": 171,
+          "kind": 6,
+          "symbol": "_threadId",
+          "target": 8590596,
+          "addend": 0,
+          "resolved": 8590596
+        },
+        {
+          "offset": 177,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 0,
+          "resolved": 8590464
+        },
+        {
+          "offset": 182,
+          "kind": 6,
+          "symbol": "?streamerThread@@YGKPAX@Z",
+          "target": 4224432,
+          "addend": 0,
+          "resolved": 4224432
+        },
+        {
+          "offset": 194,
+          "kind": 6,
+          "symbol": "__imp__CreateThread@24",
+          "target": 7971308,
+          "addend": 0,
+          "resolved": 7971308
+        },
+        {
+          "offset": 201,
+          "kind": 6,
+          "symbol": "_threadHandle",
+          "target": 8590592,
+          "addend": 0,
+          "resolved": 8590592
+        },
+        {
+          "offset": 222,
+          "kind": 6,
+          "symbol": "__imp__SetThreadPriority@8",
+          "target": 7971312,
+          "addend": 0,
+          "resolved": 7971312
+        },
+        {
+          "offset": 244,
+          "kind": 6,
+          "symbol": "__imp__GetLastError@0",
+          "target": 7971316,
+          "addend": 0,
+          "resolved": 7971316
+        },
+        {
+          "offset": 257,
+          "kind": 6,
+          "symbol": "__imp__FormatMessageA@28",
+          "target": 7971320,
+          "addend": 0,
+          "resolved": 7971320
+        },
+        {
+          "offset": 267,
+          "kind": 6,
+          "symbol": "??_C@_0DL@CKCP@Unable?5to?5change?5the?5priority?5of@",
+          "target": 8179024,
+          "addend": 0,
+          "resolved": 8179024
+        },
+        {
+          "offset": 272,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4294964060
+        },
+        {
+          "offset": 286,
+          "kind": 6,
+          "symbol": "_threadCreated",
+          "target": 8590640,
+          "addend": 0,
+          "resolved": 8590640
+        },
+        {
+          "offset": 291,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4224128,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4224432,
+      "method": "004075b0",
+      "body_bytes": 254,
+      "body_sha256": "5bb044b72e33065a1226083c9ee61bcd0f46b6bf4187b920e525d397c8aa4696",
+      "padding_bytes": 2,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "ed859248c5ef07c7bac25a8b9f9f9eb69417655e393796386c019672f736f24f",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?streamerThread@@YGKPAX@Z",
+      "symbol_prefix": "?streamerThread@@YGKPAX@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 7414
+        },
+        {
+          "offset": 48,
+          "kind": 20,
+          "symbol": "?AudioServicePerform@@YIXPAUAudioServiceInfo@@_K@Z",
+          "target": 4208928,
+          "addend": 0,
+          "resolved": 4294951740
+        },
+        {
+          "offset": 53,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 65,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294966523
+        },
+        {
+          "offset": 82,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 100,
+          "kind": 6,
+          "symbol": "?IsReadingAudioFile@@3_NA",
+          "target": 11232828,
+          "addend": 0,
+          "resolved": 11232828
+        },
+        {
+          "offset": 114,
+          "kind": 20,
+          "symbol": "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z",
+          "target": 4230816,
+          "addend": 0,
+          "resolved": 6266
+        },
+        {
+          "offset": 120,
+          "kind": 6,
+          "symbol": "?IsReadingAudioFile@@3_NA",
+          "target": 11232828,
+          "addend": 0,
+          "resolved": 11232828
+        },
+        {
+          "offset": 164,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 170,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 177,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294966443
+        },
+        {
+          "offset": 188,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 194,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 207,
+          "kind": 6,
+          "symbol": "__imp__Sleep@4",
+          "target": 7971300,
+          "addend": 0,
+          "resolved": 7971300
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4224432,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4224688,
+      "method": "004076b0",
+      "body_bytes": 218,
+      "body_sha256": "8eb226c7f98ed9f4aaceef859f666d8abe4d1000d5d0f42fa0625563696b5888",
+      "padding_bytes": 6,
+      "full_extent_bytes": 224,
+      "full_extent_sha256": "e7ab41ff314adc8d7291775d101605aca546b2bce327ede7d8c10e0b471cffff",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerDeinit@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerDeinit@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_threadCreated",
+          "target": 8590640,
+          "addend": 0,
+          "resolved": 8590640
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 0,
+          "resolved": 8590464
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 8,
+          "resolved": 8590472
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "__imp__Sleep@4",
+          "target": 7971300,
+          "addend": 0,
+          "resolved": 7971300
+        },
+        {
+          "offset": 53,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 8,
+          "resolved": 8590472
+        },
+        {
+          "offset": 62,
+          "kind": 6,
+          "symbol": "_threadHandle",
+          "target": 8590592,
+          "addend": 0,
+          "resolved": 8590592
+        },
+        {
+          "offset": 74,
+          "kind": 6,
+          "symbol": "__imp__WaitForSingleObject@8",
+          "target": 7971280,
+          "addend": 0,
+          "resolved": 7971280
+        },
+        {
+          "offset": 80,
+          "kind": 6,
+          "symbol": "_threadHandle",
+          "target": 8590592,
+          "addend": 0,
+          "resolved": 8590592
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "__imp__CloseHandle@4",
+          "target": 7971284,
+          "addend": 0,
+          "resolved": 7971284
+        },
+        {
+          "offset": 93,
+          "kind": 6,
+          "symbol": "_threadCreated",
+          "target": 8590640,
+          "addend": 0,
+          "resolved": 8590640
+        },
+        {
+          "offset": 102,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 107,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294966225
+        },
+        {
+          "offset": 120,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 127,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 149,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "?AudioChannelStop@@YIXPAUAudioChannel@@@Z",
+          "target": 4203952,
+          "addend": 0,
+          "resolved": 4294946397
+        },
+        {
+          "offset": 164,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 173,
+          "kind": 20,
+          "symbol": "?AudioStreamerDestroy@@YIXPAUAudioStreamer@@@Z",
+          "target": 4225472,
+          "addend": 0,
+          "resolved": 607
+        },
+        {
+          "offset": 178,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 183,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294966149
+        },
+        {
+          "offset": 196,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 202,
+          "kind": 6,
+          "symbol": "__imp__DeleteCriticalSection@4",
+          "target": 7971288,
+          "addend": 0,
+          "resolved": 7971288
+        },
+        {
+          "offset": 208,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4224688,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4224912,
+      "method": "00407790",
+      "body_bytes": 347,
+      "body_sha256": "00d4935e6356d2a695649bfa2d1e9d42530fbe6da452abf81e3c9088fa93ca01",
+      "padding_bytes": 5,
+      "full_extent_bytes": 352,
+      "full_extent_sha256": "9a89fc81ada3a2754aa174fc2a45a952daa6d1a434615f8ccd8b8e753c3bea57",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerCreate@@YIPAUAudioStreamer@@PAUAudioDevice@@_K@Z",
+      "symbol_prefix": "?AudioStreamerCreate@@YIPAUAudioStreamer@@PAUAudioDevice@@_K@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 66,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3647553
+        },
+        {
+          "offset": 89,
+          "kind": 20,
+          "symbol": "?ListNodeInit@@YIXPAUListNode@@@Z",
+          "target": 4223488,
+          "addend": 0,
+          "resolved": 4294965779
+        },
+        {
+          "offset": 106,
+          "kind": 20,
+          "symbol": "?AudioDeviceReserveChannel@@YIPAUAudioChannel@@PAUAudioDevice@@H@Z",
+          "target": 4208320,
+          "addend": 0,
+          "resolved": 4294950594
+        },
+        {
+          "offset": 160,
+          "kind": 20,
+          "symbol": "?AudioSampleInit@@YIXPAUAudioSample@@@Z",
+          "target": 4228096,
+          "addend": 0,
+          "resolved": 3020
+        },
+        {
+          "offset": 168,
+          "kind": 20,
+          "symbol": "?AudioFormatInit@@YIXPAUAudioFormat@@@Z",
+          "target": 4228288,
+          "addend": 0,
+          "resolved": 3204
+        },
+        {
+          "offset": 185,
+          "kind": 6,
+          "symbol": "??_C@_0N@KBAM@Audio?5Stream?$AA@",
+          "target": 8179084,
+          "addend": 0,
+          "resolved": 8179084
+        },
+        {
+          "offset": 248,
+          "kind": 6,
+          "symbol": "?streamNextFrame@@YIHPAUAudioChannel@@@Z",
+          "target": 4225264,
+          "addend": 0,
+          "resolved": 4225264
+        },
+        {
+          "offset": 261,
+          "kind": 6,
+          "symbol": "?streamSampleDone@@YIHPAUAudioChannel@@@Z",
+          "target": 4225376,
+          "addend": 0,
+          "resolved": 4225376
+        },
+        {
+          "offset": 274,
+          "kind": 6,
+          "symbol": "?streamStop@@YIHPAUAudioChannel@@@Z",
+          "target": 4225424,
+          "addend": 0,
+          "resolved": 4225424
+        },
+        {
+          "offset": 279,
+          "kind": 20,
+          "symbol": "?STM_StreamCreate@@YIPAUSTM_STREAM@@XZ",
+          "target": 4228880,
+          "addend": 0,
+          "resolved": 3685
+        },
+        {
+          "offset": 293,
+          "kind": 20,
+          "symbol": "?AudioStreamerDestroy@@YIXPAUAudioStreamer@@@Z",
+          "target": 4225472,
+          "addend": 0,
+          "resolved": 263
+        },
+        {
+          "offset": 306,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 312,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 319,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 324,
+          "kind": 20,
+          "symbol": "?ListNodeAppend@@YIXPAUListNode@@0@Z",
+          "target": 4223856,
+          "addend": 0,
+          "resolved": 4294965912
+        },
+        {
+          "offset": 329,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 335,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4224912,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225264,
+      "method": "004078f0",
+      "body_bytes": 97,
+      "body_sha256": "f0e4d0bac7f33834720ed1da0d9addc4f95d7f2c8cafbd1c7e98296e26fc6225",
+      "padding_bytes": 15,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "6d92700ded3554680f59f3cda9e10697ea0bc3148f5175bcdc06fafbd94ba69c",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?streamNextFrame@@YIHPAUAudioChannel@@@Z",
+      "symbol_prefix": "?streamNextFrame@@YIHPAUAudioChannel@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "?STM_AccessAdvance@@YIHPAUSTM_ACCESS@@H@Z",
+          "target": 4231392,
+          "addend": 0,
+          "resolved": 6104
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z",
+          "target": 4231728,
+          "addend": 0,
+          "resolved": 6432
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225376,
+      "method": "00407960",
+      "body_bytes": 46,
+      "body_sha256": "f44dae6578b8f29856b17bc06b804291a13de61f0e66eb46e5c17ce0bc666a88",
+      "padding_bytes": 2,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "ac97dfdb7a1985ea7420af0152ed486aa7292f01f643f0ec57b40e21f26c3ab0",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?streamSampleDone@@YIHPAUAudioChannel@@@Z",
+      "symbol_prefix": "?streamSampleDone@@YIHPAUAudioChannel@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 6494
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225376,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225424,
+      "method": "00407990",
+      "body_bytes": 46,
+      "body_sha256": "091a9655f51f93858ce58f95ecd861b1592e871b469fa97a90dbd5cc9e13d489",
+      "padding_bytes": 2,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "cfd558e51f80c8de84c97cb0e5a150c321efc932b47e0baa2a22597e79a8c28c",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?streamStop@@YIHPAUAudioChannel@@@Z",
+      "symbol_prefix": "?streamStop@@YIHPAUAudioChannel@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 6446
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225424,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225472,
+      "method": "004079c0",
+      "body_bytes": 170,
+      "body_sha256": "adc5d1ec776809aaa3a21c089c217ac1e3e76e1f495f01a914ec747f83a86ce9",
+      "padding_bytes": 6,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "258125f4c94fe9a6106f2b1cbec0737340b9d40ca9aa672218d79c96f09f1ff9",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerDestroy@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerDestroy@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 32,
+          "kind": 20,
+          "symbol": "?ListNodeRemove@@YIXPAUListNode@@@Z",
+          "target": 4223872,
+          "addend": 0,
+          "resolved": 4294965660
+        },
+        {
+          "offset": 37,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 61,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 71,
+          "kind": 20,
+          "symbol": "?AudioChannelStop@@YIXPAUAudioChannel@@@Z",
+          "target": 4203952,
+          "addend": 0,
+          "resolved": 4294945701
+        },
+        {
+          "offset": 76,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 90,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 4978
+        },
+        {
+          "offset": 109,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 4959
+        },
+        {
+          "offset": 128,
+          "kind": 20,
+          "symbol": "?STM_StreamDestroy@@YIXPAUSTM_STREAM@@@Z",
+          "target": 4228960,
+          "addend": 0,
+          "resolved": 3356
+        },
+        {
+          "offset": 140,
+          "kind": 20,
+          "symbol": "?AudioChannelRelease@@YIXPAUAudioChannel@@@Z",
+          "target": 4203680,
+          "addend": 0,
+          "resolved": 4294945360
+        },
+        {
+          "offset": 159,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 3646168
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225472,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225648,
+      "method": "00407a70",
+      "body_bytes": 10,
+      "body_sha256": "7f8602f437ed2b7391de27c3f69e425a9a0987413bef234a7e9b020d24e8f320",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "fcf7fc8d682c8048b1d9e17d01ac07afa25424a7e6061ee7bc88f918a16107b5",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerSetAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioStreamerSetAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225664,
+      "method": "00407a80",
+      "body_bytes": 10,
+      "body_sha256": "1334a4482dafd3037c47204b42641f8e5565e15cc09fb03cc8c6fb02a64521f0",
+      "padding_bytes": 6,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "33f0b020e3e2b3eb49e906668db5f1f2e1f79cb253d99e46056acae643c0ab9d",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerSetFadeAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z",
+      "symbol_prefix": "?AudioStreamerSetFadeAttribs@@YIXPAUAudioStreamer@@PAUAudioAttribs@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225664,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4225680,
+      "method": "00407a90",
+      "body_bytes": 975,
+      "body_sha256": "39d5b88c256e7a065f73d9cc1d985c9662e82e4029be3c2f1df9f144e09e0b3b",
+      "padding_bytes": 1,
+      "full_extent_bytes": 976,
+      "full_extent_sha256": "b9158a598affe5bbd5f910ba5ad7e8e14f1df87f7e39837d375a05a3d33fa80b",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerPlayWAV@@YIHPAUAudioStreamer@@PBDH@Z",
+      "symbol_prefix": "?AudioStreamerPlayWAV@@YIHPAUAudioStreamer@@PBDH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 30,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 44,
+          "kind": 20,
+          "symbol": "?AudioChannelStop@@YIXPAUAudioChannel@@@Z",
+          "target": 4203952,
+          "addend": 0,
+          "resolved": 4294945520
+        },
+        {
+          "offset": 49,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 55,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 84,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3646767
+        },
+        {
+          "offset": 99,
+          "kind": 20,
+          "symbol": "??0RawFileClass@@QAE@PBD@Z",
+          "target": 6523712,
+          "addend": 0,
+          "resolved": 2297929
+        },
+        {
+          "offset": 150,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 3646701
+        },
+        {
+          "offset": 165,
+          "kind": 20,
+          "symbol": "??0CCFileClass@@QAE@PBD@Z",
+          "target": 4624208,
+          "addend": 0,
+          "resolved": 398359
+        },
+        {
+          "offset": 235,
+          "kind": 20,
+          "symbol": "?AudioFormatReadWaveFile@@YIHPAVFileClass@@PAUAudioFormat@@PAH@Z",
+          "target": 4228400,
+          "addend": 0,
+          "resolved": 2481
+        },
+        {
+          "offset": 280,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 4580
+        },
+        {
+          "offset": 295,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 4565
+        },
+        {
+          "offset": 316,
+          "kind": 20,
+          "symbol": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+          "target": 4228192,
+          "addend": 0,
+          "resolved": 2192
+        },
+        {
+          "offset": 344,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3646676
+        },
+        {
+          "offset": 353,
+          "kind": 20,
+          "symbol": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+          "target": 4228192,
+          "addend": 0,
+          "resolved": 2155
+        },
+        {
+          "offset": 366,
+          "kind": 20,
+          "symbol": "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z",
+          "target": 4230256,
+          "addend": 0,
+          "resolved": 4206
+        },
+        {
+          "offset": 377,
+          "kind": 20,
+          "symbol": "?STM_StreamDestroyBuffers@@YIXPAUSTM_STREAM@@@Z",
+          "target": 4229264,
+          "addend": 0,
+          "resolved": 3203
+        },
+        {
+          "offset": 386,
+          "kind": 20,
+          "symbol": "?STM_SBufferCreate@@YIPAUSTM_SBUFFER@@HH@Z",
+          "target": 4230304,
+          "addend": 0,
+          "resolved": 4234
+        },
+        {
+          "offset": 399,
+          "kind": 20,
+          "symbol": "?STM_StreamAddSBuffer@@YIXPAUSTM_STREAM@@PAUSTM_SBUFFER@@@Z",
+          "target": 4229680,
+          "addend": 0,
+          "resolved": 3597
+        },
+        {
+          "offset": 406,
+          "kind": 20,
+          "symbol": "?STM_StreamTotalBytes@@YIHPAUSTM_STREAM@@@Z",
+          "target": 4230256,
+          "addend": 0,
+          "resolved": 4166
+        },
+        {
+          "offset": 422,
+          "kind": 20,
+          "symbol": "?STM_StreamReset@@YIXPAUSTM_STREAM@@@Z",
+          "target": 4229520,
+          "addend": 0,
+          "resolved": 3414
+        },
+        {
+          "offset": 432,
+          "kind": 20,
+          "symbol": "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z",
+          "target": 4229968,
+          "addend": 0,
+          "resolved": 3852
+        },
+        {
+          "offset": 448,
+          "kind": 20,
+          "symbol": "?STM_StreamAcquireAccess@@YIPAUSTM_ACCESS@@PAUSTM_STREAM@@H@Z",
+          "target": 4229968,
+          "addend": 0,
+          "resolved": 3836
+        },
+        {
+          "offset": 496,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3646524
+        },
+        {
+          "offset": 505,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 511,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 522,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3646498
+        },
+        {
+          "offset": 538,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 16,
+          "resolved": 8590480
+        },
+        {
+          "offset": 543,
+          "kind": 6,
+          "symbol": "_thread",
+          "target": 8590464,
+          "addend": 20,
+          "resolved": 8590484
+        },
+        {
+          "offset": 554,
+          "kind": 20,
+          "symbol": "__allmul",
+          "target": 7872704,
+          "addend": 0,
+          "resolved": 3646466
+        },
+        {
+          "offset": 584,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 590,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 605,
+          "kind": 20,
+          "symbol": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+          "target": 4228192,
+          "addend": 0,
+          "resolved": 1903
+        },
+        {
+          "offset": 635,
+          "kind": 6,
+          "symbol": "?IsReadingAudioFile@@3_NA",
+          "target": 11232828,
+          "addend": 0,
+          "resolved": 11232828
+        },
+        {
+          "offset": 649,
+          "kind": 20,
+          "symbol": "?STM_AccessFileTransfer@@YIHPAUSTM_ACCESS@@PAVFileClass@@HPAH@Z",
+          "target": 4230816,
+          "addend": 0,
+          "resolved": 4483
+        },
+        {
+          "offset": 655,
+          "kind": 6,
+          "symbol": "?IsReadingAudioFile@@3_NA",
+          "target": 11232828,
+          "addend": 0,
+          "resolved": 11232828
+        },
+        {
+          "offset": 702,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 708,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 728,
+          "kind": 20,
+          "symbol": "?STM_AccessGetBlock@@YIHPAUSTM_ACCESS@@@Z",
+          "target": 4231728,
+          "addend": 0,
+          "resolved": 5316
+        },
+        {
+          "offset": 763,
+          "kind": 20,
+          "symbol": "?AudioFormatBytes@@YIHPAUAudioFormat@@_K@Z",
+          "target": 4228192,
+          "addend": 0,
+          "resolved": 1745
+        },
+        {
+          "offset": 807,
+          "kind": 20,
+          "symbol": "?AudioLevelSet@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223104,
+          "addend": 0,
+          "resolved": 4294963909
+        },
+        {
+          "offset": 817,
+          "kind": 20,
+          "symbol": "?AudioChannelSetSample@@YIXPAUAudioChannel@@PAUAudioSample@@@Z",
+          "target": 4204432,
+          "addend": 0,
+          "resolved": 4294945227
+        },
+        {
+          "offset": 834,
+          "kind": 20,
+          "symbol": "?AudioChannelStart@@YIHPAUAudioChannel@@@Z",
+          "target": 4204320,
+          "addend": 0,
+          "resolved": 4294945098
+        },
+        {
+          "offset": 854,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 4006
+        },
+        {
+          "offset": 867,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 3993
+        },
+        {
+          "offset": 884,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 3976
+        },
+        {
+          "offset": 899,
+          "kind": 20,
+          "symbol": "?STM_AccessRelease@@YIXPAUSTM_ACCESS@@@Z",
+          "target": 4230544,
+          "addend": 0,
+          "resolved": 3961
+        },
+        {
+          "offset": 916,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 5288
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4225680,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226656,
+      "method": "00407e60",
+      "body_bytes": 52,
+      "body_sha256": "ee5484b0e4d65ad7679700aa75b9ab086822cd263b1994ca82a3afd78349126f",
+      "padding_bytes": 12,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "f358a07c2e837da6c5fda526d7df60093ec4556b0175257f4bffa156095ed9a7",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerStop@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerStop@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 21,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 27,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 35,
+          "kind": 20,
+          "symbol": "?AudioChannelStop@@YIXPAUAudioChannel@@@Z",
+          "target": 4203952,
+          "addend": 0,
+          "resolved": 4294944553
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 46,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226720,
+      "method": "00407ea0",
+      "body_bytes": 14,
+      "body_sha256": "91e8ff9247dc19e04b0f797a8cc4cd8a9c2b6108a48b2acaaf6062ed976fe2cd",
+      "padding_bytes": 2,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "424b85aa2d7bb7fd5ec4ddfa1ba9a8c1d6d29a12f708ee4f4626c319828d5992",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerLock@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerLock@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226720,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226736,
+      "method": "00407eb0",
+      "body_bytes": 28,
+      "body_sha256": "bbeea723ebbca317faf2f601f775ded79f78ad3f86f434df404f0ad1bf7633d5",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "f48812c1fc3c5e5a09299d0e6aeeeacaffe234991ba47d37e860f61f43103e05",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerUnlock@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerUnlock@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226736,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226768,
+      "method": "00407ed0",
+      "body_bytes": 79,
+      "body_sha256": "c77cd7405f71cb789e63ddfb320e18736723b55988e48c6dad1759e42f03ce18",
+      "padding_bytes": 1,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "f1f4937c1a471d9aee222dcab5b40a45032721a929d8e0ab49858319592eb615",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerPause@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerPause@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 21,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 27,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 35,
+          "kind": 20,
+          "symbol": "?AudioChannelPause@@YIXPAUAudioChannel@@@Z",
+          "target": 4204032,
+          "addend": 0,
+          "resolved": 4294944521
+        },
+        {
+          "offset": 54,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226768,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226848,
+      "method": "00407f20",
+      "body_bytes": 103,
+      "body_sha256": "e8aabbeff60e821113b6ae74db918d43ddec7681375d9f7ca3e4ddbbd1539bdf",
+      "padding_bytes": 9,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "cc4d1ba16e99942be6ec0c21857e7675dad6d2fdb241bca2b2e3a9a1f265467b",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerResume@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerResume@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 58,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 64,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 86,
+          "kind": 20,
+          "symbol": "?AudioChannelResume@@YIXPAUAudioChannel@@@Z",
+          "target": 4204112,
+          "addend": 0,
+          "resolved": 4294944470
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 97,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226848,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226960,
+      "method": "00407f90",
+      "body_bytes": 7,
+      "body_sha256": "4953034ec3e563bcb438d92bac0d1203e0064c50081dc951cbd853833cb5a12b",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "9e06a17d87d8c810b2d4b077ec0745379b80ab8408647fd9cdf8e3f9d25fc376",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerIsPlaying@@YIHPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerIsPlaying@@YIHPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226960,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4226976,
+      "method": "00407fa0",
+      "body_bytes": 30,
+      "body_sha256": "4af2997f8faeec00dcebc3456cd25fa6557b4d585e9e06afc06bd01579892f6d",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "301d3ba90881a6d41ee19ef1691256d6d5059fa5430b3e2cfdb2474fc6d16dec",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerSetName@@YIXPAUAudioStreamer@@PBD@Z",
+      "symbol_prefix": "?AudioStreamerSetName@@YIXPAUAudioStreamer@@PBD@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 20,
+          "symbol": "_strncpy",
+          "target": 7873488,
+          "addend": 0,
+          "resolved": 3646494
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4226976,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227008,
+      "method": "00407fc0",
+      "body_bytes": 7,
+      "body_sha256": "44b4189a47b76c2243109ee516e46ec2c15ff98b61cce5ccc36b172ba2f9831e",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "bab2a8418d64a374b79da69232e6c434031b268787fa19b7c1a71d95ba75e9ae",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerName@@YIPBDPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerName@@YIPBDPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227008,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227024,
+      "method": "00407fd0",
+      "body_bytes": 16,
+      "body_sha256": "1766525035e333bb10965c95f28b97cf0e0f5b2b61fc1acb62c889baec1b1205",
+      "padding_bytes": 0,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "1766525035e333bb10965c95f28b97cf0e0f5b2b61fc1acb62c889baec1b1205",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerFadeIn@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerFadeIn@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?AudioLevelAdjust@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223136,
+          "addend": 0,
+          "resolved": 4294963392
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227024,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227040,
+      "method": "00407fe0",
+      "body_bytes": 13,
+      "body_sha256": "433feca9577e1fbce1da2147a5b704939685986ebbf125c9ee8ad7db8134bc2e",
+      "padding_bytes": 3,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "6df4e1e3c64ad2a1320d5a1693b024775545752498b14539b0be11887dcf8b5d",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerFadeOut@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerFadeOut@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 20,
+          "symbol": "?AudioLevelAdjust@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223136,
+          "addend": 0,
+          "resolved": 4294963379
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227040,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227056,
+      "method": "00407ff0",
+      "body_bytes": 28,
+      "body_sha256": "789b7f415c3a03b97e270aa88c66727597d99b94cc611df20f1987bab57f980a",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "433ec66424d5036b53b1d75d0eb67dc8caa5424d948b596018ab8c3e7e3d63e8",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerIsFading@@YIHPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerIsFading@@YIHPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227056,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227088,
+      "method": "00408010",
+      "body_bytes": 68,
+      "body_sha256": "085961189f8428030e4ad34db1a14c67df1a48cb5c9544232e273becf521fda5",
+      "padding_bytes": 12,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "911881f8bf20bfdfcc966bd393082aaf346509deaf1177e8dbfb0ed866dc9ad1",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerWaitForFade@@YIXPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerWaitForFade@@YIXPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 6,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 4790
+        },
+        {
+          "offset": 43,
+          "kind": 20,
+          "symbol": "?AudioGetTime@@YI_KXZ",
+          "target": 4231888,
+          "addend": 0,
+          "resolved": 4753
+        },
+        {
+          "offset": 58,
+          "kind": 20,
+          "symbol": "?Call_Back@@YIXXZ",
+          "target": 4726704,
+          "addend": 0,
+          "resolved": 499554
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227088,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227168,
+      "method": "00408060",
+      "body_bytes": 7,
+      "body_sha256": "40453801a9994535490bc0a953bba00cb1a9df876deb539c75647b585cda3f2a",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "2d2ea69d141decaacf0a4f3cdbd62070b09b279c0708d6bd021efb879ba52781",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerEndTimeStamp@@YI_KPAUAudioStreamer@@@Z",
+      "symbol_prefix": "?AudioStreamerEndTimeStamp@@YI_KPAUAudioStreamer@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227168,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227184,
+      "method": "00408070",
+      "body_bytes": 72,
+      "body_sha256": "0b5c4d10bdfbbeada982315cb72a2065416d37a98ca468b29e77115923484bb3",
+      "padding_bytes": 8,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "5c47ed1fe43d228180cf758a76b300df9d3b5d592edf8b05e005873a9700d6ae",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerStarve@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerStarve@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963820
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 49,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963819
+        },
+        {
+          "offset": 60,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 66,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227184,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227264,
+      "method": "004080c0",
+      "body_bytes": 96,
+      "body_sha256": "d64d35f72d81fe08df56972c61175961cd94401197704a8a1c78579d758009f8",
+      "padding_bytes": 0,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "d64d35f72d81fe08df56972c61175961cd94401197704a8a1c78579d758009f8",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerStopAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerStopAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963740
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 58,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 68,
+          "kind": 20,
+          "symbol": "?AudioChannelStop@@YIXPAUAudioChannel@@@Z",
+          "target": 4203952,
+          "addend": 0,
+          "resolved": 4294943912
+        },
+        {
+          "offset": 73,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 82,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963706
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227264,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227360,
+      "method": "00408120",
+      "body_bytes": 48,
+      "body_sha256": "7bcf0e9af0f626ee237b9fd01857e87641c647deda31d19a50490646a717d579",
+      "padding_bytes": 0,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "7bcf0e9af0f626ee237b9fd01857e87641c647deda31d19a50490646a717d579",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerLockAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerLockAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963645
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963653
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227360,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227408,
+      "method": "00408150",
+      "body_bytes": 62,
+      "body_sha256": "00162c3c91df412065ad07cd0d8b0c10b85eb7a9a8e31a32b74b65ccdde220c1",
+      "padding_bytes": 2,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "833dc509376db80b869482acc146668baac679c5b6de3a372b53419e1c000d69",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerUnlockAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerUnlockAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 15,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963597
+        },
+        {
+          "offset": 53,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963591
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227408,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227472,
+      "method": "00408190",
+      "body_bytes": 123,
+      "body_sha256": "7ac484843aeb15e1864be887c82434fe0c3227e153d5c2766fb1b04592d7aea4",
+      "padding_bytes": 5,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "eeb3b6c477dab7727c5bd193a8101c1db6f8c9a677fc52af7c8d8c96259e45d4",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerPauseAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerPauseAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963532
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 58,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 68,
+          "kind": 20,
+          "symbol": "?AudioChannelPause@@YIXPAUAudioChannel@@@Z",
+          "target": 4204032,
+          "addend": 0,
+          "resolved": 4294943784
+        },
+        {
+          "offset": 87,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 109,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963471
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227472,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227600,
+      "method": "00408210",
+      "body_bytes": 151,
+      "body_sha256": "8c0719c4da412de24b106940455b491339d8252c446402b6cb52e3c8fa0be9c1",
+      "padding_bytes": 9,
+      "full_extent_bytes": 160,
+      "full_extent_sha256": "8a2bff822954f01d781719466905c7a0dae6bdf15de564255e1fac1e8269b015",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerResumeAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerResumeAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963400
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "__imp__LeaveCriticalSection@4",
+          "target": 7971296,
+          "addend": 0,
+          "resolved": 7971296
+        },
+        {
+          "offset": 40,
+          "kind": 6,
+          "symbol": "__imp__EnterCriticalSection@4",
+          "target": 7971292,
+          "addend": 0,
+          "resolved": 7971292
+        },
+        {
+          "offset": 99,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 123,
+          "kind": 20,
+          "symbol": "?AudioChannelResume@@YIXPAUAudioChannel@@@Z",
+          "target": 4204112,
+          "addend": 0,
+          "resolved": 4294943681
+        },
+        {
+          "offset": 128,
+          "kind": 6,
+          "symbol": "_streamLock",
+          "target": 8590600,
+          "addend": 0,
+          "resolved": 8590600
+        },
+        {
+          "offset": 137,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963315
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227600,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227760,
+      "method": "004082b0",
+      "body_bytes": 54,
+      "body_sha256": "c195509864bf5ae99a8f112ffda6be041e8e3c79e12bf52347dcfa0b5fe1e35a",
+      "padding_bytes": 10,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "73f768a00d87751126aa4e4a72d48e1c42e3cb7aa55f00fd71642af8130dd468",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerFadeOutAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerFadeOutAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963244
+        },
+        {
+          "offset": 35,
+          "kind": 20,
+          "symbol": "?AudioLevelAdjust@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223136,
+          "addend": 0,
+          "resolved": 4294962633
+        },
+        {
+          "offset": 42,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963250
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227760,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227824,
+      "method": "004082f0",
+      "body_bytes": 57,
+      "body_sha256": "2336b5e36a4da722a88c493799f00d6da14c933600279e100f088667bc9535f2",
+      "padding_bytes": 7,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "0ed64124cb83ec092addb115cbd57295e1cbdf99b10bebb55ccda9126b37a907",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerFadeInAllStreams@@YIXXZ",
+      "symbol_prefix": "?AudioStreamerFadeInAllStreams@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963180
+        },
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "?AudioLevelAdjust@@YIXPAUAudioLevel@@H@Z",
+          "target": 4223136,
+          "addend": 0,
+          "resolved": 4294962566
+        },
+        {
+          "offset": 45,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963183
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227824,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4227888,
+      "method": "00408330",
+      "body_bytes": 67,
+      "body_sha256": "c16f66f9f373d663ecd3dc61e5bda94399f7ff4dc65ed833843029fdfc66b7c7",
+      "padding_bytes": 13,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "1c98b61497c63e07c703c51e2c1ea7c0a69eecc20c03e6cfb49a271b6f735523",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioStreamerAllFaded@@YIHXZ",
+      "symbol_prefix": "?AudioStreamerAllFaded@@YIHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_initialized",
+          "target": 8590636,
+          "addend": 0,
+          "resolved": 8590636
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_streams",
+          "target": 8590624,
+          "addend": 0,
+          "resolved": 8590624
+        },
+        {
+          "offset": 16,
+          "kind": 20,
+          "symbol": "?ListFirstItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223728,
+          "addend": 0,
+          "resolved": 4294963116
+        },
+        {
+          "offset": 46,
+          "kind": 20,
+          "symbol": "?ListNextItem@@YIPAUListNode@@PAU1@@Z",
+          "target": 4223760,
+          "addend": 0,
+          "resolved": 4294963118
+        }
+      ],
+      "source_sha256": "cf3857c3363df25ff1a1e02ac28c17bb65d5f15c96fb09d3f3a3396b1ee64f13",
+      "source": "src/audplay.cpp",
+      "population": "rebuild-audplay",
+      "source_order": 4227888,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

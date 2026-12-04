@@ -1,0 +1,365 @@
+{
+  "id": "rebuild-audtimer",
+  "population": {
+    "id": "rebuild-audtimer",
+    "inventory_sha256": "a2ca12dbb0ad1622bd8f7be6d2257cb2dec60b994a9e40eca98da634173ace94",
+    "gaps_sha256": "1b6da73f6516d3da739fa6a90b068354ff80f5c0bc97bb852e5b155d8f7a5f0b",
+    "historical_population_sha256": "647395c6c56b1081402e709e56a8036a722f822687da892a5efef842ab69051a",
+    "historical_acceptance_sha256": "3fa64c3aba793d324c54eb67854f2788cae7f982e27afb1e9dd79e132e4b648e"
+  },
+  "references": {
+    "__imp__QueryPerformanceFrequency@4": 7971276,
+    "__alldiv": 7873744,
+    "_timerMilliSecScale": 8590648,
+    "_timerFunc": 8590680,
+    "?highResGetTime@@YI_KXZ": 4231904,
+    "?failsafeGetTime@@YI_KXZ": 4231952,
+    "__imp__QueryPerformanceCounter@4": 7971272,
+    "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC": 8590684,
+    "_?ph@?1??failsafeGetTime@@YI_KXZ@4QAIA": 7972692,
+    "_?pl@?1??failsafeGetTime@@YI_KXZ@4QAIA": 7972688,
+    "__imp__timeGetTime@0": 7972132,
+    "_?time@?1??failsafeGetTime@@YI_KXZ@4_KC": 8179176,
+    "?InitAudioTimer@@YIXXZ": 4231808,
+    "?AudioGetTime@@YI_KXZ": 4231888
+  },
+  "regions": [
+    {
+      "entry": 4231808,
+      "method": "00409280",
+      "body_bytes": 79,
+      "body_sha256": "fb888b2f57458a6e62d4dd7b8bad724d17b6ab18be03dfb6df941d8b6a782783",
+      "padding_bytes": 1,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "f64bab1363722061e7c77926ca1cf025de4cc2b6a2a6da1b5170c389899dc4b6",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?InitAudioTimer@@YIXXZ",
+      "symbol_prefix": "?InitAudioTimer@@YIXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "__imp__QueryPerformanceFrequency@4",
+          "target": 7971276,
+          "addend": 0,
+          "resolved": 7971276
+        },
+        {
+          "offset": 36,
+          "kind": 20,
+          "symbol": "__alldiv",
+          "target": 7873744,
+          "addend": 0,
+          "resolved": 3641896
+        },
+        {
+          "offset": 41,
+          "kind": 6,
+          "symbol": "_timerMilliSecScale",
+          "target": 8590648,
+          "addend": 0,
+          "resolved": 8590648
+        },
+        {
+          "offset": 47,
+          "kind": 6,
+          "symbol": "_timerMilliSecScale",
+          "target": 8590648,
+          "addend": 4,
+          "resolved": 8590652
+        },
+        {
+          "offset": 53,
+          "kind": 6,
+          "symbol": "_timerFunc",
+          "target": 8590680,
+          "addend": 0,
+          "resolved": 8590680
+        },
+        {
+          "offset": 57,
+          "kind": 6,
+          "symbol": "?highResGetTime@@YI_KXZ",
+          "target": 4231904,
+          "addend": 0,
+          "resolved": 4231904
+        },
+        {
+          "offset": 67,
+          "kind": 6,
+          "symbol": "_timerFunc",
+          "target": 8590680,
+          "addend": 0,
+          "resolved": 8590680
+        },
+        {
+          "offset": 71,
+          "kind": 6,
+          "symbol": "?failsafeGetTime@@YI_KXZ",
+          "target": 4231952,
+          "addend": 0,
+          "resolved": 4231952
+        }
+      ],
+      "source_sha256": "8507b7b3adf8d21fb7f40458ac900ee430ee4225dce8be964592b59bda190049",
+      "source": "src/audtimer.cpp",
+      "population": "rebuild-audtimer",
+      "source_order": 4231808,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231888,
+      "method": "004092d0",
+      "body_bytes": 16,
+      "body_sha256": "f2a4b38d6d78a2511073312779444b2f84c30ca4af6662bbd4a8983545672005",
+      "padding_bytes": 0,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "f2a4b38d6d78a2511073312779444b2f84c30ca4af6662bbd4a8983545672005",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?AudioGetTime@@YI_KXZ",
+      "symbol_prefix": "?AudioGetTime@@YI_KXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_timerFunc",
+          "target": 8590680,
+          "addend": 0,
+          "resolved": 8590680
+        }
+      ],
+      "source_sha256": "8507b7b3adf8d21fb7f40458ac900ee430ee4225dce8be964592b59bda190049",
+      "source": "src/audtimer.cpp",
+      "population": "rebuild-audtimer",
+      "source_order": 4231888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231904,
+      "method": "004092e0",
+      "body_bytes": 47,
+      "body_sha256": "476a169203777f5f164d2cabbeb846eb8db979beb460380c0f05c0ed60ab79fa",
+      "padding_bytes": 1,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "5570c45fe43df8326528fef51eea26c4858d3a11463cd61a69bd42297b795cc8",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?highResGetTime@@YI_KXZ",
+      "symbol_prefix": "?highResGetTime@@YI_KXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "__imp__QueryPerformanceCounter@4",
+          "target": 7971272,
+          "addend": 0,
+          "resolved": 7971272
+        },
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "_timerMilliSecScale",
+          "target": 8590648,
+          "addend": 4,
+          "resolved": 8590652
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_timerMilliSecScale",
+          "target": 8590648,
+          "addend": 0,
+          "resolved": 8590648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__alldiv",
+          "target": 7873744,
+          "addend": 0,
+          "resolved": 3641797
+        }
+      ],
+      "source_sha256": "8507b7b3adf8d21fb7f40458ac900ee430ee4225dce8be964592b59bda190049",
+      "source": "src/audtimer.cpp",
+      "population": "rebuild-audtimer",
+      "source_order": 4231904,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 4231952,
+      "method": "00409310",
+      "body_bytes": 123,
+      "body_sha256": "f5f0c08ce8a06330834cb900e564af5ba1cb09c192677e18de3610e21e8706e3",
+      "padding_bytes": 5,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "925fcdc0b79146f2ea218c4f404901e695e8519b7b5e175f081a71947b2a4585",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?failsafeGetTime@@YI_KXZ",
+      "symbol_prefix": "?failsafeGetTime@@YI_KXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 5,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 17,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "_?ph@?1??failsafeGetTime@@YI_KXZ@4QAIA",
+          "target": 7972692,
+          "addend": 0,
+          "resolved": 7972692
+        },
+        {
+          "offset": 29,
+          "kind": 6,
+          "symbol": "_?pl@?1??failsafeGetTime@@YI_KXZ@4QAIA",
+          "target": 7972688,
+          "addend": 0,
+          "resolved": 7972688
+        },
+        {
+          "offset": 38,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 48,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 53,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 63,
+          "kind": 6,
+          "symbol": "__imp__timeGetTime@0",
+          "target": 7972132,
+          "addend": 0,
+          "resolved": 7972132
+        },
+        {
+          "offset": 76,
+          "kind": 6,
+          "symbol": "_?ph@?1??failsafeGetTime@@YI_KXZ@4QAIA",
+          "target": 7972692,
+          "addend": 0,
+          "resolved": 7972692
+        },
+        {
+          "offset": 84,
+          "kind": 6,
+          "symbol": "_?pl@?1??failsafeGetTime@@YI_KXZ@4QAIA",
+          "target": 7972688,
+          "addend": 0,
+          "resolved": 7972688
+        },
+        {
+          "offset": 91,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 101,
+          "kind": 6,
+          "symbol": "_?calls@?1??failsafeGetTime@@YI_KXZ@4IC",
+          "target": 8590684,
+          "addend": 0,
+          "resolved": 8590684
+        },
+        {
+          "offset": 108,
+          "kind": 6,
+          "symbol": "_?time@?1??failsafeGetTime@@YI_KXZ@4_KC",
+          "target": 8179176,
+          "addend": 0,
+          "resolved": 8179176
+        },
+        {
+          "offset": 114,
+          "kind": 6,
+          "symbol": "_?time@?1??failsafeGetTime@@YI_KXZ@4_KC",
+          "target": 8179176,
+          "addend": 4,
+          "resolved": 8179180
+        }
+      ],
+      "source_sha256": "8507b7b3adf8d21fb7f40458ac900ee430ee4225dce8be964592b59bda190049",
+      "source": "src/audtimer.cpp",
+      "population": "rebuild-audtimer",
+      "source_order": 4231952,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-998"
+    }
+  ]
+}

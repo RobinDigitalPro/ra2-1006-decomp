@@ -1,0 +1,717 @@
+{
+  "id": "rebuild-map3",
+  "population": {
+    "id": "rebuild-map3",
+    "inventory_sha256": "ca76af43ae9444caeed0a29186492e5e1787053f1b11b4edae2cd94c8189d23f",
+    "gaps_sha256": "b958b294939dff25aec3d173c12881b1da86d84cf863ad108cdb855bd6b6818d",
+    "historical_population_sha256": "63189a7a1082b333b46760a6f31c8bad70e38cab8195eb6aa0dfa6618a61b7eb",
+    "historical_acceptance_sha256": "e0c955e20725f7a76d7d9a8c795c3b1d24fb8c4141b6dda46cef4dc370b89f23"
+  },
+  "references": {
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 10943696,
+    "_ISO_TILE_SIZE": 8018760,
+    "_LEPTONS_PER_PIXEL": 10943768,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 10943752,
+    "_ONE_RAD": 8018768,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 10943744,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 10943704,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 10943664,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 10943776,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 10943712,
+    "_CELL_DIAG_SLOPE_ANGLE": 10943736,
+    "_BRIDGE_LEPTON_HEIGHT": 10943760,
+    "_CELL_NONE": 10943688,
+    "_COORD_NONE": 10943720,
+    "_$E2": 5689600,
+    "_$E5": 5689648,
+    "_$E8": 5689680,
+    "_$E11": 5689712,
+    "_$E14": 5689744,
+    "_$E17": 5689776,
+    "_$E20": 5689808,
+    "_$E23": 5689872,
+    "_$E26": 5689920,
+    "_$E29": 5689968,
+    "_$E32": 5690016,
+    "_$E35": 5690032
+  },
+  "regions": [
+    {
+      "entry": 5689600,
+      "method": "0056d100",
+      "body_bytes": 40,
+      "body_sha256": "5bba7201a84c8c6fa634fa60e04d11fded6f2bae450fa46a62434e096703e4b6",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "405476647466000cea38fc31e25f3133d86c60155866e77fbf42f05d1e9f9a1d",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 2183327
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294234866
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10943696,
+          "addend": 0,
+          "resolved": 10943696
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689600,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689648,
+      "method": "0056d130",
+      "body_bytes": 19,
+      "body_sha256": "8c766f451c2b65503abb55261e2d00e194b9654433e4c42daf73323b39bd42cb",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "63fd6728e236a12eb69317e8c7ebb45e90219cbe6a153ce24d7bba1f99876775",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10943696,
+          "addend": 0,
+          "resolved": 10943696
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 8018760,
+          "addend": 0,
+          "resolved": 8018760
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10943768,
+          "addend": 0,
+          "resolved": 10943768
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689680,
+      "method": "0056d150",
+      "body_bytes": 19,
+      "body_sha256": "7f7166100c6fa0ff2ded31eb0e539fba7cef8ed6e9f2c97e2cf754619e3a1974",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "01a7161ee288dd328855b062ab4aa195906aa2d4c0022ce622f05a36d42ded05",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10943768,
+          "addend": 0,
+          "resolved": 10943768
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 10943752,
+          "addend": 0,
+          "resolved": 10943752
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689680,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689712,
+      "method": "0056d170",
+      "body_bytes": 19,
+      "body_sha256": "9ecb95ee606f9bb1031d4c3936ae01670b85fabb2c05270e0165e6e43a4b227d",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "1c41e9af4cf8730a1bd4e25fb0caf9f510ddcc6bd97bc1e6de155a26d70d1b72",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8018768,
+          "addend": 0,
+          "resolved": 8018768
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 10943744,
+          "addend": 0,
+          "resolved": 10943744
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689712,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689744,
+      "method": "0056d190",
+      "body_bytes": 19,
+      "body_sha256": "cddb606989b6bcac470e94247cacbb2914da3aff17006d8d409e9029ff0a5c71",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "45aa70d1a0cb90d90ba61165249648b403958899f5a6890f1b602f1744a3e012",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8018768,
+          "addend": 0,
+          "resolved": 8018768
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10943704,
+          "addend": 0,
+          "resolved": 10943704
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689776,
+      "method": "0056d1b0",
+      "body_bytes": 19,
+      "body_sha256": "85134509a188a5bb7507bc7ff2c7a2619f4bda94114ac949f8cbd92eb8755ad4",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "2463fa96de2c5140501ff943b663a442495cbe6af080c6407657ce72b4779a4a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8018768,
+          "addend": 0,
+          "resolved": 8018768
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10943664,
+          "addend": 0,
+          "resolved": 10943664
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689776,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689808,
+      "method": "0056d1d0",
+      "body_bytes": 49,
+      "body_sha256": "47028495fc9c1b1825e70b72440c845d28481a208189e1c0d2682827a26370bf",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "dc7e33763c2e64d38254f27f3f6705d8bfa4ca52ed25f497875bb414de321d32",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10943664,
+          "addend": 0,
+          "resolved": 10943664
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10943704,
+          "addend": 0,
+          "resolved": 10943704
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 4294234937
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10943696,
+          "addend": 0,
+          "resolved": 10943696
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2170645
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10943776,
+          "addend": 0,
+          "resolved": 10943776
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689808,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689872,
+      "method": "0056d210",
+      "body_bytes": 33,
+      "body_sha256": "75087a2c316610d853defe9d8abcf7c6fca6da1208ed23d1d6608b5621b3490e",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "1114b35e73b806a9a6b1ce98a5af5b873b9951bf82beb9e33fd34d7ca7b47a7a",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10943776,
+          "addend": 0,
+          "resolved": 10943776
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294235017
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 10943712,
+          "addend": 0,
+          "resolved": 10943712
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689872,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689920,
+      "method": "0056d240",
+      "body_bytes": 44,
+      "body_sha256": "ccf40a528f1f0df24356f9b25414eb375aa412a8adb465a09e0806694a20fee0",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "0f0b68c6d3c903d4cba8dd68074203bf892e0e9f1e58aa86e83048db0a2864e1",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10943776,
+          "addend": 0,
+          "resolved": 10943776
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10943696,
+          "addend": 0,
+          "resolved": 10943696
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294234958
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 10943736,
+          "addend": 0,
+          "resolved": 10943736
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689920,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5689968,
+      "method": "0056d270",
+      "body_bytes": 39,
+      "body_sha256": "5456d1491767fdb177c2bdef8ac3e5516265ffee9afaec71c3c9efde95c49ac2",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "0b0765a315bcae3c0f2f1f9a2a4f73d0a604a5ecd82e323ff13e1f89c3745a6d",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10943776,
+          "addend": 0,
+          "resolved": 10943776
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2170496
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 10943760,
+          "addend": 0,
+          "resolved": 10943760
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5689968,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5690016,
+      "method": "0056d2a0",
+      "body_bytes": 15,
+      "body_sha256": "3974fa0712bb23410c341510297a68504deadcb71ec2932eb70566e0af66056d",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "c26bfcf9c322ad39098f390285173c97d32b57f762420888d54cabf16fb7b826",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10943688,
+          "addend": 0,
+          "resolved": 10943688
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10943688,
+          "addend": 2,
+          "resolved": 10943690
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5690016,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5690032,
+      "method": "0056d2b0",
+      "body_bytes": 18,
+      "body_sha256": "8cca27f293f5099d3d190a73f0024cacb737fcaabf9fcd8aa9ef892f22ffaf88",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "aa261c1c5e8492ebf20e5e79dedcd3b40757d4b025f0f3bdcd7222b1b23de2ee",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10943720,
+          "addend": 0,
+          "resolved": 10943720
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10943720,
+          "addend": 4,
+          "resolved": 10943724
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10943720,
+          "addend": 8,
+          "resolved": 10943728
+        }
+      ],
+      "source_sha256": "4d4226b74284f72bc8ff4b8c6546783d96c5ba9809fb23a560d7551ef21aa829",
+      "source": "src/map3.cpp",
+      "population": "rebuild-map3",
+      "source_order": 5690032,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

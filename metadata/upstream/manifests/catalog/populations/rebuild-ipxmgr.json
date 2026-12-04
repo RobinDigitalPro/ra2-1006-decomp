@@ -1,0 +1,5426 @@
+{
+  "id": "rebuild-ipxmgr",
+  "population": {
+    "id": "rebuild-ipxmgr",
+    "inventory_sha256": "43f0a7f1418852672433a98c8f9e4fd8c2f4523486c39d6b7de99522d44545cf",
+    "gaps_sha256": "fe124168a4492470ff9a4eb46d4e36e0bead1982f2de3d93031086f12ceb1621",
+    "historical_population_sha256": "6b250e9cc610af84b27b283ffb9598b0411f6a15277797e98d2b2a699db079ec",
+    "historical_acceptance_sha256": "cadb83b681cd0a357ae36af6f8f1ab1b654c03e98ea04d833da190ac8b7c438f"
+  },
+  "references": {
+    "__real@8@40078000000000000000": 7972608,
+    "__real@8@40008000000000000000": 7972600,
+    "__CIpow": 7872944,
+    "?sqrt@fastmath@@YANN@Z": 4957200,
+    "_CELL_LEPTON_DIAG": 10822824,
+    "_ISO_TILE_SIZE": 8013520,
+    "_LEPTONS_PER_PIXEL": 10822896,
+    "__real@8@3fff8000000000000000": 7972616,
+    "_PIXELS_PER_LEPTON": 10822880,
+    "_ONE_RAD": 8013528,
+    "__real@8@4004b400000000000000": 7972624,
+    "_RAD_45": 10822872,
+    "__real@8@4004f000000000000000": 7972632,
+    "_RAD_60": 10822832,
+    "__real@8@4005b400000000000000": 7972640,
+    "_RAD_90": 10822792,
+    "?tan@fastmath@@YANN@Z": 4957472,
+    "__real@8@3ffe8000000000000000": 7972648,
+    "__ftol": 7860496,
+    "_LEVEL_LEPTON_H": 10822904,
+    "__real@8@3ff78000000000000000": 7972656,
+    "?atan@fastmath@@YANN@Z": 4957616,
+    "_CELL_SLOPE_ANGLE": 10822840,
+    "_CELL_DIAG_SLOPE_ANGLE": 10822864,
+    "_BRIDGE_LEPTON_HEIGHT": 10822888,
+    "_CELL_NONE": 10822816,
+    "_COORD_NONE": 10822848,
+    "_RECT_NONE": 10822800,
+    "??_7IPXManagerClass@@6B@": 8013540,
+    "?PacketTransport@@3PAVWinsockInterfaceClass@@A": 8625232,
+    "??2@YAPAXI@Z": 7872535,
+    "??0IPXInterfaceClass@@QAE@XZ": 7774320,
+    "?Init@WinsockInterfaceClass@@QAE_NXZ": 7778464,
+    "?Stop_Listening@IPXConnClass@@SIHXZ": 5389552,
+    "??_7ConnManClass@@6B@": 8013644,
+    "??_C@_0CA@GGJA@?$CK?$CK?$CK?$CK?5IPXManagerClass?3?3Init?5?$CK?$CK?$CK?6?$AA@": 8249168,
+    "?DebugString@@YAXPBDZZ": 4221168,
+    "?Session@@3VSessionClass@@A": 10736280,
+    "??0IPXGlobalConnClass@@QAE@HHHGG@Z": 5390768,
+    "?Configure@IPXConnClass@@SIXGHPAUIPXHeaderType@@0PAD1H@Z": 5389360,
+    "?Start_Listening@IPXConnClass@@SIHXZ": 5389440,
+    "??_C@_0BO@DNBK@IPX?5Manager?3?5RetryDelta?5?$DN?5?$CFd?6?$AA@": 8249216,
+    "??_C@_0BA@BBAO@MaxAhead?5is?5?$CFd?6?$AA@": 8249200,
+    "??0IPXConnClass@@QAE@HHHGPAVIPXAddressClass@@HPBGH@Z": 5389168,
+    "??_C@_09LEIE@Multicast?$AA@": 8249248,
+    "?Narrow_To_Wide@@YIPAGPBD@Z": 7315840,
+    "_wcscpy": 7878281,
+    "?Is_Broadcast@IPXAddressClass@@QAEHXZ": 5387616,
+    "??_C@_0BC@EBI@Send?5overflow?5?$CFd?6?$AA@": 8249260,
+    "_wcsicmp": 7955224,
+    "_?$S75@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4EA": 10822860,
+    "_htonl@4": 7871334,
+    "_?loopback@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4PAKA": 10822908,
+    "?OwnerTalk@@3VOwnerTalkClass@@A": 11234584,
+    "?LoopbackPort@@3HA": 8347868,
+    "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z": 5388352,
+    "??_C@_0CN@EOBI@Forwarding?5packet?5from?5?$CFs?5?$DL?5?$CFd?5t@": 8249392,
+    "?Get_Node@IPXAddressClass@@QAEXQAE@Z": 5387552,
+    "??_C@_0EI@ODOI@Packet?5is?5supposed?5to?5be?5forward@": 8249320,
+    "??0IPXAddressClass@@QAE@XZ": 5387280,
+    "?Set_Node@IPXAddressClass@@QAEXQAE@Z": 5387584,
+    "?Set_Port@IPXAddressClass@@QAEXG@Z": 5388640,
+    "??_C@_0CF@DLAK@Forwarding?5packet?5from?5router?5to@": 8249280,
+    "??_C@_0CM@DKLM@Adding?5packet?5from?5?$CFs?5?$DL?5?$CFd?5to?5gl@": 8250080,
+    "?Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z": 5397952,
+    "?Is_Same_Node@IPXAddressClass@@QAE_NAAV1@@Z": 5387920,
+    "??_C@_0CM@PDEC@NAT?5Alert?5?9?5port?5number?5fiddling@": 8250036,
+    "_strncpy": 7873488,
+    "?Wide_To_Narrow@@YIPADPBG@Z": 7315744,
+    "_stricmp": 7872288,
+    "??_C@_0CP@PONL@Player?5?$CFs?5is?5having?5his?5port?5tra@": 8249988,
+    "?Set_Port@OwnerTalkClass@@QAEXHG@Z": 6552416,
+    "?Set_Address@OwnerTalkClass@@QAEXHPAVIPXAddressClass@@@Z": 6551968,
+    "?Player_To_Slot@SessionClass@@QAEHH@Z": 6762384,
+    "??_C@_0CF@NJLG@Set?5address?5for?5connection?5?$CFd?5to@": 8249948,
+    "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A": 10691224,
+    "?Am_I_Master@SessionClass@@QAE_NPAVHouseClass@@@Z": 6746448,
+    "?Frame@@3HA": 10751276,
+    "??_C@_0DL@CJLA@Frame?5?$CFd?0?5Router?5apparently?5chan@": 8249888,
+    "??_C@_0DG@GNPP@Adding?5?$DP?$DP?$DP?5packet?5?$CFd?5from?5?$CFs?5?$DL?5?$CF@": 8249832,
+    "??_C@_0DG@PFJH@Adding?5ACK?5packet?5?$CFd?5from?5?$CFs?5?$DL?5?$CF@": 8249776,
+    "??_C@_0DN@NBLK@Adding?5DATA_NOACK?5packet?5?$CFd?5from@": 8249712,
+    "??_C@_0DL@BHNN@Adding?5DATA_ACK?5packet?5?$CFd?5from?5?$CF@": 8249652,
+    "??_C@_0BM@KMFP@Receive?5buffer?5overflow?5?$CFd?6?$AA@": 8249624,
+    "?Mask_From_ID@OwnerTalkClass@@QAEEH@Z": 6550720,
+    "??8IPXAddressClass@@QAE_NAAV0@@Z": 5387728,
+    "?ScenarioInit@@3HA": 10749812,
+    "??_C@_0BM@FHJ@Reecive?5buffer?5overflow?5?$CFd?6?$AA@": 8249596,
+    "??9IPXAddressClass@@QAE_NAAV0@@Z": 5387968,
+    "??_C@_0CJ@GHHE@GlobalChannel?5recive?5buffer?5over@": 8249552,
+    "??_C@_0CJ@MGKD@RouterChannel?5recive?5buffer?5over@": 8249508,
+    "?Handle_Router_Messages@OwnerTalkClass@@QAEXXZ": 6551616,
+    "??_C@_0CA@FIDK@Multicast?5channel?5has?5gone?5bad?6?$AA@": 8249476,
+    "??_C@_0CE@KCEH@Error?5?9?5Connection?5?$CFd?5has?5gone?5b@": 8249440,
+    "?Avg_Response_Time@CommBufferClass@@QAEIXZ": 4721248,
+    "?PlayerPtr@@3PAVHouseClass@@A": 10706356,
+    "?WideToCharString@OwnerDraw@@YIXPADPBGH@Z": 7315696,
+    "?Max_Response_Time@CommBufferClass@@QAEIXZ": 4721264,
+    "?CompositeSurface@@3PAVSurface@@A": 8624484,
+    "??_C@_1BO@JIKG@?$AAR?$AAt?$AAr?$AAy?$AA?5?$AAd?$AAe?$AAl?$AAt?$AAa?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250532,
+    "_swprintf": 7878500,
+    "??_C@_04HPIL@Grey?$AA@": 8225720,
+    "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z": 6700336,
+    "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ": 4815680,
+    "??_C@_1CC@MIAJ@?$AAR?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAi?$AAm?$AAe?$AAo?$AAu?$AAt?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250496,
+    "??_C@_1BO@HEMD@?$AAL?$AAa?$AAt?$AA?5?$AAF?$AAu?$AAd?$AAg?$AAe?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250464,
+    "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A": 10977472,
+    "??RSystemTimerClass@@QBEHXZ": 6923312,
+    "?SentFrameSyncCount@@3HA": 11231972,
+    "??_C@_1BE@DICJ@?$AAF?$AAS?$AAP?$AAS?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250444,
+    "?Ipx@@3VIPXManagerClass@@A": 10750328,
+    "??_C@_1BI@LPOL@?$AAM?$AAC?$AA?5?$AAr?$AAe?$AAs?$AAp?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250420,
+    "?RouterResponseTimes@@3PAIA": 10972296,
+    "??_C@_15DEDE@?$AA?$CF?$AAs?$AA?$AA@": 8232084,
+    "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A": 11235064,
+    "??_C@_1BM@BLOM@?$AAA?$AAv?$AAe?$AAr?$AAa?$AAg?$AAe?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250392,
+    "??_C@_1BM@NAGD@?$AAM?$AAa?$AAx?$AA?5?$AA?5?$AA?5?$AA?5?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250364,
+    "??_C@_1BM@OIF@?$AAR?$AAe?$AAs?$AAe?$AAn?$AAd?$AAs?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250336,
+    "??_C@_1BM@DACE@?$AAN?$AAu?$AAm?$AA?5?$AAl?$AAo?$AAs?$AAt?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250308,
+    "??_C@_1BM@ONCH@?$AAP?$AAc?$AAn?$AAt?$AA?5?$AAl?$AAo?$AAs?$AAt?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250280,
+    "??_C@_1BK@GNEK@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250252,
+    "??_C@_1BK@CPKN@?$AAF?$AAr?$AAa?$AAm?$AAe?$AA?5?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250224,
+    "??_C@_1CC@BJLO@?$AAQ?$AAu?$AAe?$AAu?$AAe?$AA?5?$AAs?$AA?1?$AAr?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?1?$AA?$CF?$AAd?$AA?$AA@": 8250188,
+    "??_C@_1CE@IEFB@?$AAM?$AAi?$AAs?$AAs?$AAe?$AAd?$AA?5?$AAo?$AA?1?$AAm?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?1?$AA?$CF?$AAd?$AA?$AA@": 8250152,
+    "??_C@_1BM@IADI@?$AAR?$AAo?$AAu?$AAt?$AA?5?$AAr?$AAe?$AAs?$AAp?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@": 8250124,
+    "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z": 4721280,
+    "?Get_Send@CommBufferClass@@QAEPAUSendQueueType@@H@Z": 4720384,
+    "?Set_Bridge@IPXGlobalConnClass@@QAEXQAE@Z": 5392912,
+    "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z": 4721328,
+    "??1IPXManagerClass@@UAE@XZ": 5394736,
+    "??3@YAXPAX@Z": 7871803,
+    "_$E2": 5393984,
+    "_$E5": 5394032,
+    "_$E8": 5394064,
+    "_$E11": 5394096,
+    "_$E14": 5394128,
+    "_$E17": 5394160,
+    "_$E20": 5394192,
+    "_$E23": 5394256,
+    "_$E26": 5394304,
+    "_$E29": 5394352,
+    "_$E32": 5394400,
+    "_$E35": 5394416,
+    "_$E38": 5394448,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "??0IPXManagerClass@@QAE@HHHHGG@Z": 5394480,
+    "??_GIPXManagerClass@@UAEPAXI@Z": 5404752,
+    "??_R0?AVConnManClass@@@8": 8249104,
+    "??_7type_info@@6B@": 8066532,
+    "??_R0?AVIPXManagerClass@@@8": 8249136,
+    "__purecall": 4950368,
+    "??_GConnManClass@@UAEPAXI@Z": 5404784,
+    "?Init@IPXManagerClass@@QAEHXZ": 5394880,
+    "?Is_IPX@IPXManagerClass@@QAEHXZ": 5395344,
+    "?Set_Timing@IPXManagerClass@@UAEXIII_N@Z": 5395360,
+    "?Set_External_Timing@IPXManagerClass@@UAEXIII@Z": 5395536,
+    "?Save_Timing@IPXManagerClass@@UAEXXZ": 5395584,
+    "?Restore_Timing@IPXManagerClass@@UAEXXZ": 5395616,
+    "?Set_Lobby_Timing@IPXManagerClass@@UAEXIII@Z": 5395648,
+    "?Create_Connection@IPXManagerClass@@QAEHHPBGPAVIPXAddressClass@@@Z": 5395712,
+    "?Create_Multicast_Connection@IPXManagerClass@@QAEHXZ": 5395888,
+    "?Delete_Connection@IPXManagerClass@@QAEHH@Z": 5396032,
+    "?Num_Connections@IPXManagerClass@@UAEHXZ": 5396176,
+    "?Connection_ID@IPXManagerClass@@UAEHH@Z": 5396192,
+    "?Connection_Name@IPXManagerClass@@QAEPAGH@Z": 5396224,
+    "?Connection_Address@IPXManagerClass@@QAEPAVIPXAddressClass@@H@Z": 5396288,
+    "?Connection_Index@IPXManagerClass@@UAEHH@Z": 5396352,
+    "?Index_Of_Connection@IPXManagerClass@@UAEHPAVIPXConnClass@@@Z": 5396400,
+    "?Set_Connection_Parms@IPXManagerClass@@QAEXHHPBG@Z": 5396480,
+    "?Send_Global_Message@IPXManagerClass@@QAEHPAXHHPAVIPXAddressClass@@GK@Z": 5396528,
+    "?Send_Global_Message_To_Player@IPXManagerClass@@QAEHPAXHHH@Z": 5396656,
+    "?Send_Global_Message_To_Name@IPXManagerClass@@QAEHPAXHHPBG@Z": 5396896,
+    "?Get_Global_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z": 5397168,
+    "?Peek_Global_Message@IPXManagerClass@@QAEHHPAXPAHPAVIPXAddressClass@@PAGPAK@Z": 5397232,
+    "?Mark_Global_Message_Read@IPXManagerClass@@QAEXH@Z": 5397296,
+    "?Send_Lobby_Message@IPXManagerClass@@QAEHPAXH_N@Z": 5397328,
+    "?Get_Lobby_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z": 5397440,
+    "?Send_Private_Message@IPXManagerClass@@UAEHPAXHHH@Z": 5397504,
+    "?Get_Private_Message@IPXManagerClass@@UAEHPAXPAH1@Z": 5397808,
+    "?Service@IPXManagerClass@@UAEHXZ": 5398368,
+    "?Set_Connection_Address@IPXManagerClass@@QAEXHPAVIPXAddressClass@@@Z": 5401072,
+    "?Get_Bad_Connection@IPXManagerClass@@QAEHXZ": 5401136,
+    "?Global_Num_Send@IPXManagerClass@@UAEHXZ": 5401152,
+    "?Global_Num_Receive@IPXManagerClass@@UAEHXZ": 5401184,
+    "?Lobby_Num_Send@IPXManagerClass@@UAEHXZ": 5401216,
+    "?Lobby_Num_Receive@IPXManagerClass@@UAEHXZ": 5401248,
+    "?Private_Num_Send@IPXManagerClass@@UAEHH@Z": 5401280,
+    "?Private_Num_Receive@IPXManagerClass@@UAEHH@Z": 5401392,
+    "?Set_Socket@IPXManagerClass@@QAEXG@Z": 5401504,
+    "?Response_Time@IPXManagerClass@@UAEIXZ": 5401536,
+    "?Avg_Response_Time@IPXManagerClass@@UAEIH@Z": 5401616,
+    "?Global_Response_Time@IPXManagerClass@@QAEIXZ": 5401648,
+    "?Lobby_Response_Time@IPXManagerClass@@QAEIXZ": 5401680,
+    "?Multicast_Response_Time@IPXManagerClass@@QAEIXZ": 5401712,
+    "?Store_Stats@IPXManagerClass@@UAEXXZ": 5401744,
+    "?Multiplayer_Debug_Print@IPXManagerClass@@QAEXXZ": 5402000,
+    "?Reset_Response_Time@IPXManagerClass@@UAEX_N@Z": 5404208,
+    "?Oldest_Send@IPXManagerClass@@QAEPAXXZ": 5404320,
+    "?Set_Bridge@IPXManagerClass@@QAEXQAE@Z": 5404464,
+    "?Configure_Debug@IPXManagerClass@@UAEXHHHPAPADHH@Z": 5404496,
+    "?Mono_Debug_Print@IPXManagerClass@@UAEXHH@Z": 5404592,
+    "?Set_Lobby_Address@IPXManagerClass@@QAEXPAVIPXAddressClass@@@Z": 5404608,
+    "?Clear_Global_Routed@IPXManagerClass@@QAEXXZ": 5404656,
+    "?Set_Global_Routed@IPXManagerClass@@QAEXXZ": 5404672,
+    "?Discard_Global_Packets_To@IPXManagerClass@@QAEXPAVIPXAddressClass@@G@Z": 5404688,
+    "?Discard_Old_Global_Packets@IPXManagerClass@@QAEXH@Z": 5404720,
+    "??_EWstring@@QAEPAXI@Z": 4239168,
+    "??1Wstring@@QAE@XZ": 7789024,
+    "??_I@YGXPAXIHP6EX0@Z@Z": 4239104
+  },
+  "regions": [
+    {
+      "entry": 5393984,
+      "method": "00524e40",
+      "body_bytes": 40,
+      "body_sha256": "ecb4d5ffe1fddbcee9c18158ecdb4cbc1edd1e5c3d2cfe3d2b9a8aed8b9bd1c5",
+      "padding_bytes": 8,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "55967f7fadffe8b6cd745bfee43009f0cc88abf714b8ce4b26b411c1dce1d322",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@40078000000000000000",
+          "target": 7972608,
+          "addend": 0,
+          "resolved": 7972608
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@40008000000000000000",
+          "target": 7972600,
+          "addend": 0,
+          "resolved": 7972600
+        },
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "__CIpow",
+          "target": 7872944,
+          "addend": 0,
+          "resolved": 2478943
+        },
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?sqrt@fastmath@@YANN@Z",
+          "target": 4957200,
+          "addend": 0,
+          "resolved": 4294530482
+        },
+        {
+          "offset": 32,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10822824,
+          "addend": 0,
+          "resolved": 10822824
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5393984,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394032,
+      "method": "00524e70",
+      "body_bytes": 19,
+      "body_sha256": "6278063eef853028ac6034ebf3f0acbef271ffea92cda7dda9f930b0f889fb40",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "3ffb4e2e8ee06f9bb3ef3fb00d7c4f91f1eb591e98558abe19047d6c6f72f682",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E5",
+      "symbol_prefix": "_$E5",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10822824,
+          "addend": 0,
+          "resolved": 10822824
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_ISO_TILE_SIZE",
+          "target": 8013520,
+          "addend": 0,
+          "resolved": 8013520
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10822896,
+          "addend": 0,
+          "resolved": 10822896
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394032,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394064,
+      "method": "00524e90",
+      "body_bytes": 19,
+      "body_sha256": "a135b0e55842a33dbd18585ff1234a9083718d565557dddfc7402a731d56bf8e",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "67163dfc433c2e9a7c7ed82b7c74640f2eacd0ae1da7bc3be947d4e8f18089a2",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E8",
+      "symbol_prefix": "_$E8",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "__real@8@3fff8000000000000000",
+          "target": 7972616,
+          "addend": 0,
+          "resolved": 7972616
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_LEPTONS_PER_PIXEL",
+          "target": 10822896,
+          "addend": 0,
+          "resolved": 10822896
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_PIXELS_PER_LEPTON",
+          "target": 10822880,
+          "addend": 0,
+          "resolved": 10822880
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394064,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394096,
+      "method": "00524eb0",
+      "body_bytes": 19,
+      "body_sha256": "fd30debe0516d73a95ec2661ec3c00a220cbdb6681d26af4c57de811b2d301d6",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "b8b890749ddadd51e4e18e189b97b86ce4c9ab08902dd128854227df8e95b720",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E11",
+      "symbol_prefix": "_$E11",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8013528,
+          "addend": 0,
+          "resolved": 8013528
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004b400000000000000",
+          "target": 7972624,
+          "addend": 0,
+          "resolved": 7972624
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_45",
+          "target": 10822872,
+          "addend": 0,
+          "resolved": 10822872
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394096,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394128,
+      "method": "00524ed0",
+      "body_bytes": 19,
+      "body_sha256": "98acf7d69eda4ba4ae7142acecbc2a2df584f9b965a873d68f80d94dda00fd12",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "1b4d622b48ba78d4d07d7deac74e83612a5d9d56217861de7132f4840e565fb7",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E14",
+      "symbol_prefix": "_$E14",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8013528,
+          "addend": 0,
+          "resolved": 8013528
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4004f000000000000000",
+          "target": 7972632,
+          "addend": 0,
+          "resolved": 7972632
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10822832,
+          "addend": 0,
+          "resolved": 10822832
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394128,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394160,
+      "method": "00524ef0",
+      "body_bytes": 19,
+      "body_sha256": "0051f6da0d7bb76a843b66d1ae0179374cd04e0bc1aac40bb4acb5ab62adff03",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "bb9d396ac87f2210e0c77793b9323415811cfda23facd83335f47c1588aa2e9d",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E17",
+      "symbol_prefix": "_$E17",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_ONE_RAD",
+          "target": 8013528,
+          "addend": 0,
+          "resolved": 8013528
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "__real@8@4005b400000000000000",
+          "target": 7972640,
+          "addend": 0,
+          "resolved": 7972640
+        },
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10822792,
+          "addend": 0,
+          "resolved": 10822792
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394160,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394192,
+      "method": "00524f10",
+      "body_bytes": 49,
+      "body_sha256": "0e5d09eac79433c8fe6a91e3a0d6239bf9ffabe8d9c5fa904866c4ec0fb2424c",
+      "padding_bytes": 15,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "03fe9deaf349acadbadffa9722570297748504302e4befa6dfdfa6a1f74e5d31",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E20",
+      "symbol_prefix": "_$E20",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_RAD_90",
+          "target": 10822792,
+          "addend": 0,
+          "resolved": 10822792
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RAD_60",
+          "target": 10822832,
+          "addend": 0,
+          "resolved": 10822832
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?tan@fastmath@@YANN@Z",
+          "target": 4957472,
+          "addend": 0,
+          "resolved": 4294530553
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10822824,
+          "addend": 0,
+          "resolved": 10822824
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 39,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2466261
+        },
+        {
+          "offset": 44,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10822904,
+          "addend": 0,
+          "resolved": 10822904
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394192,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394256,
+      "method": "00524f50",
+      "body_bytes": 33,
+      "body_sha256": "0acea3d4c3b7c6a17f418ccfaa8f047a19b37a712edae54307784d49110235c1",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "6e44795822cf55a4bfd29877aee1f5c921dc091c0566483b59c44a06aba3f1f9",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E23",
+      "symbol_prefix": "_$E23",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10822904,
+          "addend": 0,
+          "resolved": 10822904
+        },
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "__real@8@3ff78000000000000000",
+          "target": 7972656,
+          "addend": 0,
+          "resolved": 7972656
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294530633
+        },
+        {
+          "offset": 25,
+          "kind": 6,
+          "symbol": "_CELL_SLOPE_ANGLE",
+          "target": 10822840,
+          "addend": 0,
+          "resolved": 10822840
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394256,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394304,
+      "method": "00524f80",
+      "body_bytes": 44,
+      "body_sha256": "edd9fe9f92f3c09a63de9a822d0f626b83737bc9e39413422e8a66b7cbd01684",
+      "padding_bytes": 4,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "a1cf9baa9d1fe0e6e695a69ed27a07997b07c6a3b6640a1d0838f497ee519857",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E26",
+      "symbol_prefix": "_$E26",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10822904,
+          "addend": 0,
+          "resolved": 10822904
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "_CELL_LEPTON_DIAG",
+          "target": 10822824,
+          "addend": 0,
+          "resolved": 10822824
+        },
+        {
+          "offset": 30,
+          "kind": 20,
+          "symbol": "?atan@fastmath@@YANN@Z",
+          "target": 4957616,
+          "addend": 0,
+          "resolved": 4294530574
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "_CELL_DIAG_SLOPE_ANGLE",
+          "target": 10822864,
+          "addend": 0,
+          "resolved": 10822864
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394304,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394352,
+      "method": "00524fb0",
+      "body_bytes": 39,
+      "body_sha256": "484f719d0122ac5d440280ade5d5056c460829a7c1a89add11113ae647494376",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "3261da586cf5c151ca23f28c6423f038a9021140e7f683fb2361c5d1de6e20c0",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E29",
+      "symbol_prefix": "_$E29",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 2,
+          "kind": 6,
+          "symbol": "_LEVEL_LEPTON_H",
+          "target": 10822904,
+          "addend": 0,
+          "resolved": 10822904
+        },
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "__real@8@3ffe8000000000000000",
+          "target": 7972648,
+          "addend": 0,
+          "resolved": 7972648
+        },
+        {
+          "offset": 28,
+          "kind": 20,
+          "symbol": "__ftol",
+          "target": 7860496,
+          "addend": 0,
+          "resolved": 2466112
+        },
+        {
+          "offset": 33,
+          "kind": 6,
+          "symbol": "_BRIDGE_LEPTON_HEIGHT",
+          "target": 10822888,
+          "addend": 0,
+          "resolved": 10822888
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394352,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394400,
+      "method": "00524fe0",
+      "body_bytes": 15,
+      "body_sha256": "4b6cc88c5ffe96c67f1bf0239b03ba6829f36abbeb8518183d1700008dfe8fa7",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "dcfc8f8082fcd5dbeeb3cf5dbb6e67a6f206ad2bfac0c0f80e8f59cb7f3128d7",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E32",
+      "symbol_prefix": "_$E32",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10822816,
+          "addend": 0,
+          "resolved": 10822816
+        },
+        {
+          "offset": 10,
+          "kind": 6,
+          "symbol": "_CELL_NONE",
+          "target": 10822816,
+          "addend": 2,
+          "resolved": 10822818
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394416,
+      "method": "00524ff0",
+      "body_bytes": 18,
+      "body_sha256": "9668d6ee9a115a9a84ef31cab683e5d9a2539bcebaf86f8a6af9b70e818092bc",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "69546ab173b44c0ca0639e7b7214662df1f8451c8c5c57e848f77774c0999dfa",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E35",
+      "symbol_prefix": "_$E35",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10822848,
+          "addend": 0,
+          "resolved": 10822848
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10822848,
+          "addend": 4,
+          "resolved": 10822852
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_COORD_NONE",
+          "target": 10822848,
+          "addend": 8,
+          "resolved": 10822856
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394416,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394448,
+      "method": "00525010",
+      "body_bytes": 23,
+      "body_sha256": "4d2029d81b7c883bcb82d0086b6eab59f65ae7df62e7f5d023359343fc7a0789",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "02e574970beecea57f68ccbfdc4f10a18b0ddbe4d326103e393f33de61adac4e",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E38",
+      "symbol_prefix": "_$E38",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10822800,
+          "addend": 0,
+          "resolved": 10822800
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10822800,
+          "addend": 4,
+          "resolved": 10822804
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10822800,
+          "addend": 8,
+          "resolved": 10822808
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 10822800,
+          "addend": 12,
+          "resolved": 10822812
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394448,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394480,
+      "method": "00525030",
+      "body_bytes": 247,
+      "body_sha256": "aeb56e726801c3aa1db6beaefce533c28651e7e709b7b45ec3d20a455846eb8f",
+      "padding_bytes": 9,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "2d4075bb8beb44f6539510d79275731adc27100e772575aea8e426fbff44afd7",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0IPXManagerClass@@QAE@HHHHGG@Z",
+      "symbol_prefix": "??0IPXManagerClass@@QAE@HHHHGG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 9,
+          "kind": 6,
+          "symbol": "??_7IPXManagerClass@@6B@",
+          "target": 8013540,
+          "addend": 0,
+          "resolved": 8013540
+        },
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 31,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 41,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2478010
+        },
+        {
+          "offset": 55,
+          "kind": 20,
+          "symbol": "??0IPXInterfaceClass@@QAE@XZ",
+          "target": 7774320,
+          "addend": 0,
+          "resolved": 2379781
+        },
+        {
+          "offset": 66,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 71,
+          "kind": 20,
+          "symbol": "?Init@WinsockInterfaceClass@@QAE_NXZ",
+          "target": 7778464,
+          "addend": 0,
+          "resolved": 2383909
+        },
+        {
+          "offset": 90,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 114,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394480,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394736,
+      "method": "00525130",
+      "body_bytes": 141,
+      "body_sha256": "8bf0a135c5615ccd7ce757a8ceba5243dddcdfbf316b85aaa3d4a3e69126ef03",
+      "padding_bytes": 3,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "9df83189f6e524b8e169e837aeac7d5187be0b04291a925083c1c7cf4c7b6af2",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1IPXManagerClass@@UAE@XZ",
+      "symbol_prefix": "??1IPXManagerClass@@UAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 6,
+          "symbol": "??_7IPXManagerClass@@6B@",
+          "target": 8013540,
+          "addend": 0,
+          "resolved": 8013540
+        },
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "?Stop_Listening@IPXConnClass@@SIHXZ",
+          "target": 5389552,
+          "addend": 0,
+          "resolved": 4294962087
+        },
+        {
+          "offset": 119,
+          "kind": 6,
+          "symbol": "??_7ConnManClass@@6B@",
+          "target": 8013644,
+          "addend": 0,
+          "resolved": 8013644
+        },
+        {
+          "offset": 133,
+          "kind": 6,
+          "symbol": "??_7ConnManClass@@6B@",
+          "target": 8013644,
+          "addend": 0,
+          "resolved": 8013644
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394736,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5394880,
+      "method": "005251c0",
+      "body_bytes": 454,
+      "body_sha256": "852cfbc8b48f1967fd296ce8d342f9ad800c7b086f1a36d08eb074714cdf67c3",
+      "padding_bytes": 10,
+      "full_extent_bytes": 464,
+      "full_extent_sha256": "e38c21c858ddfd105d2b2504a269ce25ac9ad00df39328afa8d7213642b9a856",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Init@IPXManagerClass@@QAEHXZ",
+      "symbol_prefix": "?Init@IPXManagerClass@@QAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 5,
+          "kind": 6,
+          "symbol": "??_C@_0CA@GGJA@?$CK?$CK?$CK?$CK?5IPXManagerClass?3?3Init?5?$CK?$CK?$CK?6?$AA@",
+          "target": 8249168,
+          "addend": 0,
+          "resolved": 8249168
+        },
+        {
+          "offset": 10,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293793570
+        },
+        {
+          "offset": 16,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 47,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 70,
+          "kind": 20,
+          "symbol": "?Stop_Listening@IPXConnClass@@SIHXZ",
+          "target": 5389552,
+          "addend": 0,
+          "resolved": 4294961894
+        },
+        {
+          "offset": 180,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2477471
+        },
+        {
+          "offset": 217,
+          "kind": 20,
+          "symbol": "??0IPXGlobalConnClass@@QAE@HHHGG@Z",
+          "target": 5390768,
+          "addend": 0,
+          "resolved": 4294962963
+        },
+        {
+          "offset": 277,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2477374
+        },
+        {
+          "offset": 313,
+          "kind": 20,
+          "symbol": "??0IPXGlobalConnClass@@QAE@HHHGG@Z",
+          "target": 5390768,
+          "addend": 0,
+          "resolved": 4294962867
+        },
+        {
+          "offset": 404,
+          "kind": 20,
+          "symbol": "?Configure@IPXConnClass@@SIXGHPAUIPXHeaderType@@0PAD1H@Z",
+          "target": 5389360,
+          "addend": 0,
+          "resolved": 4294961368
+        },
+        {
+          "offset": 410,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 423,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 431,
+          "kind": 20,
+          "symbol": "?Start_Listening@IPXConnClass@@SIHXZ",
+          "target": 5389440,
+          "addend": 0,
+          "resolved": 4294961421
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5394880,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395344,
+      "method": "00525390",
+      "body_bytes": 6,
+      "body_sha256": "201604d0476d1021c452e49d76220e8323dc5fb212652ceb56ddd6e56cd15f8f",
+      "padding_bytes": 10,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "9284d5e05c13c757ee6e5a98437d49cd3a4fc37064ddfbf2df36a7be6f88ae84",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Is_IPX@IPXManagerClass@@QAEHXZ",
+      "symbol_prefix": "?Is_IPX@IPXManagerClass@@QAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395344,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395360,
+      "method": "005253a0",
+      "body_bytes": 167,
+      "body_sha256": "ee690ca857ffa9927db7870621047695b3cd7c5b5005cd2c6473f9a517cf0c6a",
+      "padding_bytes": 9,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "92b54ca50514f25c70cd2ffc421535e9e0935a3884dd8ab65dccf72467c589e9",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Timing@IPXManagerClass@@UAEXIII_N@Z",
+      "symbol_prefix": "?Set_Timing@IPXManagerClass@@UAEXIII_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 17,
+          "kind": 6,
+          "symbol": "??_C@_0BO@DNBK@IPX?5Manager?3?5RetryDelta?5?$DN?5?$CFd?6?$AA@",
+          "target": 8249216,
+          "addend": 0,
+          "resolved": 8249216
+        },
+        {
+          "offset": 31,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293793069
+        },
+        {
+          "offset": 36,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 712,
+          "resolved": 10736992
+        },
+        {
+          "offset": 42,
+          "kind": 6,
+          "symbol": "??_C@_0BA@BBAO@MaxAhead?5is?5?$CFd?6?$AA@",
+          "target": 8249200,
+          "addend": 0,
+          "resolved": 8249200
+        },
+        {
+          "offset": 47,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293793053
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395360,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395536,
+      "method": "00525450",
+      "body_bytes": 37,
+      "body_sha256": "f0d95d172577588aef174ddd615185b6a3c0c9c57e2e8ce6c318877f7359156d",
+      "padding_bytes": 11,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "3020d98c9f34f17fdf1717d051022eac7ca2795dd27c42ed4fb7659dd823d571",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_External_Timing@IPXManagerClass@@UAEXIII@Z",
+      "symbol_prefix": "?Set_External_Timing@IPXManagerClass@@UAEXIII@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395536,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395584,
+      "method": "00525480",
+      "body_bytes": 26,
+      "body_sha256": "c0dd342d281537442100bab527f075ee0af70e31635e02143e5738104d8fa314",
+      "padding_bytes": 6,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "c4a43bd7c53e67cc218305227c62c120bc512f109d449db037a2f93696634167",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Save_Timing@IPXManagerClass@@UAEXXZ",
+      "symbol_prefix": "?Save_Timing@IPXManagerClass@@UAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395584,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395616,
+      "method": "005254a0",
+      "body_bytes": 32,
+      "body_sha256": "6e5499414b449d3ad8728b24506fcbe6ed0cd355bc762bb38647da7547e35271",
+      "padding_bytes": 0,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "6e5499414b449d3ad8728b24506fcbe6ed0cd355bc762bb38647da7547e35271",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Restore_Timing@IPXManagerClass@@UAEXXZ",
+      "symbol_prefix": "?Restore_Timing@IPXManagerClass@@UAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395648,
+      "method": "005254c0",
+      "body_bytes": 63,
+      "body_sha256": "403ed465ecd51eb7ea2f5f27ba1bb9e72827bf4a1402011a3e0ba4e5626f9ffe",
+      "padding_bytes": 1,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "0a4d43163ea093836931a383f9fdf3746fe4f8dc177dc593611e981f2d256ef5",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Lobby_Timing@IPXManagerClass@@UAEXIII@Z",
+      "symbol_prefix": "?Set_Lobby_Timing@IPXManagerClass@@UAEXIII@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395712,
+      "method": "00525500",
+      "body_bytes": 171,
+      "body_sha256": "43507bb9c37a1249fd7c361c89d0ab137e4c1c9caba77a48cc09f130c5e77d3d",
+      "padding_bytes": 5,
+      "full_extent_bytes": 176,
+      "full_extent_sha256": "48b9b07c05d51be6c7dc9ea5639ac81d182466a94faae3a270bbdc55a10051bd",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Create_Connection@IPXManagerClass@@QAEHHPBGPAVIPXAddressClass@@@Z",
+      "symbol_prefix": "?Create_Connection@IPXManagerClass@@QAEHHPBGPAVIPXAddressClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 34,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2476785
+        },
+        {
+          "offset": 79,
+          "kind": 20,
+          "symbol": "??0IPXConnClass@@QAE@HHHGPAVIPXAddressClass@@HPBGH@Z",
+          "target": 5389168,
+          "addend": 0,
+          "resolved": 4294960669
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395712,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5395888,
+      "method": "005255b0",
+      "body_bytes": 141,
+      "body_sha256": "7003e04add3e434b056fe046da7f5e21d8ecf6c1c078e53b058a40e02284e01e",
+      "padding_bytes": 3,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "5f9f56f0900762b43c7001e590c4fca1b781e4db1c9e0a7edceec98d2b17aa52",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Create_Multicast_Connection@IPXManagerClass@@QAEHXZ",
+      "symbol_prefix": "?Create_Multicast_Connection@IPXManagerClass@@QAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 21,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 2476622
+        },
+        {
+          "offset": 37,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 48,
+          "kind": 6,
+          "symbol": "??_C@_09LEIE@Multicast?$AA@",
+          "target": 8249248,
+          "addend": 0,
+          "resolved": 8249248
+        },
+        {
+          "offset": 53,
+          "kind": 20,
+          "symbol": "?Narrow_To_Wide@@YIPAGPBD@Z",
+          "target": 7315840,
+          "addend": 0,
+          "resolved": 1919895
+        },
+        {
+          "offset": 80,
+          "kind": 20,
+          "symbol": "??0IPXConnClass@@QAE@HHHGPAVIPXAddressClass@@HPBGH@Z",
+          "target": 5389168,
+          "addend": 0,
+          "resolved": 4294960492
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5395888,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396032,
+      "method": "00525640",
+      "body_bytes": 136,
+      "body_sha256": "c6ccfe8dfb99514ef4c7af09ca5f3ae847ec024d0097f30294cf8e568aeaa074",
+      "padding_bytes": 8,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "78fcc922e673cafde372762bc81b8b9dc5ff640f277984eb1b0b7b1ff2c7258a",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Delete_Connection@IPXManagerClass@@QAEHH@Z",
+      "symbol_prefix": "?Delete_Connection@IPXManagerClass@@QAEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396032,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396176,
+      "method": "005256d0",
+      "body_bytes": 4,
+      "body_sha256": "75315a13a7503cb9a126675518a19ff201faa8c510e8a849d0f971d9c61bbb2b",
+      "padding_bytes": 12,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "94380ce7e5b7de595c702a019afcc92fde31c9e6a7aba4c6cbaca1e37f3e54d9",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Num_Connections@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Num_Connections@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396176,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396192,
+      "method": "005256e0",
+      "body_bytes": 29,
+      "body_sha256": "d02f0da7bc23117f1c01dbcd47c74c3062f9c578919da716883e436d5561cb7f",
+      "padding_bytes": 3,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "7756ded586f8ef98cb71a760a6062a0817f9b2182fe4a2589a9194f6a12f5010",
+      "padding_sha256": "e65ca7c06ae3e9bacd16f6d87026d2fd51447f87f8771676568af93c6313d707",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Connection_ID@IPXManagerClass@@UAEHH@Z",
+      "symbol_prefix": "?Connection_ID@IPXManagerClass@@UAEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396192,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396224,
+      "method": "00525700",
+      "body_bytes": 55,
+      "body_sha256": "f79097fbd51fde5c4fe840aa260efeaebe600103e500ca45387ed4addd482966",
+      "padding_bytes": 9,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "1e3daf0e3447aef1704b797d1e559f8a11a17080b5530a6b792ae8602732e4e1",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Connection_Name@IPXManagerClass@@QAEPAGH@Z",
+      "symbol_prefix": "?Connection_Name@IPXManagerClass@@QAEPAGH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396224,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396288,
+      "method": "00525740",
+      "body_bytes": 55,
+      "body_sha256": "a88109335e374682927ad92017c01ced5ed9a7c6c5faa767e62a9fea37805b62",
+      "padding_bytes": 9,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "0d918a762427d430366c3bc28bfb51cdafbe1c0f40c7adbbbb56b16c4781d7d5",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Connection_Address@IPXManagerClass@@QAEPAVIPXAddressClass@@H@Z",
+      "symbol_prefix": "?Connection_Address@IPXManagerClass@@QAEPAVIPXAddressClass@@H@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396288,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396352,
+      "method": "00525780",
+      "body_bytes": 41,
+      "body_sha256": "badd0c7c103a98cbc39f92183d689d2d99ccbbde8b9dfedb637f827f8d99987c",
+      "padding_bytes": 7,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "95cad851d82af3c7671934cebb1ce2e7d7162a3909fc97599452e4fe29a40a6e",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Connection_Index@IPXManagerClass@@UAEHH@Z",
+      "symbol_prefix": "?Connection_Index@IPXManagerClass@@UAEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396352,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396400,
+      "method": "005257b0",
+      "body_bytes": 78,
+      "body_sha256": "97cf5e98e87b4e28a9dee7f33066befe693dc49712b0a3cb5c085666e250ff1b",
+      "padding_bytes": 2,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "25d19056a8ab59689b1c651e273176f5006890d26e325578be4bc3f14cbf97b1",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Index_Of_Connection@IPXManagerClass@@UAEHPAVIPXConnClass@@@Z",
+      "symbol_prefix": "?Index_Of_Connection@IPXManagerClass@@UAEHPAVIPXConnClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396400,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396480,
+      "method": "00525800",
+      "body_bytes": 48,
+      "body_sha256": "1f439820a124db9e738d5a93374ab88469eac2b31f10f58623a4fff234acb4f4",
+      "padding_bytes": 0,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "1f439820a124db9e738d5a93374ab88469eac2b31f10f58623a4fff234acb4f4",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Connection_Parms@IPXManagerClass@@QAEXHHPBG@Z",
+      "symbol_prefix": "?Set_Connection_Parms@IPXManagerClass@@QAEXHHPBG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 37,
+          "kind": 20,
+          "symbol": "_wcscpy",
+          "target": 7878281,
+          "addend": 0,
+          "resolved": 2481760
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396480,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396528,
+      "method": "00525830",
+      "body_bytes": 127,
+      "body_sha256": "f73b9b0e552a732f2f5ac4cf5dd339c380cc7de504f45a5ea9fcfefafba72234",
+      "padding_bytes": 1,
+      "full_extent_bytes": 128,
+      "full_extent_sha256": "47f1f819b65f82e96ab042cf133b4531224b8c544f8355dc17953c6110fd3aa8",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Send_Global_Message@IPXManagerClass@@QAEHPAXHHPAVIPXAddressClass@@GK@Z",
+      "symbol_prefix": "?Send_Global_Message@IPXManagerClass@@QAEHPAXHHPAVIPXAddressClass@@GK@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 38,
+          "kind": 20,
+          "symbol": "?Is_Broadcast@IPXAddressClass@@QAEHXZ",
+          "target": 5387616,
+          "addend": 0,
+          "resolved": 4294958342
+        },
+        {
+          "offset": 101,
+          "kind": 6,
+          "symbol": "??_C@_0BC@EBI@Send?5overflow?5?$CFd?6?$AA@",
+          "target": 8249260,
+          "addend": 0,
+          "resolved": 8249260
+        },
+        {
+          "offset": 106,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293791826
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396528,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396656,
+      "method": "005258b0",
+      "body_bytes": 228,
+      "body_sha256": "5a4cb5fa066ba3ec98130c58badee8dff6840e207d782b232e29e23047911628",
+      "padding_bytes": 12,
+      "full_extent_bytes": 240,
+      "full_extent_sha256": "f39c499a3a246de7e9e4286195c60fae075b2627575345baa5b9c7a010c189e1",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Send_Global_Message_To_Player@IPXManagerClass@@QAEHPAXHHH@Z",
+      "symbol_prefix": "?Send_Global_Message_To_Player@IPXManagerClass@@QAEHPAXHHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 15,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 21,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 82,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 144,
+          "kind": 20,
+          "symbol": "?Is_Broadcast@IPXAddressClass@@QAEHXZ",
+          "target": 5387616,
+          "addend": 0,
+          "resolved": 4294958108
+        },
+        {
+          "offset": 204,
+          "kind": 6,
+          "symbol": "??_C@_0BC@EBI@Send?5overflow?5?$CFd?6?$AA@",
+          "target": 8249260,
+          "addend": 0,
+          "resolved": 8249260
+        },
+        {
+          "offset": 209,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293791595
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5396896,
+      "method": "005259a0",
+      "body_bytes": 258,
+      "body_sha256": "3eec2d2321a3840107e2699d72652c8be9b97517c62896ec461bcb0fb7a6417a",
+      "padding_bytes": 14,
+      "full_extent_bytes": 272,
+      "full_extent_sha256": "976328344de2b9549f9d1af001a61aa944b2bc275bcc44ffae7dedd4c938bfc3",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Send_Global_Message_To_Name@IPXManagerClass@@QAEHPAXHHPBG@Z",
+      "symbol_prefix": "?Send_Global_Message_To_Name@IPXManagerClass@@QAEHPAXHHPBG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 22,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 31,
+          "kind": 20,
+          "symbol": "_wcsicmp",
+          "target": 7955224,
+          "addend": 0,
+          "resolved": 2558293
+        },
+        {
+          "offset": 43,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 58,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 68,
+          "kind": 20,
+          "symbol": "_wcsicmp",
+          "target": 7955224,
+          "addend": 0,
+          "resolved": 2558256
+        },
+        {
+          "offset": 80,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 102,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 117,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 175,
+          "kind": 20,
+          "symbol": "?Is_Broadcast@IPXAddressClass@@QAEHXZ",
+          "target": 5387616,
+          "addend": 0,
+          "resolved": 4294957837
+        },
+        {
+          "offset": 235,
+          "kind": 6,
+          "symbol": "??_C@_0BC@EBI@Send?5overflow?5?$CFd?6?$AA@",
+          "target": 8249260,
+          "addend": 0,
+          "resolved": 8249260
+        },
+        {
+          "offset": 240,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293791324
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5396896,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397168,
+      "method": "00525ab0",
+      "body_bytes": 50,
+      "body_sha256": "3dd9cc8b3b665ec434873f6dd7a14dcbd43f35fa859a52d50a07d5e462e6740f",
+      "padding_bytes": 14,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "3f52392270a7827b699b2eb44a9d2d04be5f658743947959c41b44746c5206cd",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Global_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z",
+      "symbol_prefix": "?Get_Global_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397168,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397232,
+      "method": "00525af0",
+      "body_bytes": 60,
+      "body_sha256": "6ef5cb8d6028a3c957eef35d8f1c8a6c8ece5cdbaf4628ea1e84ada73e718318",
+      "padding_bytes": 4,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "71aea26cc14a05be35d98f08be0c71b24d7d1767804888245634a79e4e7cf1df",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Peek_Global_Message@IPXManagerClass@@QAEHHPAXPAHPAVIPXAddressClass@@PAGPAK@Z",
+      "symbol_prefix": "?Peek_Global_Message@IPXManagerClass@@QAEHHPAXPAHPAVIPXAddressClass@@PAGPAK@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397232,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397296,
+      "method": "00525b30",
+      "body_bytes": 30,
+      "body_sha256": "4baad72f322ef5fd607c4033c579b6964ed0bf15f19d4574f6a082fb9a51f182",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "7ee46c75753b13901d8c5b8e2d5146b20759568ef121384459369702307415e1",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Mark_Global_Message_Read@IPXManagerClass@@QAEXH@Z",
+      "symbol_prefix": "?Mark_Global_Message_Read@IPXManagerClass@@QAEXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397296,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397328,
+      "method": "00525b50",
+      "body_bytes": 107,
+      "body_sha256": "9fe0acf37a186fcd9717ee7a7784c0aad8945a0eb7c8450503e8541c19761188",
+      "padding_bytes": 5,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "d3388cd1d3f3962c6b840d10f53a142aca8129553f0b1f994fd34b842d94c08c",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Send_Lobby_Message@IPXManagerClass@@QAEHPAXH_N@Z",
+      "symbol_prefix": "?Send_Lobby_Message@IPXManagerClass@@QAEHPAXH_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 82,
+          "kind": 6,
+          "symbol": "??_C@_0BC@EBI@Send?5overflow?5?$CFd?6?$AA@",
+          "target": 8249260,
+          "addend": 0,
+          "resolved": 8249260
+        },
+        {
+          "offset": 87,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293791045
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397328,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397440,
+      "method": "00525bc0",
+      "body_bytes": 50,
+      "body_sha256": "2bec12225477ac29a1def43ddf844e2cce9f75ee049c506fb3b9c2243d17b305",
+      "padding_bytes": 14,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "cfea6c44fd92cd0789c12e7638c13ec440c5d521180819b580ae1daaa5e8b2da",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Lobby_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z",
+      "symbol_prefix": "?Get_Lobby_Message@IPXManagerClass@@QAEHPAXPAHPAVIPXAddressClass@@PAG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397440,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397504,
+      "method": "00525c00",
+      "body_bytes": 293,
+      "body_sha256": "27b8152046e8bd617fa769b1de9df603b9ca1e4e270e2a0240c556ec3b5d52ef",
+      "padding_bytes": 11,
+      "full_extent_bytes": 304,
+      "full_extent_sha256": "2e8719e2eb93077b66dc0b2d6e59bd6920908b9125e6e8211edf53a9baef9ae5",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Send_Private_Message@IPXManagerClass@@UAEHPAXHHH@Z",
+      "symbol_prefix": "?Send_Private_Message@IPXManagerClass@@UAEHPAXHHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 54,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 62,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397504,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397808,
+      "method": "00525d30",
+      "body_bytes": 142,
+      "body_sha256": "62886c8d4828a913d9e293a2fd2fc477e558b2491d8ef2c60b82e87667461556",
+      "padding_bytes": 2,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "3b8a7ced616e06a8abe9571d032c9f435148fd6616c102bcb4da464134d3ad98",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Private_Message@IPXManagerClass@@UAEHPAXPAH1@Z",
+      "symbol_prefix": "?Get_Private_Message@IPXManagerClass@@UAEHPAXPAH1@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397808,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5397952,
+      "method": "00525dc0",
+      "body_bytes": 409,
+      "body_sha256": "ab0bdd3988d6047cdb9b4e8b1f5ff9f1b56d4e4e0eb166ae0c3b5c34f64e64ae",
+      "padding_bytes": 7,
+      "full_extent_bytes": 416,
+      "full_extent_sha256": "a8c987a374fa206dd16c9b8db1c91e1f82c0f2d455227278dcdca8c7a2fe61a2",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z",
+      "symbol_prefix": "?Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 1,
+          "kind": 6,
+          "symbol": "_?$S75@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4EA",
+          "target": 10822860,
+          "addend": 0,
+          "resolved": 10822860
+        },
+        {
+          "offset": 24,
+          "kind": 6,
+          "symbol": "_?$S75@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4EA",
+          "target": 10822860,
+          "addend": 0,
+          "resolved": 10822860
+        },
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "_htonl@4",
+          "target": 7871334,
+          "addend": 0,
+          "resolved": 2473349
+        },
+        {
+          "offset": 34,
+          "kind": 6,
+          "symbol": "_?loopback@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4PAKA",
+          "target": 10822908,
+          "addend": 4,
+          "resolved": 10822912
+        },
+        {
+          "offset": 39,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 55,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 68,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 28,
+          "resolved": 11234612
+        },
+        {
+          "offset": 86,
+          "kind": 6,
+          "symbol": "?LoopbackPort@@3HA",
+          "target": 8347868,
+          "addend": 0,
+          "resolved": 8347868
+        },
+        {
+          "offset": 133,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294957559
+        },
+        {
+          "offset": 139,
+          "kind": 6,
+          "symbol": "??_C@_0CN@EOBI@Forwarding?5packet?5from?5?$CFs?5?$DL?5?$CFd?5t@",
+          "target": 8249392,
+          "addend": 0,
+          "resolved": 8249392
+        },
+        {
+          "offset": 144,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293790364
+        },
+        {
+          "offset": 151,
+          "kind": 6,
+          "symbol": "?LoopbackPort@@3HA",
+          "target": 8347868,
+          "addend": 0,
+          "resolved": 8347868
+        },
+        {
+          "offset": 157,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 178,
+          "kind": 6,
+          "symbol": "_?loopback@?1??Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z@4PAKA",
+          "target": 10822908,
+          "addend": 0,
+          "resolved": 10822908
+        },
+        {
+          "offset": 208,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 223,
+          "kind": 20,
+          "symbol": "?Get_Node@IPXAddressClass@@QAEXQAE@Z",
+          "target": 5387552,
+          "addend": 0,
+          "resolved": 4294956669
+        },
+        {
+          "offset": 246,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 257,
+          "kind": 6,
+          "symbol": "??_C@_0EI@ODOI@Packet?5is?5supposed?5to?5be?5forward@",
+          "target": 8249320,
+          "addend": 0,
+          "resolved": 8249320
+        },
+        {
+          "offset": 262,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293790246
+        },
+        {
+          "offset": 294,
+          "kind": 20,
+          "symbol": "??0IPXAddressClass@@QAE@XZ",
+          "target": 5387280,
+          "addend": 0,
+          "resolved": 4294956326
+        },
+        {
+          "offset": 314,
+          "kind": 20,
+          "symbol": "?Set_Node@IPXAddressClass@@QAEXQAE@Z",
+          "target": 5387584,
+          "addend": 0,
+          "resolved": 4294956610
+        },
+        {
+          "offset": 324,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294957656
+        },
+        {
+          "offset": 347,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294957345
+        },
+        {
+          "offset": 353,
+          "kind": 6,
+          "symbol": "??_C@_0CF@DLAK@Forwarding?5packet?5from?5router?5to@",
+          "target": 8249280,
+          "addend": 0,
+          "resolved": 8249280
+        },
+        {
+          "offset": 358,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293790150
+        },
+        {
+          "offset": 367,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5397952,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5398368,
+      "method": "00525f60",
+      "body_bytes": 2691,
+      "body_sha256": "17efc4934b290f84c60fb3a5999ff50b2e667b11d914e194406797efeb93984c",
+      "padding_bytes": 13,
+      "full_extent_bytes": 2704,
+      "full_extent_sha256": "60a50297ba63d65c301679d88edafacef14f0a1f1f2fef5f23540a948e62c907",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Image-derived bound (manifests/image_bounds.csv, image_bounds.py; start call@00466692 +27, end bound row)",
+      "padding_provenance": null,
+      "bound": "image-derived",
+      "symbol": "?Service@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Service@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 25,
+          "kind": 20,
+          "symbol": "??0IPXAddressClass@@QAE@XZ",
+          "target": 5387280,
+          "addend": 0,
+          "resolved": 4294956179
+        },
+        {
+          "offset": 30,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 48,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 195,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294957081
+        },
+        {
+          "offset": 201,
+          "kind": 6,
+          "symbol": "??_C@_0CM@DKLM@Adding?5packet?5from?5?$CFs?5?$DL?5?$CFd?5to?5gl@",
+          "target": 8250080,
+          "addend": 0,
+          "resolved": 8250080
+        },
+        {
+          "offset": 206,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293789886
+        },
+        {
+          "offset": 243,
+          "kind": 20,
+          "symbol": "?Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z",
+          "target": 5397952,
+          "addend": 0,
+          "resolved": 4294966633
+        },
+        {
+          "offset": 292,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 304,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12344,
+          "resolved": 10748624
+        },
+        {
+          "offset": 317,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 328,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 334,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 350,
+          "kind": 20,
+          "symbol": "?Is_Same_Node@IPXAddressClass@@QAE_NAAV1@@Z",
+          "target": 5387920,
+          "addend": 0,
+          "resolved": 4294956494
+        },
+        {
+          "offset": 374,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 395,
+          "kind": 6,
+          "symbol": "??_C@_0CM@PDEC@NAT?5Alert?5?9?5port?5number?5fiddling@",
+          "target": 8250036,
+          "addend": 0,
+          "resolved": 8250036
+        },
+        {
+          "offset": 400,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293789692
+        },
+        {
+          "offset": 508,
+          "kind": 20,
+          "symbol": "_strncpy",
+          "target": 7873488,
+          "addend": 0,
+          "resolved": 2474608
+        },
+        {
+          "offset": 513,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 531,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 544,
+          "kind": 20,
+          "symbol": "?Wide_To_Narrow@@YIPADPBG@Z",
+          "target": 7315744,
+          "addend": 0,
+          "resolved": 1916828
+        },
+        {
+          "offset": 550,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 2473366
+        },
+        {
+          "offset": 562,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 578,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 594,
+          "kind": 20,
+          "symbol": "?Is_Same_Node@IPXAddressClass@@QAE_NAAV1@@Z",
+          "target": 5387920,
+          "addend": 0,
+          "resolved": 4294956250
+        },
+        {
+          "offset": 608,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 637,
+          "kind": 6,
+          "symbol": "??_C@_0CP@PONL@Player?5?$CFs?5is?5having?5his?5port?5tra@",
+          "target": 8249988,
+          "addend": 0,
+          "resolved": 8249988
+        },
+        {
+          "offset": 642,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293789450
+        },
+        {
+          "offset": 654,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 665,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12322,
+          "resolved": 10748602
+        },
+        {
+          "offset": 671,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 682,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 0,
+          "resolved": 11234584
+        },
+        {
+          "offset": 688,
+          "kind": 20,
+          "symbol": "?Set_Port@OwnerTalkClass@@QAEXHG@Z",
+          "target": 6552416,
+          "addend": 0,
+          "resolved": 1153356
+        },
+        {
+          "offset": 708,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 734,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 766,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 782,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956782
+        },
+        {
+          "offset": 788,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 804,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 0,
+          "resolved": 11234584
+        },
+        {
+          "offset": 809,
+          "kind": 20,
+          "symbol": "?Set_Address@OwnerTalkClass@@QAEXHPAVIPXAddressClass@@@Z",
+          "target": 6551968,
+          "addend": 0,
+          "resolved": 1152787
+        },
+        {
+          "offset": 815,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 820,
+          "kind": 20,
+          "symbol": "?Player_To_Slot@SessionClass@@QAEHH@Z",
+          "target": 6762384,
+          "addend": 0,
+          "resolved": 1363192
+        },
+        {
+          "offset": 827,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10240,
+          "resolved": 10746520
+        },
+        {
+          "offset": 861,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 866,
+          "kind": 20,
+          "symbol": "?Player_To_Slot@SessionClass@@QAEHH@Z",
+          "target": 6762384,
+          "addend": 0,
+          "resolved": 1363146
+        },
+        {
+          "offset": 873,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10240,
+          "resolved": 10746520
+        },
+        {
+          "offset": 881,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956683
+        },
+        {
+          "offset": 908,
+          "kind": 20,
+          "symbol": "?Wide_To_Narrow@@YIPADPBG@Z",
+          "target": 7315744,
+          "addend": 0,
+          "resolved": 1916464
+        },
+        {
+          "offset": 914,
+          "kind": 20,
+          "symbol": "_stricmp",
+          "target": 7872288,
+          "addend": 0,
+          "resolved": 2473002
+        },
+        {
+          "offset": 978,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956586
+        },
+        {
+          "offset": 992,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294956284
+        },
+        {
+          "offset": 999,
+          "kind": 6,
+          "symbol": "??_C@_0CF@NJLG@Set?5address?5for?5connection?5?$CFd?5to@",
+          "target": 8249948,
+          "addend": 0,
+          "resolved": 8249948
+        },
+        {
+          "offset": 1004,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293789088
+        },
+        {
+          "offset": 1016,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 9086,
+          "resolved": 10745366
+        },
+        {
+          "offset": 1040,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 1046,
+          "kind": 6,
+          "symbol": "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A",
+          "target": 10691224,
+          "addend": 16,
+          "resolved": 10691240
+        },
+        {
+          "offset": 1064,
+          "kind": 6,
+          "symbol": "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A",
+          "target": 10691224,
+          "addend": 4,
+          "resolved": 10691228
+        },
+        {
+          "offset": 1077,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 1083,
+          "kind": 20,
+          "symbol": "?Am_I_Master@SessionClass@@QAE_NPAVHouseClass@@@Z",
+          "target": 6746448,
+          "addend": 0,
+          "resolved": 1346993
+        },
+        {
+          "offset": 1102,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294956174
+        },
+        {
+          "offset": 1116,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294956160
+        },
+        {
+          "offset": 1122,
+          "kind": 6,
+          "symbol": "?Frame@@3HA",
+          "target": 10751276,
+          "addend": 0,
+          "resolved": 10751276
+        },
+        {
+          "offset": 1129,
+          "kind": 6,
+          "symbol": "??_C@_0DL@CJLA@Frame?5?$CFd?0?5Router?5apparently?5chan@",
+          "target": 8249888,
+          "addend": 0,
+          "resolved": 8249888
+        },
+        {
+          "offset": 1134,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293788958
+        },
+        {
+          "offset": 1179,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956385
+        },
+        {
+          "offset": 1197,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2196,
+          "resolved": 10738476
+        },
+        {
+          "offset": 1207,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2204,
+          "resolved": 10738484
+        },
+        {
+          "offset": 1213,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2196,
+          "resolved": 10738476
+        },
+        {
+          "offset": 1218,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2200,
+          "resolved": 10738480
+        },
+        {
+          "offset": 1223,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956341
+        },
+        {
+          "offset": 1240,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10516,
+          "resolved": 10746796
+        },
+        {
+          "offset": 1250,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10520,
+          "resolved": 10746800
+        },
+        {
+          "offset": 1256,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10516,
+          "resolved": 10746796
+        },
+        {
+          "offset": 1262,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10524,
+          "resolved": 10746804
+        },
+        {
+          "offset": 1267,
+          "kind": 20,
+          "symbol": "?Set_Port@IPXAddressClass@@QAEXG@Z",
+          "target": 5388640,
+          "addend": 0,
+          "resolved": 4294956297
+        },
+        {
+          "offset": 1279,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10540,
+          "resolved": 10746820
+        },
+        {
+          "offset": 1298,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 1384,
+          "kind": 20,
+          "symbol": "?Forward_Router_Packet@IPXManagerClass@@QAE_NPAUCommHeaderType@@PAXHPAVIPXAddressClass@@G@Z",
+          "target": 5397952,
+          "addend": 0,
+          "resolved": 4294965492
+        },
+        {
+          "offset": 1397,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 1498,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955778
+        },
+        {
+          "offset": 1512,
+          "kind": 6,
+          "symbol": "??_C@_0DG@GNPP@Adding?5?$DP?$DP?$DP?5packet?5?$CFd?5from?5?$CFs?5?$DL?5?$CF@",
+          "target": 8249832,
+          "addend": 0,
+          "resolved": 8249832
+        },
+        {
+          "offset": 1535,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955741
+        },
+        {
+          "offset": 1549,
+          "kind": 6,
+          "symbol": "??_C@_0DG@PFJH@Adding?5ACK?5packet?5?$CFd?5from?5?$CFs?5?$DL?5?$CF@",
+          "target": 8249776,
+          "addend": 0,
+          "resolved": 8249776
+        },
+        {
+          "offset": 1573,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955703
+        },
+        {
+          "offset": 1587,
+          "kind": 6,
+          "symbol": "??_C@_0DN@NBLK@Adding?5DATA_NOACK?5packet?5?$CFd?5from@",
+          "target": 8249712,
+          "addend": 0,
+          "resolved": 8249712
+        },
+        {
+          "offset": 1611,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955665
+        },
+        {
+          "offset": 1625,
+          "kind": 6,
+          "symbol": "??_C@_0DL@BHNN@Adding?5DATA_ACK?5packet?5?$CFd?5from?5?$CF@",
+          "target": 8249652,
+          "addend": 0,
+          "resolved": 8249652
+        },
+        {
+          "offset": 1630,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293788462
+        },
+        {
+          "offset": 1681,
+          "kind": 6,
+          "symbol": "??_C@_0BM@KMFP@Receive?5buffer?5overflow?5?$CFd?6?$AA@",
+          "target": 8249624,
+          "addend": 0,
+          "resolved": 8249624
+        },
+        {
+          "offset": 1703,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 1718,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 0,
+          "resolved": 11234584
+        },
+        {
+          "offset": 1723,
+          "kind": 20,
+          "symbol": "?Mask_From_ID@OwnerTalkClass@@QAEEH@Z",
+          "target": 6550720,
+          "addend": 0,
+          "resolved": 1150625
+        },
+        {
+          "offset": 1743,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 1762,
+          "kind": 20,
+          "symbol": "??8IPXAddressClass@@QAE_NAAV0@@Z",
+          "target": 5387728,
+          "addend": 0,
+          "resolved": 4294954890
+        },
+        {
+          "offset": 1794,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 1806,
+          "kind": 6,
+          "symbol": "?ScenarioInit@@3HA",
+          "target": 10749812,
+          "addend": 0,
+          "resolved": 10749812
+        },
+        {
+          "offset": 1820,
+          "kind": 6,
+          "symbol": "?Frame@@3HA",
+          "target": 10751276,
+          "addend": 0,
+          "resolved": 10751276
+        },
+        {
+          "offset": 1832,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 1878,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 1905,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 1977,
+          "kind": 6,
+          "symbol": "??_C@_0BM@FHJ@Reecive?5buffer?5overflow?5?$CFd?6?$AA@",
+          "target": 8249596,
+          "addend": 0,
+          "resolved": 8249596
+        },
+        {
+          "offset": 1982,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293788110
+        },
+        {
+          "offset": 1991,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 2003,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 2027,
+          "kind": 20,
+          "symbol": "??9IPXAddressClass@@QAE_NAAV0@@Z",
+          "target": 5387968,
+          "addend": 0,
+          "resolved": 4294954865
+        },
+        {
+          "offset": 2040,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 2062,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 2077,
+          "kind": 20,
+          "symbol": "?Is_Same_Node@IPXAddressClass@@QAE_NAAV1@@Z",
+          "target": 5387920,
+          "addend": 0,
+          "resolved": 4294954767
+        },
+        {
+          "offset": 2090,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 2098,
+          "kind": 6,
+          "symbol": "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A",
+          "target": 10691224,
+          "addend": 4,
+          "resolved": 10691228
+        },
+        {
+          "offset": 2110,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 2115,
+          "kind": 20,
+          "symbol": "?Am_I_Master@SessionClass@@QAE_NPAVHouseClass@@@Z",
+          "target": 6746448,
+          "addend": 0,
+          "resolved": 1345961
+        },
+        {
+          "offset": 2134,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955142
+        },
+        {
+          "offset": 2148,
+          "kind": 20,
+          "symbol": "?As_String@IPXAddressClass@@QAEPBDPAV1@@Z",
+          "target": 5388352,
+          "addend": 0,
+          "resolved": 4294955128
+        },
+        {
+          "offset": 2154,
+          "kind": 6,
+          "symbol": "?Frame@@3HA",
+          "target": 10751276,
+          "addend": 0,
+          "resolved": 10751276
+        },
+        {
+          "offset": 2161,
+          "kind": 6,
+          "symbol": "??_C@_0DL@CJLA@Frame?5?$CFd?0?5Router?5apparently?5chan@",
+          "target": 8249888,
+          "addend": 0,
+          "resolved": 8249888
+        },
+        {
+          "offset": 2166,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293787926
+        },
+        {
+          "offset": 2171,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 2243,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2196,
+          "resolved": 10738476
+        },
+        {
+          "offset": 2248,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10516,
+          "resolved": 10746796
+        },
+        {
+          "offset": 2253,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 2259,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2200,
+          "resolved": 10738480
+        },
+        {
+          "offset": 2265,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 2204,
+          "resolved": 10738484
+        },
+        {
+          "offset": 2271,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10520,
+          "resolved": 10746800
+        },
+        {
+          "offset": 2277,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10524,
+          "resolved": 10746804
+        },
+        {
+          "offset": 2294,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 0,
+          "resolved": 11234584
+        },
+        {
+          "offset": 2299,
+          "kind": 20,
+          "symbol": "?Set_Address@OwnerTalkClass@@QAEXHPAVIPXAddressClass@@@Z",
+          "target": 6551968,
+          "addend": 0,
+          "resolved": 1151297
+        },
+        {
+          "offset": 2304,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 2424,
+          "kind": 6,
+          "symbol": "??_C@_0CJ@GHHE@GlobalChannel?5recive?5buffer?5over@",
+          "target": 8249552,
+          "addend": 0,
+          "resolved": 8249552
+        },
+        {
+          "offset": 2447,
+          "kind": 6,
+          "symbol": "??_C@_0CJ@MGKD@RouterChannel?5recive?5buffer?5over@",
+          "target": 8249508,
+          "addend": 0,
+          "resolved": 8249508
+        },
+        {
+          "offset": 2452,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293787640
+        },
+        {
+          "offset": 2470,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 2498,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 2535,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 12352,
+          "resolved": 10748632
+        },
+        {
+          "offset": 2544,
+          "kind": 6,
+          "symbol": "?OwnerTalk@@3VOwnerTalkClass@@A",
+          "target": 11234584,
+          "addend": 0,
+          "resolved": 11234584
+        },
+        {
+          "offset": 2549,
+          "kind": 20,
+          "symbol": "?Handle_Router_Messages@OwnerTalkClass@@QAEXXZ",
+          "target": 6551616,
+          "addend": 0,
+          "resolved": 1150695
+        },
+        {
+          "offset": 2554,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 2579,
+          "kind": 6,
+          "symbol": "??_C@_0CA@FIDK@Multicast?5channel?5has?5gone?5bad?6?$AA@",
+          "target": 8249476,
+          "addend": 0,
+          "resolved": 8249476
+        },
+        {
+          "offset": 2584,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293787508
+        },
+        {
+          "offset": 2597,
+          "kind": 6,
+          "symbol": "?PacketTransport@@3PAVWinsockInterfaceClass@@A",
+          "target": 8625232,
+          "addend": 0,
+          "resolved": 8625232
+        },
+        {
+          "offset": 2633,
+          "kind": 6,
+          "symbol": "??_C@_0CE@KCEH@Error?5?9?5Connection?5?$CFd?5has?5gone?5b@",
+          "target": 8249440,
+          "addend": 0,
+          "resolved": 8249440
+        },
+        {
+          "offset": 2644,
+          "kind": 20,
+          "symbol": "?DebugString@@YAXPBDZZ",
+          "target": 4221168,
+          "addend": 0,
+          "resolved": 4293787448
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5398368,
+      "source_quality_family": "rebuild",
+      "bound_population": "image-bounds"
+    },
+    {
+      "entry": 5401072,
+      "method": "005269f0",
+      "body_bytes": 56,
+      "body_sha256": "bb4565071ade8905b469d771bad43f6e19abd05b3e4ce16cac06e1b736967bf3",
+      "padding_bytes": 8,
+      "full_extent_bytes": 64,
+      "full_extent_sha256": "f1df624403148c4f4dc9eac794f4d701692911ea5f67184107d6f34e1393abc1",
+      "padding_sha256": "9e8376b4aa602de084708bf231f7ab5bd700e3d623bcf47a3851ce49cbe46f08",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Connection_Address@IPXManagerClass@@QAEXHPAVIPXAddressClass@@@Z",
+      "symbol_prefix": "?Set_Connection_Address@IPXManagerClass@@QAEXHPAVIPXAddressClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401072,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401136,
+      "method": "00526a30",
+      "body_bytes": 7,
+      "body_sha256": "f6b26cb443aaca248e1546e060cb09a24281ed129e2a12aa060e0f4d637f279e",
+      "padding_bytes": 9,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "ce63f7d66c55a53aa18232131f371c4f9f2ef502d8e7177217b6dd90a1d572b4",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Get_Bad_Connection@IPXManagerClass@@QAEHXZ",
+      "symbol_prefix": "?Get_Bad_Connection@IPXManagerClass@@QAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401136,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401152,
+      "method": "00526a40",
+      "body_bytes": 27,
+      "body_sha256": "d6f638e84c8b8ea1401aa5e07c2dfdced3209a113b4fb2f1f524ed18390768b2",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "20ca3542f63bf26e7639bf96c6038fff4550cb8fe2e3bb63693cefc927759bcf",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Global_Num_Send@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Global_Num_Send@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401152,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401184,
+      "method": "00526a60",
+      "body_bytes": 27,
+      "body_sha256": "63a2d81786bcf44bc8541116e988612574a3407feace5e98707deed05e0c00a7",
+      "padding_bytes": 5,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "8091c6d5ad8391e92fa374c04bdb27327345c0f6c16eb17d10cbdd604ce46d37",
+      "padding_sha256": "18e800921eac4b6ea289ffc28abb7e2d58e7521d3568dcacd9e3aa55096f35de",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Global_Num_Receive@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Global_Num_Receive@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401184,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401216,
+      "method": "00526a80",
+      "body_bytes": 31,
+      "body_sha256": "a7be9c112c1496894cd9ae3eb1975a45a3dfa931bc01f41184b8df322a3b6a19",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "446dd534ed2903b2ca9378a1daf15d52801a6517388fb98f1a5fa5b10e7f65b2",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Lobby_Num_Send@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Lobby_Num_Send@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401216,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401248,
+      "method": "00526aa0",
+      "body_bytes": 31,
+      "body_sha256": "9bf45197cf19246e7802c36d8e992d14e7aefe7a34e61ce980f5c1d24f1cf401",
+      "padding_bytes": 1,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "f739ec98954824454f3ef118a9f9a4a85146152fedde8bbe6e88c42d87624cc1",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Lobby_Num_Receive@IPXManagerClass@@UAEHXZ",
+      "symbol_prefix": "?Lobby_Num_Receive@IPXManagerClass@@UAEHXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401248,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401280,
+      "method": "00526ac0",
+      "body_bytes": 101,
+      "body_sha256": "6c5d702298a641f2f0662713d0bc3557894855a3986e531c869ab9243f0b5f55",
+      "padding_bytes": 11,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "03e0a5e64477eb52fb92016e002cb95b97be0842f7c89a081feb2c7d30b1ce47",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Private_Num_Send@IPXManagerClass@@UAEHH@Z",
+      "symbol_prefix": "?Private_Num_Send@IPXManagerClass@@UAEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401280,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401392,
+      "method": "00526b30",
+      "body_bytes": 101,
+      "body_sha256": "4d17a6b1965d9d50cf7d53fa9e9187fa3ae9593c065055b47911e68b55f4ed04",
+      "padding_bytes": 11,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "59f7a75e416fa890051de815d1e275aead6f4d1522b04d8413474623facc5a2d",
+      "padding_sha256": "19f3c2045194c5d2e45451e3dfe6a203b5e240aec5a2400a92cdb425c3331137",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Private_Num_Receive@IPXManagerClass@@UAEHH@Z",
+      "symbol_prefix": "?Private_Num_Receive@IPXManagerClass@@UAEHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401392,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401504,
+      "method": "00526ba0",
+      "body_bytes": 18,
+      "body_sha256": "95caca6c9c537cb015758f445fb06da6e6a382bcf73c5e6a4d2013ec6fb2d958",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "0ee53d3d720facbdc0a8c96b8bd09c279ef328bbfbdd74a867ec8acf901cf07c",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Socket@IPXManagerClass@@QAEXG@Z",
+      "symbol_prefix": "?Set_Socket@IPXManagerClass@@QAEXG@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401504,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401536,
+      "method": "00526bc0",
+      "body_bytes": 73,
+      "body_sha256": "bb8ada89fd439fcd95e94b4a205252db8eba247423ebf55638e3369fa4521709",
+      "padding_bytes": 7,
+      "full_extent_bytes": 80,
+      "full_extent_sha256": "1c5c40b9f36fce2488583e05e6224fabd5a82c6dde8ebe50063442566d9b857e",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Response_Time@IPXManagerClass@@UAEIXZ",
+      "symbol_prefix": "?Response_Time@IPXManagerClass@@UAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 26,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286978
+        },
+        {
+          "offset": 59,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286945
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401536,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401616,
+      "method": "00526c10",
+      "body_bytes": 19,
+      "body_sha256": "0c06ec939cbacc9afbbdff7d3a2836300b21e481a732a3ba22262a29a2017373",
+      "padding_bytes": 13,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "d641d340004c44e9943b8e2647e8feaa141a6a4780f64841c63928a7c893a52c",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Avg_Response_Time@IPXManagerClass@@UAEIH@Z",
+      "symbol_prefix": "?Avg_Response_Time@IPXManagerClass@@UAEIH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286912
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401616,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401648,
+      "method": "00526c30",
+      "body_bytes": 18,
+      "body_sha256": "82279fb554dc125a093314487954480ead7eb6b2ce3e50dfb9eea1d5f6b00310",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "848f094cf0853638724156e48c1c662ace5dabbf466611aa50e2ed925609f459",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Global_Response_Time@IPXManagerClass@@QAEIXZ",
+      "symbol_prefix": "?Global_Response_Time@IPXManagerClass@@QAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286881
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401648,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401680,
+      "method": "00526c50",
+      "body_bytes": 18,
+      "body_sha256": "78da7f24dc93603171b0cc9ebd8971e2bc2b9a43e8d7b3fc9acf9f73f7e3f459",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "f2bed778fef5c61b486f4ab9a60df47bae23f036ae0ca1b1a14a5bcb61019cc1",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Lobby_Response_Time@IPXManagerClass@@QAEIXZ",
+      "symbol_prefix": "?Lobby_Response_Time@IPXManagerClass@@QAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286849
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401680,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401712,
+      "method": "00526c70",
+      "body_bytes": 18,
+      "body_sha256": "64068e6f02b4059f594d7002922fe4d1b5f0d32192089443490a16ea22cb840f",
+      "padding_bytes": 14,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "42b33ae5c407d63829990bd1039e7c33fd5cb3eb086552f03631113f0c3d2425",
+      "padding_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Multicast_Response_Time@IPXManagerClass@@QAEIXZ",
+      "symbol_prefix": "?Multicast_Response_Time@IPXManagerClass@@QAEIXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286817
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401712,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5401744,
+      "method": "00526c90",
+      "body_bytes": 247,
+      "body_sha256": "384dad6be2565afd434dedf05bde1f8ee97fa6753f752e1d392662665ec98e60",
+      "padding_bytes": 9,
+      "full_extent_bytes": 256,
+      "full_extent_sha256": "7fd80ecdfd78dee8f12c226c13bc1d4cca9cd1ba544fe507a7f1067fe19cf258",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Store_Stats@IPXManagerClass@@UAEXXZ",
+      "symbol_prefix": "?Store_Stats@IPXManagerClass@@UAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 23,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 812,
+          "resolved": 10737092
+        },
+        {
+          "offset": 31,
+          "kind": 6,
+          "symbol": "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A",
+          "target": 10691224,
+          "addend": 4,
+          "resolved": 10691228
+        },
+        {
+          "offset": 51,
+          "kind": 6,
+          "symbol": "?PlayerPtr@@3PAVHouseClass@@A",
+          "target": 10706356,
+          "addend": 0,
+          "resolved": 10706356
+        },
+        {
+          "offset": 77,
+          "kind": 20,
+          "symbol": "?WideToCharString@OwnerDraw@@YIXPADPBGH@Z",
+          "target": 7315696,
+          "addend": 0,
+          "resolved": 1913871
+        },
+        {
+          "offset": 111,
+          "kind": 20,
+          "symbol": "?Max_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721264,
+          "addend": 0,
+          "resolved": 4294286701
+        },
+        {
+          "offset": 162,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294286634
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5401744,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5402000,
+      "method": "00526d90",
+      "body_bytes": 2208,
+      "body_sha256": "34f3f37bf010ede4c9ef262520ee40232b5e6af559872fce1b03b11c9ca8f455",
+      "padding_bytes": 0,
+      "full_extent_bytes": 2208,
+      "full_extent_sha256": "34f3f37bf010ede4c9ef262520ee40232b5e6af559872fce1b03b11c9ca8f455",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Multiplayer_Debug_Print@IPXManagerClass@@QAEXXZ",
+      "symbol_prefix": "?Multiplayer_Debug_Print@IPXManagerClass@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 14,
+          "kind": 6,
+          "symbol": "?CompositeSurface@@3PAVSurface@@A",
+          "target": 8624484,
+          "addend": 0,
+          "resolved": 8624484
+        },
+        {
+          "offset": 56,
+          "kind": 6,
+          "symbol": "??_C@_1BO@JIKG@?$AAR?$AAt?$AAr?$AAy?$AA?5?$AAd?$AAe?$AAl?$AAt?$AAa?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250532,
+          "addend": 0,
+          "resolved": 8250532
+        },
+        {
+          "offset": 62,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2476434
+        },
+        {
+          "offset": 77,
+          "kind": 6,
+          "symbol": "??_C@_04HPIL@Grey?$AA@",
+          "target": 8225720,
+          "addend": 0,
+          "resolved": 8225720
+        },
+        {
+          "offset": 97,
+          "kind": 20,
+          "symbol": "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z",
+          "target": 6700336,
+          "addend": 0,
+          "resolved": 1298235
+        },
+        {
+          "offset": 138,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380834
+        },
+        {
+          "offset": 176,
+          "kind": 6,
+          "symbol": "??_C@_1CC@MIAJ@?$AAR?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAi?$AAm?$AAe?$AAo?$AAu?$AAt?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250496,
+          "addend": 0,
+          "resolved": 8250496
+        },
+        {
+          "offset": 182,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2476314
+        },
+        {
+          "offset": 195,
+          "kind": 6,
+          "symbol": "??_C@_04HPIL@Grey?$AA@",
+          "target": 8225720,
+          "addend": 0,
+          "resolved": 8225720
+        },
+        {
+          "offset": 215,
+          "kind": 20,
+          "symbol": "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z",
+          "target": 6700336,
+          "addend": 0,
+          "resolved": 1298117
+        },
+        {
+          "offset": 256,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380716
+        },
+        {
+          "offset": 261,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10508,
+          "resolved": 10746788
+        },
+        {
+          "offset": 274,
+          "kind": 6,
+          "symbol": "??_C@_1BO@HEMD@?$AAL?$AAa?$AAt?$AA?5?$AAF?$AAu?$AAd?$AAg?$AAe?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250464,
+          "addend": 0,
+          "resolved": 8250464
+        },
+        {
+          "offset": 280,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2476216
+        },
+        {
+          "offset": 293,
+          "kind": 6,
+          "symbol": "??_C@_04HPIL@Grey?$AA@",
+          "target": 8225720,
+          "addend": 0,
+          "resolved": 8225720
+        },
+        {
+          "offset": 313,
+          "kind": 20,
+          "symbol": "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z",
+          "target": 6700336,
+          "addend": 0,
+          "resolved": 1298019
+        },
+        {
+          "offset": 354,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380618
+        },
+        {
+          "offset": 362,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 4,
+          "resolved": 10977476
+        },
+        {
+          "offset": 367,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1520941
+        },
+        {
+          "offset": 374,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 0,
+          "resolved": 10977472
+        },
+        {
+          "offset": 406,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 4,
+          "resolved": 10977476
+        },
+        {
+          "offset": 411,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1520897
+        },
+        {
+          "offset": 418,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 0,
+          "resolved": 10977472
+        },
+        {
+          "offset": 434,
+          "kind": 6,
+          "symbol": "?SentFrameSyncCount@@3HA",
+          "target": 11231972,
+          "addend": 0,
+          "resolved": 11231972
+        },
+        {
+          "offset": 462,
+          "kind": 6,
+          "symbol": "??_C@_1BE@DICJ@?$AAF?$AAS?$AAP?$AAS?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250444,
+          "addend": 0,
+          "resolved": 8250444
+        },
+        {
+          "offset": 468,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2476028
+        },
+        {
+          "offset": 481,
+          "kind": 6,
+          "symbol": "??_C@_04HPIL@Grey?$AA@",
+          "target": 8225720,
+          "addend": 0,
+          "resolved": 8225720
+        },
+        {
+          "offset": 501,
+          "kind": 20,
+          "symbol": "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z",
+          "target": 6700336,
+          "addend": 0,
+          "resolved": 1297831
+        },
+        {
+          "offset": 542,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380430
+        },
+        {
+          "offset": 547,
+          "kind": 6,
+          "symbol": "?Frame@@3HA",
+          "target": 10751276,
+          "addend": 0,
+          "resolved": 10751276
+        },
+        {
+          "offset": 566,
+          "kind": 20,
+          "symbol": "??RSystemTimerClass@@QBEHXZ",
+          "target": 6923312,
+          "addend": 0,
+          "resolved": 1520742
+        },
+        {
+          "offset": 575,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 0,
+          "resolved": 10977472
+        },
+        {
+          "offset": 581,
+          "kind": 6,
+          "symbol": "?SentFrameSyncTimer@@3V?$BasicTimerClass@VSystemTimerClass@@@@A",
+          "target": 10977472,
+          "addend": 4,
+          "resolved": 10977476
+        },
+        {
+          "offset": 587,
+          "kind": 6,
+          "symbol": "?SentFrameSyncCount@@3HA",
+          "target": 11231972,
+          "addend": 0,
+          "resolved": 11231972
+        },
+        {
+          "offset": 593,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 605,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 618,
+          "kind": 6,
+          "symbol": "?Ipx@@3VIPXManagerClass@@A",
+          "target": 10750328,
+          "addend": 80,
+          "resolved": 10750408
+        },
+        {
+          "offset": 630,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294285910
+        },
+        {
+          "offset": 669,
+          "kind": 6,
+          "symbol": "??_C@_1BI@LPOL@?$AAM?$AAC?$AA?5?$AAr?$AAe?$AAs?$AAp?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250420,
+          "addend": 0,
+          "resolved": 8250420
+        },
+        {
+          "offset": 675,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475821
+        },
+        {
+          "offset": 688,
+          "kind": 6,
+          "symbol": "??_C@_04HPIL@Grey?$AA@",
+          "target": 8225720,
+          "addend": 0,
+          "resolved": 8225720
+        },
+        {
+          "offset": 708,
+          "kind": 20,
+          "symbol": "?Fetch_Scheme_By_Name@@YIPAVColorScheme@@PBDH@Z",
+          "target": 6700336,
+          "addend": 0,
+          "resolved": 1297624
+        },
+        {
+          "offset": 749,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380223
+        },
+        {
+          "offset": 772,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10436,
+          "resolved": 10746716
+        },
+        {
+          "offset": 780,
+          "kind": 6,
+          "symbol": "?RouterResponseTimes@@3PAIA",
+          "target": 10972296,
+          "addend": 0,
+          "resolved": 10972296
+        },
+        {
+          "offset": 802,
+          "kind": 6,
+          "symbol": "?Houses@@3V?$DynamicVectorClass@PAVHouseClass@@@@A",
+          "target": 10691224,
+          "addend": 4,
+          "resolved": 10691228
+        },
+        {
+          "offset": 822,
+          "kind": 6,
+          "symbol": "?PlayerPtr@@3PAVHouseClass@@A",
+          "target": 10706356,
+          "addend": 0,
+          "resolved": 10706356
+        },
+        {
+          "offset": 850,
+          "kind": 6,
+          "symbol": "??_C@_15DEDE@?$AA?$CF?$AAs?$AA?$AA@",
+          "target": 8232084,
+          "addend": 0,
+          "resolved": 8232084
+        },
+        {
+          "offset": 856,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475640
+        },
+        {
+          "offset": 862,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 934,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294380038
+        },
+        {
+          "offset": 947,
+          "kind": 20,
+          "symbol": "?Avg_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721248,
+          "addend": 0,
+          "resolved": 4294285593
+        },
+        {
+          "offset": 991,
+          "kind": 6,
+          "symbol": "??_C@_1BM@BLOM@?$AAA?$AAv?$AAe?$AAr?$AAa?$AAg?$AAe?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250392,
+          "addend": 0,
+          "resolved": 8250392
+        },
+        {
+          "offset": 997,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475499
+        },
+        {
+          "offset": 1002,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1068,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379904
+        },
+        {
+          "offset": 1081,
+          "kind": 20,
+          "symbol": "?Max_Response_Time@CommBufferClass@@QAEIXZ",
+          "target": 4721264,
+          "addend": 0,
+          "resolved": 4294285475
+        },
+        {
+          "offset": 1125,
+          "kind": 6,
+          "symbol": "??_C@_1BM@NAGD@?$AAM?$AAa?$AAx?$AA?5?$AA?5?$AA?5?$AA?5?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250364,
+          "addend": 0,
+          "resolved": 8250364
+        },
+        {
+          "offset": 1131,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475365
+        },
+        {
+          "offset": 1137,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1212,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379760
+        },
+        {
+          "offset": 1230,
+          "kind": 6,
+          "symbol": "??_C@_1BM@OIF@?$AAR?$AAe?$AAs?$AAe?$AAn?$AAd?$AAs?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250336,
+          "addend": 0,
+          "resolved": 8250336
+        },
+        {
+          "offset": 1236,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475260
+        },
+        {
+          "offset": 1241,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1307,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379665
+        },
+        {
+          "offset": 1335,
+          "kind": 6,
+          "symbol": "??_C@_1BM@DACE@?$AAN?$AAu?$AAm?$AA?5?$AAl?$AAo?$AAs?$AAt?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250308,
+          "addend": 0,
+          "resolved": 8250308
+        },
+        {
+          "offset": 1341,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475155
+        },
+        {
+          "offset": 1347,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1416,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379556
+        },
+        {
+          "offset": 1434,
+          "kind": 6,
+          "symbol": "??_C@_1BM@ONCH@?$AAP?$AAc?$AAn?$AAt?$AA?5?$AAl?$AAo?$AAs?$AAt?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250280,
+          "addend": 0,
+          "resolved": 8250280
+        },
+        {
+          "offset": 1440,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2475056
+        },
+        {
+          "offset": 1445,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1511,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379461
+        },
+        {
+          "offset": 1516,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10228,
+          "resolved": 10746508
+        },
+        {
+          "offset": 1544,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 1602,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10216,
+          "resolved": 10746496
+        },
+        {
+          "offset": 1625,
+          "kind": 6,
+          "symbol": "??_C@_1BK@GNEK@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250252,
+          "addend": 0,
+          "resolved": 8250252
+        },
+        {
+          "offset": 1631,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2474865
+        },
+        {
+          "offset": 1637,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1703,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379269
+        },
+        {
+          "offset": 1725,
+          "kind": 6,
+          "symbol": "??_C@_1BK@CPKN@?$AAF?$AAr?$AAa?$AAm?$AAe?$AA?5?$AA?5?$AA?5?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250224,
+          "addend": 0,
+          "resolved": 8250224
+        },
+        {
+          "offset": 1731,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2474765
+        },
+        {
+          "offset": 1736,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1802,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379170
+        },
+        {
+          "offset": 1827,
+          "kind": 6,
+          "symbol": "??_C@_1CC@BJLO@?$AAQ?$AAu?$AAe?$AAu?$AAe?$AA?5?$AAs?$AA?1?$AAr?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?1?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250188,
+          "addend": 0,
+          "resolved": 8250188
+        },
+        {
+          "offset": 1833,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2474663
+        },
+        {
+          "offset": 1839,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 1905,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294379067
+        },
+        {
+          "offset": 1927,
+          "kind": 6,
+          "symbol": "??_C@_1CE@IEFB@?$AAM?$AAi?$AAs?$AAs?$AAe?$AAd?$AA?5?$AAo?$AA?1?$AAm?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?1?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250152,
+          "addend": 0,
+          "resolved": 8250152
+        },
+        {
+          "offset": 1933,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2474563
+        },
+        {
+          "offset": 1939,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 2005,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294378967
+        },
+        {
+          "offset": 2010,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 0,
+          "resolved": 10736280
+        },
+        {
+          "offset": 2027,
+          "kind": 6,
+          "symbol": "?Session@@3VSessionClass@@A",
+          "target": 10736280,
+          "addend": 10512,
+          "resolved": 10746792
+        },
+        {
+          "offset": 2072,
+          "kind": 6,
+          "symbol": "??_C@_1BM@IADI@?$AAR?$AAo?$AAu?$AAt?$AA?5?$AAr?$AAe?$AAs?$AAp?$AA?3?$AA?5?$AA?$CF?$AAd?$AA?$AA@",
+          "target": 8250124,
+          "addend": 0,
+          "resolved": 8250124
+        },
+        {
+          "offset": 2078,
+          "kind": 20,
+          "symbol": "_swprintf",
+          "target": 7878500,
+          "addend": 0,
+          "resolved": 2474418
+        },
+        {
+          "offset": 2083,
+          "kind": 6,
+          "symbol": "?ColorSchemes@@3V?$DynamicVectorClass@PAVColorScheme@@@@A",
+          "target": 11235064,
+          "addend": 4,
+          "resolved": 11235068
+        },
+        {
+          "offset": 2149,
+          "kind": 20,
+          "symbol": "?Fancy_Text_Print@@YA?AVPoint2D@@PBGAAVSurface@@ABV?$TRect@H@@ABV1@PAVColorScheme@@HW4TextPrintType@@ZZ",
+          "target": 4815680,
+          "addend": 0,
+          "resolved": 4294378823
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5402000,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404208,
+      "method": "00527630",
+      "body_bytes": 102,
+      "body_sha256": "bb7b5d5a815ce243d39a94517b0ac7438ab02938010468afec3baad953e7705f",
+      "padding_bytes": 10,
+      "full_extent_bytes": 112,
+      "full_extent_sha256": "fd1b6a6e45f8138223dd4344c5b1cf46ab2c010c884ed3c8f4be7dfaee3c9e32",
+      "padding_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Reset_Response_Time@IPXManagerClass@@UAEX_N@Z",
+      "symbol_prefix": "?Reset_Response_Time@IPXManagerClass@@UAEX_N@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 29,
+          "kind": 20,
+          "symbol": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+          "target": 4721280,
+          "addend": 0,
+          "resolved": 4294284335
+        },
+        {
+          "offset": 59,
+          "kind": 20,
+          "symbol": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+          "target": 4721280,
+          "addend": 0,
+          "resolved": 4294284305
+        },
+        {
+          "offset": 76,
+          "kind": 20,
+          "symbol": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+          "target": 4721280,
+          "addend": 0,
+          "resolved": 4294284288
+        },
+        {
+          "offset": 93,
+          "kind": 20,
+          "symbol": "?Reset_Response_Time@CommBufferClass@@QAEX_N@Z",
+          "target": 4721280,
+          "addend": 0,
+          "resolved": 4294284271
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404208,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404320,
+      "method": "005276a0",
+      "body_bytes": 129,
+      "body_sha256": "d019893b400fa6cb4fa2c98dac9e51ab104185ccc97245fdcae4c294212e45e1",
+      "padding_bytes": 15,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "61ae37370ecc3f75cb5040bb7efe4389143e144cb51f3f7c57de285334e24c58",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Oldest_Send@IPXManagerClass@@QAEPAXXZ",
+      "symbol_prefix": "?Oldest_Send@IPXManagerClass@@QAEPAXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 48,
+          "kind": 20,
+          "symbol": "?Get_Send@CommBufferClass@@QAEPAUSendQueueType@@H@Z",
+          "target": 4720384,
+          "addend": 0,
+          "resolved": 4294283308
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404320,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404464,
+      "method": "00527730",
+      "body_bytes": 20,
+      "body_sha256": "fbf8eafbbb7bb196afb4d2e1c7cff38cc190419dc783fa7d3788e17d62ba0110",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "193a275090a8bdcb82be52b2338d10240705adcf085b5b4185ff368d420d585f",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Bridge@IPXManagerClass@@QAEXQAE@Z",
+      "symbol_prefix": "?Set_Bridge@IPXManagerClass@@QAEXQAE@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 13,
+          "kind": 20,
+          "symbol": "?Set_Bridge@IPXGlobalConnClass@@QAEXQAE@Z",
+          "target": 5392912,
+          "addend": 0,
+          "resolved": 4294955727
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404464,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404496,
+      "method": "00527750",
+      "body_bytes": 92,
+      "body_sha256": "7383b6876c5396e07d52b514df739910b69cb6a0a12a4279ad3f83d50e62c17f",
+      "padding_bytes": 4,
+      "full_extent_bytes": 96,
+      "full_extent_sha256": "ca594eead7cf06acf83f9df6b4d6c2469e9609a6471655e1769be180a6142d1b",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Configure_Debug@IPXManagerClass@@UAEXHHHPAPADHH@Z",
+      "symbol_prefix": "?Configure_Debug@IPXManagerClass@@UAEXHHHPAPADHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 41,
+          "kind": 20,
+          "symbol": "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z",
+          "target": 4721328,
+          "addend": 0,
+          "resolved": 4294284083
+        },
+        {
+          "offset": 85,
+          "kind": 20,
+          "symbol": "?Configure_Debug@CommBufferClass@@QAEXHHPAPADHH@Z",
+          "target": 4721328,
+          "addend": 0,
+          "resolved": 4294284039
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404496,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404592,
+      "method": "005277b0",
+      "body_bytes": 3,
+      "body_sha256": "1d10894625976bca9d8906f3ecf1e766b94e9219ec3bf1c30e02feea5e18e45a",
+      "padding_bytes": 13,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "2a2f950faf0d7851fcb17366fb6bc179054ac4270b9c00d37aa03373db6cc20a",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Mono_Debug_Print@IPXManagerClass@@UAEXHH@Z",
+      "symbol_prefix": "?Mono_Debug_Print@IPXManagerClass@@UAEXHH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404592,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404608,
+      "method": "005277c0",
+      "body_bytes": 33,
+      "body_sha256": "65932406e3adc2f5a451c04623504dbefc18316eed4b77090b39618492b9b791",
+      "padding_bytes": 15,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "fee47791aa02b0fd0aa0bf2cdf1ae366cd01ccc43ac9264736df6c692c797647",
+      "padding_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Lobby_Address@IPXManagerClass@@QAEXPAVIPXAddressClass@@@Z",
+      "symbol_prefix": "?Set_Lobby_Address@IPXManagerClass@@QAEXPAVIPXAddressClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404608,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404656,
+      "method": "005277f0",
+      "body_bytes": 15,
+      "body_sha256": "2cca0cdf4db436bf7868dac6fc33e129811fb5ec1bd2a9819fe0263d66ee3e1f",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "8a4618ae5f290e16c02bc1c695456f6349a12ef03fed80659556c6a2e9ee7bfd",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Clear_Global_Routed@IPXManagerClass@@QAEXXZ",
+      "symbol_prefix": "?Clear_Global_Routed@IPXManagerClass@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404656,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404672,
+      "method": "00527800",
+      "body_bytes": 15,
+      "body_sha256": "44a9c11702d8a1052a835f32acdb5c61d995c05659a8c9c1def7a9fe975328ef",
+      "padding_bytes": 1,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "8d80dc3fdeedfa6595077e02d4a9f3d9a57fe55c23b90ab07c88ba79da3cfd47",
+      "padding_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Set_Global_Routed@IPXManagerClass@@QAEXXZ",
+      "symbol_prefix": "?Set_Global_Routed@IPXManagerClass@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404672,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404688,
+      "method": "00527810",
+      "body_bytes": 25,
+      "body_sha256": "b5210fc8ce6c9711187f98c38bf73b216056a6289f90e4eb95c0b12783b0bbec",
+      "padding_bytes": 7,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "fef6dfb17260889a2176d56cbe22d4b40b40d2c79078ed84da02fe17e6990eeb",
+      "padding_sha256": "ca4b9a2ec05863e71b87c84feb71741348a30400daeddedd67bc4cdbca737252",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Discard_Global_Packets_To@IPXManagerClass@@QAEXPAVIPXAddressClass@@G@Z",
+      "symbol_prefix": "?Discard_Global_Packets_To@IPXManagerClass@@QAEXPAVIPXAddressClass@@G@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404688,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404720,
+      "method": "00527830",
+      "body_bytes": 20,
+      "body_sha256": "21af7cc736cfd4fb027b76c2c0faf3efb74c8d1248d92676ce2aaffe7dd3d3f1",
+      "padding_bytes": 12,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "cb21523f50225baf8ac0396d364db97944300af22f271027a75e7a25433a7704",
+      "padding_sha256": "ab16a4264a14a2fd326c262e20ab7a8d0e67bc1658371fe45c446f311cdb6dbd",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Discard_Old_Global_Packets@IPXManagerClass@@QAEXH@Z",
+      "symbol_prefix": "?Discard_Old_Global_Packets@IPXManagerClass@@QAEXH@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404720,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404752,
+      "method": "00527850",
+      "body_bytes": 30,
+      "body_sha256": "156a21524d5091f4cacb9456c8b3787e50c144eb23dc1442787e74d79eff9e49",
+      "padding_bytes": 2,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "6abf48ef626868cc523d480ec4ce156fc1d6bdcc8d6326c6dee444fe5f084321",
+      "padding_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GIPXManagerClass@@UAEPAXI@Z",
+      "symbol_prefix": "??_GIPXManagerClass@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 4,
+          "kind": 20,
+          "symbol": "??1IPXManagerClass@@UAE@XZ",
+          "target": 5394736,
+          "addend": 0,
+          "resolved": 4294957272
+        },
+        {
+          "offset": 17,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 2467030
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404752,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5404784,
+      "method": "00527870",
+      "body_bytes": 32,
+      "body_sha256": "a32803b35dc8a053d9b71cfba7570f22575778e2b613a263235c2847b6209c18",
+      "padding_bytes": 0,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "a32803b35dc8a053d9b71cfba7570f22575778e2b613a263235c2847b6209c18",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??_GConnManClass@@UAEPAXI@Z",
+      "symbol_prefix": "??_GConnManClass@@UAEPAXI@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 11,
+          "kind": 6,
+          "symbol": "??_7ConnManClass@@6B@",
+          "target": 8013644,
+          "addend": 0,
+          "resolved": 8013644
+        },
+        {
+          "offset": 19,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 2466996
+        }
+      ],
+      "source_sha256": "300c2a5b6b72e7eb28938aee68a3a275c38d022828b01ce9256d74a14f853c64",
+      "source": "src/ipxmgr.cpp",
+      "population": "rebuild-ipxmgr",
+      "source_order": 5404784,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}

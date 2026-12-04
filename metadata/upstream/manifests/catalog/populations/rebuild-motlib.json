@@ -1,0 +1,256 @@
+{
+  "id": "rebuild-motlib",
+  "population": {
+    "id": "rebuild-motlib",
+    "inventory_sha256": "4c999ec427cdea925a0deed1ac2a3813077e788b3954a71124436343e5f1c51b",
+    "gaps_sha256": "572b3e8ba0dc793133a3e5c92d5fd59b52d4cc7bd819c93edd8d9871037ff4f4",
+    "historical_population_sha256": "cbb1ae3f3c4e9a321d4501f6830e5b0af0c99f7cc16c9736afd2a9bc771fe983",
+    "historical_acceptance_sha256": "513ddd4287dc7d7cb714e06cd1f5639c1b3018c6e2a8f1bb54bd6622638796bf"
+  },
+  "references": {
+    "?Read_File@MotionLibrary@@QAEHAAVFileClass@@@Z": 5893056,
+    "??3@YAXPAX@Z": 7871803,
+    "??2@YAPAXI@Z": 7872535,
+    "??0Matrix3D@@QAE@QAM@Z": 5832160,
+    "??0MotionLibrary@@QAE@XZ": 5892960,
+    "??0MotionLibrary@@QAE@AAVFileClass@@@Z": 5892976,
+    "??1MotionLibrary@@QAE@XZ": 5893024,
+    "??_H@YGXPAXIHP6EX0@Z@Z": 4239056,
+    "?Scale@MotionLibrary@@QAEXM@Z": 5893424,
+    "?Clear@MotionLibrary@@QAEXXZ": 5893568
+  },
+  "regions": [
+    {
+      "entry": 5892960,
+      "method": "0059eb60",
+      "body_bytes": 16,
+      "body_sha256": "d051a7cc2707379797320b6c603d7fb118f8afad515235741d37dc2b33d8694d",
+      "padding_bytes": 0,
+      "full_extent_bytes": 16,
+      "full_extent_sha256": "d051a7cc2707379797320b6c603d7fb118f8afad515235741d37dc2b33d8694d",
+      "padding_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0MotionLibrary@@QAE@XZ",
+      "symbol_prefix": "??0MotionLibrary@@QAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5892960,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5892976,
+      "method": "0059eb70",
+      "body_bytes": 39,
+      "body_sha256": "8983aafbb0b04a97343c59a849967f1595db797465ad4c6f498da7d1516d7737",
+      "padding_bytes": 9,
+      "full_extent_bytes": 48,
+      "full_extent_sha256": "59fde997420e61fadf0ef4e191865ef0f5889f767e433f54a3592e107d611006",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??0MotionLibrary@@QAE@AAVFileClass@@@Z",
+      "symbol_prefix": "??0MotionLibrary@@QAE@AAVFileClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 22,
+          "kind": 20,
+          "symbol": "?Read_File@MotionLibrary@@QAEHAAVFileClass@@@Z",
+          "target": 5893056,
+          "addend": 0,
+          "resolved": 54
+        }
+      ],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5892976,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5893024,
+      "method": "0059eba0",
+      "body_bytes": 28,
+      "body_sha256": "312623301791cd6a0f82c7bd7b10d80ca6a6dfea7a49743aa465cdde98df3203",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "4a32714ab963fe0c68a41341cc410c1b0cd8da6edaa26a885279239d3e30db1e",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "??1MotionLibrary@@QAE@XZ",
+      "symbol_prefix": "??1MotionLibrary@@QAE@XZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1978763
+        }
+      ],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5893024,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-66"
+    },
+    {
+      "entry": 5893056,
+      "method": "0059ebc0",
+      "body_bytes": 362,
+      "body_sha256": "ed3e58b5849b3c8a7f12173458c45c634c33ccca7046ca888fedc5bcd901696b",
+      "padding_bytes": 6,
+      "full_extent_bytes": 368,
+      "full_extent_sha256": "2f97cff9c3712e689498b6a6ff47133b1ded30550ac077843080cfe59b907f8c",
+      "padding_sha256": "ff35ffe14925642da6f3a258b35811e08101c03f8b5db346e5afcca448677564",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Read_File@MotionLibrary@@QAEHAAVFileClass@@@Z",
+      "symbol_prefix": "?Read_File@MotionLibrary@@QAEHAAVFileClass@@@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 20,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1978723
+        },
+        {
+          "offset": 97,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1978646
+        },
+        {
+          "offset": 119,
+          "kind": 20,
+          "symbol": "??2@YAPAXI@Z",
+          "target": 7872535,
+          "addend": 0,
+          "resolved": 1979356
+        },
+        {
+          "offset": 233,
+          "kind": 20,
+          "symbol": "??0Matrix3D@@QAE@QAM@Z",
+          "target": 5832160,
+          "addend": 0,
+          "resolved": 4294906163
+        },
+        {
+          "offset": 336,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1978407
+        }
+      ],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5893056,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5893424,
+      "method": "0059ed30",
+      "body_bytes": 131,
+      "body_sha256": "22043ae39991342817fb72a607be7de3cefe01cd9b0199abcc7f326c1c402289",
+      "padding_bytes": 13,
+      "full_extent_bytes": 144,
+      "full_extent_sha256": "be62682e4fb830c9b891ffe5106e5f5c33b41173783e389477594fedb0f7c0e2",
+      "padding_sha256": "aff312c80e826834eed3e424180d0b1150cd49ab4454e19d6d9cd884a2178915",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Scale@MotionLibrary@@QAEXM@Z",
+      "symbol_prefix": "?Scale@MotionLibrary@@QAEXM@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5893424,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 5893568,
+      "method": "0059edc0",
+      "body_bytes": 28,
+      "body_sha256": "84c8c92498169d323cdc5eb2d83470fcc7909b518682ae54fd9cde8e020b3a7c",
+      "padding_bytes": 4,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "cad904e4e2c84392f96863b3b3d36887bfe83f06621c9443f0968b346cf9381e",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Clear@MotionLibrary@@QAEXXZ",
+      "symbol_prefix": "?Clear@MotionLibrary@@QAEXXZ",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 12,
+          "kind": 20,
+          "symbol": "??3@YAXPAX@Z",
+          "target": 7871803,
+          "addend": 0,
+          "resolved": 1978219
+        }
+      ],
+      "source_sha256": "9e9b77d54393fae6d0512d2874b968fbea9ca812c10409b0bec2cb9d2fa60c4b",
+      "source": "src/motlib.cpp",
+      "population": "rebuild-motlib",
+      "source_order": 5893568,
+      "source_quality_family": "rebuild",
+      "bound_population": "population-3817"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "rebuild-sprite",
+  "population": {
+    "id": "rebuild-sprite",
+    "inventory_sha256": "8677572ed066686b8c033dc3c1bb676c744297637c12b771b1e7899115f1fbf7",
+    "gaps_sha256": "3c91339d64002cda4ca820f14fc7e762eeb2c64ec795ab8870c6bb6be7e2a6e8",
+    "historical_population_sha256": "d07f4b72b87a744e6e146e294a7e4bd4882aa752d9a0ba2eb85ad2118616937e",
+    "historical_acceptance_sha256": "25664d844e97761a658c62e5648662973ed5b6564bc2db626042dbc7ececd025"
+  },
+  "references": {
+    "_RECT_NONE": 11260096,
+    "?_CosineTab@@3PAHA": 8341700,
+    "?_SineTab@@3PAHA": 8340676,
+    "_$E2": 6862816,
+    "?Scale_Rotate@@YIXAAVSurface@@AAVBitmapClass@@ABVPoint2D@@HE@Z": 6862848
+  },
+  "regions": [
+    {
+      "entry": 6862816,
+      "method": "0068b7e0",
+      "body_bytes": 23,
+      "body_sha256": "9c13401d1f2a61262ed8872106ce1aa2d4630fe9fee8c4bd6df51e7451153192",
+      "padding_bytes": 9,
+      "full_extent_bytes": 32,
+      "full_extent_sha256": "9a08a3709ee6ff6b9d117c121eac50de5041405153aa77df8514e84d45cae722",
+      "padding_sha256": "f56642978961c41b24911838d549a9957c25a0dee0914c9230b5f17a3567418b",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "_$E2",
+      "symbol_prefix": "_$E2",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 3,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11260096,
+          "addend": 0,
+          "resolved": 11260096
+        },
+        {
+          "offset": 8,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11260096,
+          "addend": 4,
+          "resolved": 11260100
+        },
+        {
+          "offset": 13,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11260096,
+          "addend": 8,
+          "resolved": 11260104
+        },
+        {
+          "offset": 18,
+          "kind": 6,
+          "symbol": "_RECT_NONE",
+          "target": 11260096,
+          "addend": 12,
+          "resolved": 11260108
+        }
+      ],
+      "source_sha256": "afbf631af56f811e02778c2c7a2bb3f256037ddf82b99f9ecf3f2d6a24244539",
+      "source": "src/sprite.cpp",
+      "population": "rebuild-sprite",
+      "source_order": 6862816,
+      "source_quality_family": "rebuild"
+    },
+    {
+      "entry": 6862848,
+      "method": "0068b800",
+      "body_bytes": 1100,
+      "body_sha256": "a042e530e009995c051bb87d56ba2961e8509384a5c7c33422237934bd28246d",
+      "padding_bytes": 4,
+      "full_extent_bytes": 1104,
+      "full_extent_sha256": "e0e938aa75072c0db89fc5935c62203a94d0be1989b51d5f52bd0e402c3360ff",
+      "padding_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "boundary_confidence": "Frozen independent analysis hypothesis; exact compiler extent, not certified function",
+      "symbol": "?Scale_Rotate@@YIXAAVSurface@@AAVBitmapClass@@ABVPoint2D@@HE@Z",
+      "symbol_prefix": "?Scale_Rotate@@YIXAAVSurface@@AAVBitmapClass@@ABVPoint2D@@HE@Z",
+      "options": [
+        "/O2",
+        "/Ob2",
+        "/G5",
+        "/Gy",
+        "/Gr",
+        "/GR"
+      ],
+      "relocations": [
+        {
+          "offset": 75,
+          "kind": 6,
+          "symbol": "?_CosineTab@@3PAHA",
+          "target": 8341700,
+          "addend": 0,
+          "resolved": 8341700
+        },
+        {
+          "offset": 81,
+          "kind": 6,
+          "symbol": "?_SineTab@@3PAHA",
+          "target": 8340676,
+          "addend": 0,
+          "resolved": 8340676
+        }
+      ],
+      "source_sha256": "afbf631af56f811e02778c2c7a2bb3f256037ddf82b99f9ecf3f2d6a24244539",
+      "source": "src/sprite.cpp",
+      "population": "rebuild-sprite",
+      "source_order": 6862848,
+      "source_quality_family": "rebuild"
+    }
+  ]
+}
