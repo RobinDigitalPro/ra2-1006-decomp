@@ -71,6 +71,19 @@ if ($LASTEXITCODE) { throw 'Required kit files do not match' }
 
 The distribution includes required-kit-sha256.txt with 1,042 expected file hashes, and MACHINE_INDEPENDENCE.md with the local failure diagnosis. A free R: drive is required during compilation. The compiler stages an LF snapshot and uses fixed relative include and source names. It checks the compiler and colocated MSPDB60.DLL with a single i386 smoke compile before starting the parallel units. Two independent builds may wait for each other while using R:. Choose two empty physical build paths at different depths when verifying another machine.
 
-## Optional 1.001 assembly data input
+## Labelled data and verification
 
-To reproduce the closest image, add `--residual-source <path-to-retail_residual_data.asm>` to the retail_link.py invocation for either resource mode and use an empty output directory. Take `src/game/data/retail_residual_data.asm` from RobinDigitalPro/ra2-1001-decomp. The accepted SHA-256 after CRLF-to-LF normalization is `86eda3450ef474ac4965c325c11b2327b3272c2f748ec7c8232bafc305806ed0`. Omitting the option builds without this input. Both paths support reference-free own resources.
+The default link consumes the bundled `src/game/data/retail_residual_data_1001.asm` and `retail_residual_data_1006.asm`. The two resource modes use the same data inputs. For an independent check, pass `--residual-source <full-pinned-1.001-file>` to substitute the original public assembly file. The subset and the full source have distinct pinned SHA-256 values after LF normalization, and emit the same 53 labels and two sign-extension bytes.
+
+To reproduce the original-resource comparison, run the original-A link above again with compile-B/obj and a new original-B output directory. Then run:
+
+```powershell
+python -B "$tools/verify_release.py" $reference "$work/original-A/GAME.EXE" "$work/original-B/GAME.EXE"
+```
+
+| Resource mode | Size | Different byte positions | SHA-256 (both builds) |
+| --- | ---: | ---: | --- |
+| Original | 4,485,392 | 0 | `d30310a76307edcf79da1a57e239c6edd77ddf637a6a33e37592659add35ce30` |
+| Own | 4,485,392 | 15,484 | `c8d02f48da85669b0a2f3fdbd27bf6f91535d0d2087dfb3c2cf73e62b86c6b25` |
+
+The original build needs the licensed resource input. Own-resource links can be generated with neither --resource-reference nor --verify, and verified separately afterward. The built files are measured statically.

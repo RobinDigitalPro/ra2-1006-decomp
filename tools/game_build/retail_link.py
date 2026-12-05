@@ -105,10 +105,10 @@ def build(options):
         layout.add(*record)
     for record in game_data.iter_contributions(manifests,options.objects):
         layout.add(*record)
-    if options.residual_source:
-        parts_1001 = list(residual_source.contributions(options.residual_source, repo/'metadata/game-residual-brackets.tsv'))
-        for record in parts_1001 + residual_signed_slots.contributions(parts_1001):
-            layout.add(*record)
+    source_1001 = options.residual_source or repo / residual_source.SUBSET_PATH
+    parts_1001 = list(residual_source.contributions(source_1001, repo/'metadata/game-residual-brackets.tsv'))
+    for record in parts_1001 + residual_signed_slots.contributions(parts_1001):
+        layout.add(*record)
     for record in parts['contributions']:
         layout.add(*record)
     for record in stripped_records(parts['facts']):
@@ -140,8 +140,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('repo','objects','vc6','out'):
         parser.add_argument('--'+name,required=True,type=Path)
-    for name in ('linker','uasm','resource-reference','verify','residual-source'):
+    for name in ('linker','uasm','resource-reference','verify'):
         parser.add_argument('--'+name,type=Path)
+    parser.add_argument('--residual-source', type=Path,
+                        help='override the bundled 1.001 labels with the pinned upstream assembly')
     parser.add_argument('--extra-library',type=Path,action='append',default=[])
     parser.add_argument('--res',choices=('own','original'),default='own')
     options = parser.parse_args()

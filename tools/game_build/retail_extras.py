@@ -15,6 +15,7 @@ import subprocess
 
 from vendor.coffmatch import Obj
 import sdk_data
+import retail_tail_data
 
 
 IMAGE_BASE = 0x400000
@@ -403,6 +404,7 @@ def contributions(upstream, work, vc6, uasm=None, *, extra_libraries=(), manifes
     receipts = []
     bindings = json.loads((Path(__file__).with_name('extra_symbol_rvas.json')).read_bytes())
     yield from library_parts(library, libdirs, receipts, bindings)
+    yield from retail_tail_data.contributions(manifests.parents[2])
     yield from sdk_data.contributions(manifests.parents[2], libdirs, archive_members)
     yield from assembly_parts(upstream, work, Path(uasm) if uasm else None, assembly, receipts, bindings)
     (work / 'extras.json').write_text(json.dumps(receipts, indent=1) + '\n', encoding='utf-8')
