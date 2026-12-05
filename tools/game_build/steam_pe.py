@@ -48,6 +48,20 @@ def unsigned_reference(path):
     return bytes(normalized)
 
 
+def normalized_reference(path):
+    """The comparison target: the Steam file with its signature fully removed.
+
+    The certificate is cut off and its directory zeroed (unsigned_reference),
+    and the PE checksum is recomputed over the remaining file, as our build
+    computes its own checksum.
+    """
+    from retail_headers import image_checksum
+    image = bytearray(unsigned_reference(path))
+    nt, = struct.unpack_from('<I', image, 0x3c)
+    struct.pack_into('<I', image, nt + 24 + 64, image_checksum(image))
+    return bytes(image)
+
+
 def import_contributions():
     """Encode structured IMAGE_IMPORT_DESCRIPTOR, thunk, and name facts."""
     libraries = json.loads((METADATA / 'steam_imports.json').read_text(encoding='utf-8'))

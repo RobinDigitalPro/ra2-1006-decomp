@@ -58,7 +58,7 @@ python -B "$tools/verify_resources.py" $reference "$work/original-A/GAME.EXE" --
 ```
 The native image step also requires the licensed VC98/BIN/REBASE.EXE from the VC6 kit.
 
-The distribution step verifies all three complete function hashes before accepting each output body. Both resource modes include it. The checksum field preserves the signed edition value because the unsigned comparator removes the certificate and directory while retaining the stored field. Run `python -B tools/game_build/verify_signed_checksum.py <licensed-signed-exe>` to reproduce that relationship. The link receipt also reports the checksum computed over the unsigned build.
+The distribution step verifies all three complete function hashes before accepting each output body. Both resource modes include it. The PE checksum is our own: the build computes it over its finished file (ImageHlp CheckSumMappedFile). The signed Steam file stores the checksum over the signed file, certificate included, so the comparison target recomputes the field after removing the signature (verify_release.py, steam_pe.normalized_reference). Run `python -B tools/game_build/verify_signed_checksum.py <licensed-signed-exe>` to see the stored value and the four computed variants.
 
 ## Replaying the VC6 compiler view
 
@@ -83,7 +83,7 @@ python -B "$tools/verify_release.py" $reference "$work/original-A/GAME.EXE" "$wo
 
 | Resource mode | Size | Different byte positions | SHA-256 (both builds) |
 | --- | ---: | ---: | --- |
-| Original | 4,485,392 | 0 | `d30310a76307edcf79da1a57e239c6edd77ddf637a6a33e37592659add35ce30` |
-| Own | 4,485,392 | 15,484 | `c8d02f48da85669b0a2f3fdbd27bf6f91535d0d2087dfb3c2cf73e62b86c6b25` |
+| Original | 4,485,392 | 0 | `4825e8a8136da65aa153bb580518af695d427f1b735c236a8958f8576f66a0c5` |
+| Own | 4,485,392 | 15,484 | `d20f3b901228bc24344479f35a327f4f4fa8e4b0b83eeead936b8d53bc3a7552` |
 
 The original build needs the licensed resource input. Own-resource links can be generated with neither --resource-reference nor --verify, and verified separately afterward. The built files are measured statically.

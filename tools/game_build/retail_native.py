@@ -161,12 +161,14 @@ def finish(native, facts, trailer, receipt):
         raise ValueError('native MISC header differs from portable filename record')
     image[raw+9:raw+12] = bytes(3)
     image[raw+12:] = trailer[12:]
-    unsigned_checksum = image_checksum(image)
-    # The unsigned reference preserves the signed distribution header field.
-    stored = facts['checksum']
-    struct.pack_into('<I', image, opt+64, stored)
-    if image_checksum(image) != unsigned_checksum:
+    # The PE checksum is our own: the ImageHlp checksum of this finished file
+    # (Steam distribution edits applied, no certificate). The signed Steam file
+    # stores the value computed over the signed file instead; the comparison
+    # target (steam_pe.normalized_reference) recomputes it the same way.
+    checksum = image_checksum(image)
+    struct.pack_into('<I', image, opt+64, checksum)
+    if image_checksum(image) != checksum:
         raise ValueError('checksum calculation unexpectedly includes the stored field')
-    receipt['checksum'] = dict(method='preserved signed distribution checksum',
-                               value=stored, unsigned_computed=unsigned_checksum)
+    receipt['checksum'] = dict(method='image checksum of the finished unsigned file',
+                               value=checksum)
     return bytes(image)

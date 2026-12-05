@@ -128,7 +128,7 @@ def build(options):
     image = finish(native,parts['facts'],parts['trailer'],receipt)
     (out/'GAME.EXE').write_bytes(image)
     # The reference read is deliberately after the file write.
-    reference = steam_pe.unsigned_reference(options.verify) if options.verify else None
+    reference = steam_pe.normalized_reference(options.verify) if options.verify else None
     receipt.update(resource_mode=options.res,size=len(image),sha256=digest(image),
                    reference_sha256=digest(reference) if reference is not None else None,
                    inventory=inventory(out,layout,image,records,reference))
